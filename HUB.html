@@ -52,6 +52,14 @@
 * { box-sizing: border-box; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 .hub { font-family: var(--font-body); color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+/* On a real full-page load (GitHub Pages, opened file) pin the bottom nav to
+   the true viewport bottom even on short pages. Inside the Claude Artifact
+   iframe (which auto-sizes its height to content) this must stay OFF, or the
+   iframe stretches to a phantom full-screen height. Toggled by JS below via
+   a .standalone class on <html>, detected through window.self !== window.top. */
+html.standalone, html.standalone body { height: 100%; }
+html.standalone .hub { min-height: 100%; display: flex; flex-direction: column; }
+html.standalone .main { flex: 1; }
 
 .topbar {
   position: sticky; top: 0; z-index: 20;
@@ -467,6 +475,11 @@ strong { font-weight: 600; }
 .panel .callout { background: var(--paper-2); border-left-color: var(--accent); }
 .panel .redflags-block, .panel .legend, .panel .table-wrap { background: var(--paper); }
 </style>
+<script>
+  if (window.self === window.top) {
+    document.documentElement.classList.add('standalone');
+  }
+</script>
 
 <div class="hub">
   <div class="topbar">
