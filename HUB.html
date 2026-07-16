@@ -4,31 +4,43 @@
 <h1 class="sr-only">Справочник по недвижимости в Бишкеке — квартиры, участки, районы, инвестиции, ремонт, чёрный список застройщиков, проверка застройщика, чек-лист покупателя, собрано из видео канала Baha OSK</h1>
 <style>
 :root {
-  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
-  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --bg: #E9E7DC; --paper: #FBFAF4; --paper-2: #F1EFE2; --ink: #22231C; --ink-2: #575343; --ink-3: #8C8874;
+  --line: #DBD7C6; --line-strong: #C4BFA8; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
   --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC;
   --warn: #8C6A1E; --warn-ink: #4E3B10; --warn-bg: #F1E7CE;
   --gold: #8C6A1E; --gold-ink: #4E3B10; --gold-bg: #F1E7CE;
   --good: #3E6B47; --good-ink: #223B28; --good-bg: #E4EBE0;
+  --row-alt: rgba(0,0,0,0.02);
   --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', serif;
   --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
-    --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
-    --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720;
-    --warn: #D6B463; --warn-ink: #F1E2B8; --warn-bg: #3A2E12; --gold: #D6B463; --gold-ink: #F1E2B8; --gold-bg: #3A2E12;
-    --good: #97C79E; --good-ink: #DCEBDD; --good-bg: #24371F;
+    --bg: #121312; --paper: #1C1E1A; --paper-2: #262924; --ink: #ECEAE0; --ink-2: #B7B3A0; --ink-3: #83806D;
+    --line: #363A31; --line-strong: #48493C; --accent: #93B6DA; --accent-ink: #E7F0F8; --accent-bg: #223142;
+    --danger: #E3998A; --danger-ink: #FCE8E2; --danger-bg: #3B241D;
+    --warn: #DEBB6D; --warn-ink: #F8E9C9; --warn-bg: #392C10; --gold: #DEBB6D; --gold-ink: #F8E9C9; --gold-bg: #392C10;
+    --good: #A0CDA5; --good-ink: #E3F1E3; --good-bg: #1F3320;
+    --row-alt: rgba(255,255,255,0.028);
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
-  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
-  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720;
-  --warn: #D6B463; --warn-ink: #F1E2B8; --warn-bg: #3A2E12; --gold: #D6B463; --gold-ink: #F1E2B8; --gold-bg: #3A2E12;
-  --good: #97C79E; --good-ink: #DCEBDD; --good-bg: #24371F;
+  --bg: #121312; --paper: #1C1E1A; --paper-2: #262924; --ink: #ECEAE0; --ink-2: #B7B3A0; --ink-3: #83806D;
+  --line: #363A31; --line-strong: #48493C; --accent: #93B6DA; --accent-ink: #E7F0F8; --accent-bg: #223142;
+  --danger: #E3998A; --danger-ink: #FCE8E2; --danger-bg: #3B241D;
+  --warn: #DEBB6D; --warn-ink: #F8E9C9; --warn-bg: #392C10; --gold: #DEBB6D; --gold-ink: #F8E9C9; --gold-bg: #392C10;
+  --good: #A0CDA5; --good-ink: #E3F1E3; --good-bg: #1F3320;
+  --row-alt: rgba(255,255,255,0.028);
+}
+:root[data-theme="light"] {
+  --bg: #E9E7DC; --paper: #FBFAF4; --paper-2: #F1EFE2; --ink: #22231C; --ink-2: #575343; --ink-3: #8C8874;
+  --line: #DBD7C6; --line-strong: #C4BFA8; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC;
+  --warn: #8C6A1E; --warn-ink: #4E3B10; --warn-bg: #F1E7CE;
+  --gold: #8C6A1E; --gold-ink: #4E3B10; --gold-bg: #F1E7CE;
+  --good: #3E6B47; --good-ink: #223B28; --good-bg: #E4EBE0;
+  --row-alt: rgba(0,0,0,0.02);
 }
 :root[data-theme="light"] {
   --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
@@ -442,6 +454,18 @@ strong { font-weight: 600; }
 .panel .doc-frame { padding: 1rem 0.9rem 2.5rem; gap: 28px; grid-template-columns: 1fr; max-width: 100%; }
 .panel .toc-rail { position: static; border-bottom: 1px solid var(--line); margin-bottom: .5rem; padding-bottom: .75rem; }
 .panel .doc-footer { margin-bottom: 0; }
+
+/* --- readability pass: layered surfaces + zebra rows + breathing room --- */
+.panel .data-table { background: var(--paper); }
+.panel .data-table tbody tr:nth-child(even) { background: var(--row-alt); }
+.panel .data-table td { padding: 13px 14px; line-height: 1.65; }
+.panel .data-table th { padding: 11px 14px; background: var(--paper-2); }
+.panel .table-wrap { box-shadow: 0 1px 0 var(--line-strong) inset; border-radius: 6px; }
+.panel .col-name { min-width: 150px; }
+.panel .doc-section { padding-top: 1.7rem; margin-top: 1.7rem; }
+.panel .sub-title { margin-top: 1.9rem; }
+.panel .callout { background: var(--paper-2); border-left-color: var(--accent); }
+.panel .redflags-block, .panel .legend, .panel .table-wrap { background: var(--paper); }
 </style>
 
 <div class="hub">
