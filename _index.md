@@ -201,7 +201,7 @@
 | 194 | [Сколько на самом деле зарабатывает строительная компания БСК capital. 2 влог](videos/сколько-на-самом-деле-зарабатывает-строительная-компания-бск-BqUNL7BUPdk.md) | 40:35 | pending |
 | 195 | [Мы нашли место, где строительные компании Бишкека тратят наши деньги!](videos/мы-нашли-место-где-строительные-компании-бишкека-тратят-наши-3aKYkxTRP5I.md) | 26:04 | pending |
 | 196 | [Что думают жители Бишкека про тех кто живет в квартирах в центре парка 'Ынтымак'?](videos/что-думают-жители-бишкека-про-тех-кто-живет-в-квартирах-в-це-5XXR9hfHkrY.md) | 42:52 | pending |
-| 197 | [Турак-жай кооперативдер: алдамчылар же азаматтар](videos/турак-жай-кооперативдер-алдамчылар-же-азаматтар-oLpaIMpnX6A.md) | 16:10 | pending |
+| 197 | [Турак-жай кооперативдер: алдамчылар же азаматтар](videos/турак-жай-кооперативдер-алдамчылар-же-азаматтар-oLpaIMpnX6A.md) | 16:10 | failed |
 | 198 | [Before you go to the HOUSING COOPERATIVE, WATCH THIS VIDEO.](videos/before-you-go-to-the-housing-cooperative-watch-this-video-mIv8Xg5h7Nk.md) | 52:13 | pending |
 | 199 | [Как купить квартиру, имея 300$ и паспорт кармане.](videos/как-купить-квартиру-имея-300-и-паспорт-кармане-Bz6kp-OKYho.md) | 19:10 | pending |
 | 200 | [Ikhlas Full Version](videos/ikhlas-full-version-OqzAW43mAhY.md) | 41:33 | pending |
@@ -270,7 +270,7 @@
 | 263 | [Вот как на самом деле живут в домах от Авангард.](videos/вот-как-на-самом-деле-живут-в-домах-от-авангард-h-3FQxgmfbo.md) | 29:01 | pending |
 | 264 | [A promise must be kept. Avenue real estate](videos/a-promise-must-be-kept-avenue-real-estate-7fTunJjF8CA.md) | 22:04 | pending |
 | 265 | [ШОК! Край Бишкека, а цена как в центре Европы.](videos/шок-край-бишкека-а-цена-как-в-центре-европы-QHj-BYJGVrE.md) | 19:50 | pending |
-| 266 | [Самый плохой путь пойти учиться в универ! / БИШКЕК](videos/самый-плохой-путь-пойти-учиться-в-универ-бишкек-hnTwD0dAMDg.md) | 12:02 | pending |
+| 266 | [Самый плохой путь пойти учиться в универ! / БИШКЕК](videos/самый-плохой-путь-пойти-учиться-в-универ-бишкек-hnTwD0dAMDg.md) | 12:02 | processed |
 | 267 | [Как строительные компании продают воздух.](videos/как-строительные-компании-продают-воздух-sL93RMssHHo.md) | 24:33 | pending |
 | 268 | [Сколько можно заработать в ШВЕЙНОМ ЦЕХУ/ БИШКЕК](videos/сколько-можно-заработать-в-швейном-цеху-бишкек-q2mTJziCpAw.md) | 10:25 | pending |
 | 269 | [Construction company Ikhlas 'KOK ZHAR', the owner of the apartment was upset after he met me.](videos/construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm-Sm5yxNPMmME.md) | 30:57 | pending |
@@ -308,9 +308,9 @@
 | 301 | [Which apartment should I buy in Bishkek? New build or resale?](videos/which-apartment-should-i-buy-in-bishkek-new-build-or-resale-LyJci3ENCoc.md) | 22:51 | pending |
 | 302 | [Terror from the older brother / Nose piercing / Why mother-in-law?](videos/terror-from-the-older-brother-nose-piercing-why-mother-in-la-2rI5ACFhrV0.md) | 8:31 | pending |
 | 303 | [Bollywood (Mumbai) in 1.5 days / Spicy food / Slums / Three-day wedding](videos/bollywood-mumbai-in-15-days-spicy-food-slums-three-day-weddi-eXnCkRjTFeQ.md) | 25:57 | pending |
-| 304 | ['Когда поженимся?'](videos/когда-поженимся-VyIoemxXtUI.md) | 2:37 | pending |
+| 304 | ['Когда поженимся?'](videos/когда-поженимся-VyIoemxXtUI.md) | 2:37 | processed |
 | 305 | [Наглый народ / Поход к психотерапевту](videos/наглый-народ-поход-к-психотерапевту-xcLVLOXrCfw.md) | 9:50 | pending |
-| 306 | [Отель в Жаннат в горах / Стоит ли там отдыхать? / За что 170 Долларов.](videos/отель-в-жаннат-в-горах-стоит-ли-там-отдыхать-за-что-170-долл-X1DAR7pNmGQ.md) | 9:31 | pending |
+| 306 | [Отель в Жаннат в горах / Стоит ли там отдыхать? / За что 170 Долларов.](videos/отель-в-жаннат-в-горах-стоит-ли-там-отдыхать-за-что-170-долл-X1DAR7pNmGQ.md) | 9:31 | processed |
 | 307 | [How to make money on Vines? / Fart in front of your wife.](videos/how-to-make-money-on-vines-fart-in-front-of-your-wife-cbN1Buov9I4.md) | 7:14 | pending |
 | 308 | [Шопинг в Алматы. Заработал деньги, получил капельницу!](videos/шопинг-в-алматы-заработал-деньги-получил-капельницу-o_gTXCbf25w.md) | 9:42 | pending |
 | 309 | [Команда квн АЗИЯ МИКС до сих пор выступает? 2019](videos/команда-квн-азия-микс-до-сих-пор-выступает-2019-qjTt0djL9Cg.md) | 15:24 | pending |
@@ -321,5 +321,5 @@
 | 314 | [Бизнес в Тайланде. Что нужно делать, когда тебя увольняют с работы.](videos/бизнес-в-тайланде-что-нужно-делать-когда-тебя-увольняют-с-ра-hqvHbg8deAM.md) | 15:59 | pending |
 | 315 | [Вкусная кухня и как открыть бизнес в Тайланде.](videos/вкусная-кухня-и-как-открыть-бизнес-в-тайланде-Yi9MzQwzfE8.md) | 10:20 | pending |
 | 316 | [Natai Beach Resort And Spa ОТЗЫВ](videos/natai-beach-resort-and-spa-отзыв-H2bXkhLLBZA.md) | 15:47 | pending |
-| 317 | [Озунчеле жоноле. Баха Азия микс](videos/озунчеле-жоноле-баха-азия-микс-4AMWbef76S0.md) | 2:56 | pending |
-| 318 | ['Закулисная сборная' Сочинский фестиваль 2017 первый тур. (разрыв)](videos/закулисная-сборная-сочинский-фестиваль-2017-первый-тур-разры-Po5l9dmAdPw.md) | 8:46 | pending |
+| 317 | [Озунчеле жоноле. Баха Азия микс](videos/озунчеле-жоноле-баха-азия-микс-4AMWbef76S0.md) | 2:56 | processed |
+| 318 | ['Закулисная сборная' Сочинский фестиваль 2017 первый тур. (разрыв)](videos/закулисная-сборная-сочинский-фестиваль-2017-первый-тур-разры-Po5l9dmAdPw.md) | 8:46 | processed |
