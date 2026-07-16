@@ -1,0 +1,380 @@
+<title>Сравнительный гайд по районам Бишкека</title>
+<h1 class="sr-only">Сравнительный гайд по районам Бишкека — цены, экология, инфраструктура, для кого подходит каждый район, собрано из видео канала Baha OSK</h1>
+<style>
+:root {
+  --bg: #EDEEE5;
+  --paper: #F7F7F0;
+  --paper-2: #F1F2E9;
+  --ink: #23261E;
+  --ink-2: #565A48;
+  --ink-3: #8B8F79;
+  --line: #D8D9CB;
+  --line-strong: #C2C4B0;
+  --accent: #2C4A6E;
+  --accent-ink: #16283C;
+  --accent-bg: #E1E8EE;
+  --danger: #9B3A2C;
+  --danger-ink: #5C2118;
+  --danger-bg: #F3E2DC;
+  --good: #3E6B47;
+  --good-ink: #223B28;
+  --good-bg: #E4EBE0;
+  --gold: #8C6A1E;
+  --gold-ink: #4E3B10;
+  --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', 'PT Serif', serif;
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1C17;
+    --paper: #212319;
+    --paper-2: #262819;
+    --ink: #E7E7D9;
+    --ink-2: #ABAE97;
+    --ink-3: #797D68;
+    --line: #34362A;
+    --line-strong: #454736;
+    --accent: #8FB2D6;
+    --accent-ink: #DCE8F2;
+    --accent-bg: #253747;
+    --danger: #D98F7C;
+    --danger-ink: #F4DDD5;
+    --danger-bg: #402720;
+    --good: #97C79E;
+    --good-ink: #DCEBDD;
+    --good-bg: #24371F;
+    --gold: #D6B463;
+    --gold-ink: #F1E2B8;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720; --good: #97C79E; --good-ink: #DCEBDD;
+  --good-bg: #24371F; --gold: #D6B463; --gold-ink: #F1E2B8;
+}
+:root[data-theme="light"] {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC; --good: #3E6B47; --good-ink: #223B28;
+  --good-bg: #E4EBE0; --gold: #8C6A1E; --gold-ink: #4E3B10;
+}
+* { box-sizing: border-box; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.doc-wrap {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-frame {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 232px minmax(0, 760px);
+  gap: 56px;
+  padding: 2.5rem 1.5rem 5rem;
+}
+@media (max-width: 880px) {
+  .doc-frame { grid-template-columns: 1fr; gap: 24px; padding: 1.5rem 1rem 3rem; }
+}
+.masthead {
+  border-bottom: 1px solid var(--line-strong);
+  padding: 0 0 1.75rem;
+  margin-bottom: .25rem;
+}
+.masthead .stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+.stamp {
+  width: 34px; height: 34px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-ink);
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+.doc-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.masthead h1.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.masthead .dek {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  max-width: 62ch;
+  margin: 0 0 1.1rem;
+}
+.masthead .meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.masthead .meta-row b { color: var(--ink-2); font-weight: 500; }
+.toc-rail {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  padding-top: .4rem;
+}
+@media (max-width: 880px) {
+  .toc-rail { position: static; padding: 1rem 0; border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+}
+.toc-rail .toc-heading {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--ink-3);
+  margin: 0 0 .9rem;
+}
+.toc-rail ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.toc-rail a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 8px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.toc-rail a:hover { background: var(--paper-2); color: var(--ink); }
+.toc-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+.doc-section {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 2.1rem;
+  margin-top: 2.1rem;
+}
+.doc-section:first-of-type { margin-top: 0; }
+.section-head { margin-bottom: 1.4rem; }
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 3px 9px;
+  border-radius: 3px;
+  margin-bottom: .8rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.28;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.subsection { margin-bottom: 1.9rem; }
+.subsection:last-child { margin-bottom: 0; }
+.sub-title {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--ink);
+  margin: 0 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--line);
+}
+.para {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 .9rem;
+}
+.list-plain, .list-steps, .list-flags {
+  margin: 0 0 .9rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list-plain li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 16px;
+  position: relative;
+}
+.list-plain li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 5px; height: 5px;
+  background: var(--ink-3);
+}
+.list-steps { counter-reset: step; }
+.list-steps li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 34px;
+  position: relative;
+  counter-increment: step;
+}
+.list-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 1px;
+  width: 22px; height: 22px;
+  border: 1px solid var(--good);
+  color: var(--good-ink);
+  background: var(--good-bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 3px;
+}
+.redflags-block {
+  border: 1px solid var(--danger);
+  background: var(--danger-bg);
+  border-radius: 4px;
+  padding: 1.1rem 1.3rem 1.2rem;
+}
+.redflags-block .sub-title {
+  color: var(--danger-ink);
+  border-bottom-color: color-mix(in srgb, var(--danger) 40%, transparent);
+}
+.list-flags li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 18px;
+  position: relative;
+  color: var(--danger-ink);
+}
+.list-flags li::before {
+  content: "\2715";
+  position: absolute;
+  left: 0; top: 1px;
+  font-size: 11px;
+  color: var(--danger);
+}
+strong { font-weight: 500; color: var(--ink); }
+.redflags-block strong { color: var(--danger-ink); }
+.cites {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+.cite {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 1px 5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.redflags-block .cite {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: var(--danger-ink);
+  opacity: .75;
+}
+.doc-footer {
+  border-top: 1px solid var(--line-strong);
+  margin-top: 3rem;
+  padding-top: 1.3rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  line-height: 1.8;
+}
+.doc-footer a { color: var(--accent); }
+</style>
+
+<div class="doc-wrap">
+  <div class="doc-frame">
+    <nav class="toc-rail" aria-label="Оглавление">
+      <p class="toc-heading">Оглавление</p>
+      <ul>
+        <li><a href="#centralnye-prestizhnye-raiony"><span class="toc-code">01</span><span class="toc-label">Центральные / престижные районы</span></a></li><li><a href="#spalnye-okrainnye-raiony"><span class="toc-code">02</span><span class="toc-label">Спальные / окраинные районы</span></a></li><li><a href="#prochie-upominaniya-edinichnye-fakty"><span class="toc-code">03</span><span class="toc-label">Прочие упоминания (единичные факты)</span></a></li>
+      </ul>
+    </nav>
+    <main>
+      <header class="masthead">
+        <div class="stamp-row">
+          <div class="stamp" aria-hidden="true">РАЙ</div>
+          <span class="doc-id">досье № BSH-DISTR-2026 &middot; районы / бишкек</span>
+        </div>
+        <h1 class="title">Сравнительный гайд по районам Бишкека</h1>
+        <p class="dek">Не исчерпывающий обзор всех районов города — свод конкретных цен, кейсов и наблюдений по конкретным районам, которые прозвучали в разобранных видео. Где данных мало — честно указано, что вывод сделать нельзя.</p>
+        <div class="meta-row">
+          <span><b>Источник:</b> 215 фактов из 312 видео Baha OSK</span>
+          <span><b>География:</b> Бишкек</span>
+          <span><b>Разделов:</b> 3</span>
+        </div>
+      </header>
+
+      
+<section class="doc-section" id="centralnye-prestizhnye-raiony">
+  <div class="section-head">
+    <span class="eyebrow">центр / престиж</span>
+    <h2 class="section-title">Центральные / престижные районы</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Золотой квадрат</h3><p class="para"><strong>Цена:</strong> старый советский дом с мебелью и ремонтом — 1600 $/м², новостройки рядом — 2400–2600 $/м² (bishkeks-golden-square-is-it-worth-the-money-why-does-everyo-kQzR4MXmt60). Жители называли ориентиры 1500–1700 $, около 2000 $/м²; аренда двушек от 600 $ (bishkeks-golden-square...). Самый дорогой район города — продажа ~1206 $/м² (медиана ~117 тыс. $ за объект), аренда ~1068 $/м²/мес (цены-на-квартиры-больше-не-скрыть). По другому опросу — самый дорогой район, цена выше 1000 $/м²<span class="cites"><span class="cite">top-3-construction-companies-in-bishkek</span></span></p><p class="para"><strong>Экология/грунты:</strong> по наблюдению респондентов, экология чище центра, особенно зимой; но верхняя часть района считается сейсмически проблемной — неравномерные грунты и разлом, известный с советских времён<span class="cites"><span class="cite">top-3-construction-companies-in-bishkek</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> очень плотная инфраструктура — 462 кафе, 13 ТЦ, 7 кинотеатров, 172 клиники, 9 больниц, 170 банков, 28 университетов и т.д. (bishkeks-golden-square...). Пересечение Киевской и Манаса — концентрация кафе/ресторанов разных кухонь, востребовано у релокантов/IT<span class="cites"><span class="cite">что-будет-с-ценами-на-недвижимость-в-бишкеке</span></span></p><p class="para"><strong>Особенности/риски:</strong> дом у ж/д на ул. Лагвиненко — заезд только с одной улицы, трафик-неудобство; элитный дом на ул. Бакамбаева, ~10 лет, уже разрушается фасад (потёки, швы, отвалившиеся элементы) (bishkeks-golden-square...). Часть объектов у ул. Ахунбаева/Обая — проблемный дом: цена 2019 г. ~460 $/м², в 2021 г. часть квартир по 400 $/м²; нет центрального отопления из-за конфликта с соседним ЖК и запретом копать<span class="cites"><span class="cite">buying-an-apartment-is-now-even-more-dangerous-double-sales-3fOLooUU0UE</span></span></p><p class="para"><strong>Для кого подходит:</strong> для тех, кто готов платить за максимальную городскую инфраструктуру и транспортную доступность несмотря на пробки; респонденты называли район желаемым именно по этой причине<span class="cites"><span class="cite">how-to-buy-an-apartment-without-money-osk-X4xTU3VmkuA</span></span></p></div><div class="subsection"><h3 class="sub-title">Район выше южной магистрали (ак-ордо / арча-бешик / байтик)</h3><p class="para"><strong>Цена:</strong> средняя цена 1300–1700 $/м² (единичные объекты до 2200–3000 $/м², это не средняя цена) (bishkeks-golden-square...). Дом 5 комнат/350 м² — 1,2 млн $ (≈3429 $/м²); дом 6 комнат/650 м² — 1,7 млн $ (≈2615 $/м²)<span class="cites"><span class="cite">почему-все-хотят-жить-тут-проверка-объекта-выше-магистрали-о-PhtEaerxv_0</span></span></p><p class="para"><strong>Экология/грунты:</strong> рядом с Сакотинским сейсмическим разломом, раньше разрешалась только малоэтажная застройка<span class="cites"><span class="cite">почему-все-хотят-жить-тут...</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> инфраструктура заметно скромнее центра — 129 кафе, 2 ТЦ, 1 кинотеатр, 39 клиник, 28 банков, 0 театров (bishkeks-golden-square...). Канализацию тянут с Рабочего городка только сейчас, нет госшкол, только частные (бгп-1-26-га-земли-в-бишкеке-за-белый-дом-академия-барселоны-xXjuUClHrk0). С 2022 г. дефицит мощностей Бишкекводоканала («водный коллапс»), но новые подключения продолжают выдавать<span class="cites"><span class="cite">разборки-с-новым-белым-домом-и-жк-фламинго---такого-никогда-Hk_6jphDuBk</span></span></p><p class="para"><strong>Особенности/риски:</strong> покупатели платят не за метры, а за окружение, статус, безопасность, закрытые территории (почему-все-хотят-жить-тут...). Аламедин (охранная зона реки) уже застроен, по генплану обещают расчищать под зелёные зоны<span class="cites"><span class="cite">bishkek-2050-who-will-benefit-from-the-renovation-analysis-o-BhYtXoQF6Ts</span></span></p><p class="para"><strong>Для кого подходит:</strong> премиум-покупатели, готовые мириться со слабой шаговой инфраструктурой ради статуса, экологии и приватности.</p></div><div class="subsection"><h3 class="sub-title">Беш-кунгей / выше верхней магистрали</h3><p class="para"><strong>Цена:</strong> закрытая эко-резиденция с ремонтом — от 1080 $/м²; недостроенные объекты бизнес/комфорт-класса рядом — 1000–1200 $/м² (i6JyYsdAYe8).</p><p class="para"><strong>Экология/грунты:</strong> разница в загрязнении воздуха с центром есть, но не радикальная — тезис «выше магистрали воздух чище» назван отчасти преувеличением (i6JyYsdAYe8).</p><p class="para"><strong>Инфраструктура и транспорт:</strong> по прогнозу автора, по мере заселения будет не хватать школ и нормальных дорог (i6JyYsdAYe8).</p><p class="para"><strong>Для кого подходит:</strong> для покупателей премиум-сегмента, готовых мириться с пока неразвитой инфраструктурой.</p></div><div class="subsection"><h3 class="sub-title">Асанбай</h3><p class="para"><strong>Цена:</strong> самый дорогой микрорайон Бишкека по данным 2023 г. — 1124 $/м²<span class="cites"><span class="cite">госрегистр-раскрыл-данные-когда-ждать-падения-цен-на-недвижи-eeWeXLQ-Hqo</span></span></p><p class="para"><strong>Особенности/риски:</strong> бывшие совладельцы застройщика «Мстрой Групп» (после ареста директора за растрату) продолжают строить здесь новые объекты (квартиры-продал-потратил-на-дубаи-62-квартиры-без-документов-VrPdmOo7wUI). Также относится к зоне «хайп-районов» вдоль Южной магистрали<span class="cites"><span class="cite">хайп-районы-южная-магистраль</span></span></p><p class="para"><strong>Для кого подходит:</strong> недостаточно данных для однозначного вывода — сочетание высокой цены и риска нечистой репутации отдельных застройщиков.</p></div><div class="subsection"><h3 class="sub-title">Карпенко / токтогул (центр)</h3><p class="para"><strong>Цена:</strong> готовая 1-комнатная ~38,6 м² под черновую — 26 000 $ (со скидкой 25 500 $, ~660 $/м²) (elite-apartment-with-a-view-of-the-barracks-bishkek-QE1d6S5zNiE). ЖК «М+» — 1-комн. 50 м² от 32 500 $ (~650 $/м²), свободных почти нет. ЖК «Симок» — цена менялась 800→700→650 $/м² (антикризисная на этапе стройки).</p><p class="para"><strong>Инфраструктура и транспорт:</strong> рядом ЦУМ, детсад, школа, лицей — развитая инфраструктура<span class="cites"><span class="cite">elite-apartment...</span></span></p><p class="para"><strong>Для кого подходит:</strong> тем, кто хочет центр по относительно доступной цене на этапе стройки.</p></div><div class="subsection"><h3 class="sub-title">Гагарина / мира (жк «ботанический сад»)</h3><p class="para"><strong>Цена:</strong> куплена в 2016–2017 гг. по ~724 $/м², на момент съёмки аналогичные квартиры — ~550 $/м²<span class="cites"><span class="cite">отзыв-жителей-жк-ботанический-сад</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> почти центр города, рядом ГАЗ-регистр. Парковка рассчитана на 60–120 машиномест при потребности 300–400; вечерние заторы на выезде к ул. Горького — очередь ~20 минут в час пик; узкий подъездной переулок, стихийная парковка соседей<span class="cites"><span class="cite">отзыв-жителей-жк-ботанический-сад</span></span></p><p class="para"><strong>Для кого подходит:</strong> для жизни в почти центральной локации, но с готовностью к дефициту парковки и заторам.</p></div><div class="subsection"><h3 class="sub-title">Ахунбаева / каралаева (у ботанического сада)</h3><p class="para"><strong>Цена:</strong> ЖК Monreal Green — от 600–650 до 750 $/м² в зависимости от этажа (a-promise-must-be-kept-avenue-real-estate-7fTunJjF8CA). Другая новостройка — старт 700 $/м², скидка 30–50% при хорошем взносе (kPfhm1esR0g).</p><p class="para"><strong>Экология/грунты:</strong> хорошая экология, но открытый вопрос соблюдения нормативов расстояния многоэтажки от реки и от автозаправки — автор не подтверждает соответствие нормам (kPfhm1esR0g).</p><p class="para"><strong>Инфраструктура и транспорт:</strong> слабая шаговая инфраструктура — нет магазина рядом, нужно спускаться в соседний микрорайон<span class="cites"><span class="cite">a-promise-must-be-kept...</span></span></p><p class="para"><strong>Для кого подходит:</strong> для ценящих экологию и готовых мириться со слабой шаговой инфраструктурой.</p></div><div class="subsection"><h3 class="sub-title">Проспект мира</h3><p class="para"><strong>Цена:</strong> ЖК «Дипломат» — часть первой линии; ЖК «Сапфир» продавался как «элитное жильё» по 800–990 $/м²<span class="cites"><span class="cite">что-может-быть-когда-локация-дома-топ</span></span></p><p class="para"><strong>Особенности/риски:</strong> подземный паркинг ЖК «Дипломат» — 33 места на 120 квартир; обещанный проезд с ул. Ч. Айтматова не реализован, жители заезжают окольными грунтовыми путями; коммерцию (кальянную) не пустили на первый этаж по требованию жильцов<span class="cites"><span class="cite">определяем-классы-жилья-по-факту</span></span></p><p class="para"><strong>Для кого подходит:</strong> локация считается ключевым фактором привлекательности, несмотря на технические проблемы дома.</p></div><div class="subsection"><h3 class="sub-title">Центр бишкека (общий)</h3><p class="para"><strong>Цена:</strong> стабильно держится на уровне ≈1400–1500 $/м² (упадут-цены-на-недвижимость-данные-госрегистра-2025). Район ул. Молодой Гвардии / Московская / Манаса — сталинки дорогие в абсолютном выражении из-за концентрации в центре и малой этажности, первые этажи часто под коммерцию<span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></p><p class="para">---</p></div>
+  </div>
+</section>
+<section class="doc-section" id="spalnye-okrainnye-raiony">
+  <div class="section-head">
+    <span class="eyebrow">спальные / окраины</span>
+    <h2 class="section-title">Спальные / окраинные районы</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Южная магистраль (в целом)</h3><p class="para"><strong>Цена:</strong> на этапе котлована в 2013 г. ~600–700 $/м² (13-years-of-waiting-how-equity-holders-were-left-without-apa-LZ6ZysGXYGM). Рост с 550 $/м² в 2017 г. до 1300–2000 $/м² на момент съёмки (до 2000 $/м² в готовых домах с ремонтом) (хайп-районы-южная-магистраль). ГИК строит 600 квартир в этом районе (дешёвые-квартиры-от-гик...). ЖК «Роял Парк» — старт от 1300 $/м² в рассрочку, финал 1200 $/м²; премиальный клубный дом — 1400 $/м² на котловане (как-живут-возле-ген-прокуратуры-в-бишкеке-RezWSyVzSVE). ЖК «Сапфир» — 800–990 $/м²<span class="cites"><span class="cite">что-может-быть...</span></span></p><p class="para"><strong>Экология/грунты:</strong> термин охватывает Асанбай, 7, 8, 10, 12 мкр и Арчашик (хайп-районы...). Иссык-Атинский сейсмический разлом («спящий») — в советское время застройка была запрещена, сейчас активно строится (хайп-районы...; бгп-10-выдержит-ли-юж-магистраль...). Прогноз активизации сейсмичности на 2024–2027 гг., до 8–9 баллов (бгп-10...). Строят выше магистрали, а не ниже (где земля дешевле), т.к. южнее нужно бурить очень глубоко сквозь суглинок до галечника — монолитный фундамент там дороже (землетрясение-в-кыргызстане-выдержат-ли-многоэтажки-выше-южн-3N8tt_B4MfY). Расчётное сейсмоускорение для разлома снижено с 0,7g до 0,49g (там же). Для проектов выше магистрали обязательны спецусловия в Институте сейсмостойкого строительства КР (там же).</p><p class="para"><strong>Инфраструктура и транспорт:</strong> по генплану Бишкек-2050 этажность ограничена 14–15 этажами, застройка описана как хаотичная (bishkek-2050...). Нет ни одного пункта милиции и пожарной станции; нет госсадиков/школ (частные — 18 500–30 000 сом/мес), один вуз (АУЦА); мало парковки, мало заездов/выездов, пробки в час пик; централизованного отопления нет — только газ, зимой не хватает мощности; мало банков (2–3) и госучреждений; воздух ухудшается из-за смога стройки; один частный музей, нет театров/кинотеатров (все — хайп-районы-южная-магистраль). Кафе часто закрываются в течение года — недооценка затрат на доводку помещений<span class="cites"><span class="cite">бизнесу-капец-как-иностранцу-вести-бизнес-в-кыргызстане-wDr2jJWsRsM</span></span></p><p class="para"><strong>Особенности/риски:</strong> долгострой у школы/развязки/рынков — локация инфраструктурно готова, но объект проблемный (13-years...). ЖК «Актан» (адрес «64 Арча») — нет разрешительных документов на канализацию и воду, срыв сроков более чем на год<span class="cites"><span class="cite">условий-для-жизни-нет-достроят-ли</span></span></p><p class="para"><strong>Для кого подходит:</strong> для тех, кто хочет инвестировать в растущую локацию и готов мириться с недостроенной социальной инфраструктурой, сейсмическим риском и точечными долгостроями.</p></div><div class="subsection"><h3 class="sub-title">Джал</h3><p class="para"><strong>Цена:</strong> 3-комн. куплена «до ковида» за ~85 000 $, сейчас, по оценке владелицы, 200 000+ $ — премиум-сегмент с воротами и охраной (how-do-kyrgyz-live-in-america-guess-who-lives-in-a-500000-ho-imB9jGaUE9M). Однокомн. 63 м² (106-я серия) куплена ~2 года назад за 39 000 $ (~620 $/м²), сейчас аналог — от 60 000 $ (~1000 $/м²)<span class="cites"><span class="cite">scared-of-taking-a-mortgage-radik-and-aikosha-solve-it-and-p-SI8PgpUprCk</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> плюс — собственное центральное отопление и стабильные коммуникации; минусы — очень плотная застройка («каменные джунгли»), узкий выезд из двора создаёт утренние пробки, район воспринимается «не зелёным», строился на пустыре<span class="cites"><span class="cite">scared-of-taking-a-mortgage...</span></span></p><p class="para"><strong>Особенности/риски:</strong> ЖК Cage Group формально достроен, но лифты не работают, при отключении электричества вода пропадает с 3-го этажа (top-5-problematic-real-estate-properties-in-bishkek). ЖК «Ихлас» (14-этажные блоки) должен был сдаться в 2021 г., на 2024+ сдача так и не состоялась; часть подъездов без лифтов при открытых шахтах; есть свет и слабый напор воды, но нет газа и центрального отопления; у части блоков вместо «зелёной книги» — «синяя книга» без ясности для жителей (лифта-нет-в-подъезде-дырки-жители-начинают-бить-тревогу-пров-vLFAazXze60). ЖК от «Alam Stroy» — на этажах нет пожарных гидрантов, хотя обязательны в домах выше 12 этажей (бгп-5-горят-многоэтажки-что-делать-пожарным-мегафон-выходит-zU92dyGmOaY). Стройкомпания «Ихлас» также возвела ЖК с детсадом (хайп-районы-южная-магистраль). Участок 18 га в сторону Джала передан застройщику в обмен на строительство нового Белого дома (бгп-1-26-га-земли...). Назван развивающимся, менее городским, бюджетным районом, привлекающим приезжих/мигрантов (что-будет-с-ценами-на-недвижимость-в-бишкеке). Наряду с Восток-5 и Тунгучем — заметный рост цен, спрос смещается сюда из-за нехватки площадок в центре (упадут-цены-на-недвижимость-данные-госрегистра-2025). Джал-15 — дольше всего продаются квартиры среди топ-30 микрорайонов<span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></p><p class="para"><strong>Для кого подходит:</strong> бюджетный/растущий сегмент для семей, ценящих стабильные коммуникации, но готовых к плотной застройке и точечным проблемам с недостроенной инфраструктурой у отдельных ЖК.</p></div><div class="subsection"><h3 class="sub-title">Средний джал</h3><p class="para"><strong>Цена:</strong> вторичная квартира 49,8 м² куплена ~2,5 года назад за ~800 $/м²; более ранние покупки в доме — по 450 и 550 (sK2X2j3opp4).</p><p class="para"><strong>Особенности/риски:</strong> тариф на отопление по факту ~138 сом/м²/мес при обещанных 35–40 сом; аренда парковки — 2000 сом/мес (sK2X2j3opp4).</p></div><div class="subsection"><h3 class="sub-title">Кокжар / кок-жар (район ихлас)</h3><p class="para"><strong>Цена:</strong> заявленные стартовые цены эконом-класса в 2013 г. — 450–650 $/м² без отделки (13-лет-на-этапе-котлована-как-не-потерять-всё-при-покупке-но-4VTwCSNtyv4). Квартира в ЖК «Ихлас» — 550 $/м² готовая, ранние покупатели в рассрочку — 600 $/м² (construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm-Sm5yxNPMmME). Предложение по 500 $/м² в этом районе названо экспертом явным признаком долгостроя<span class="cites"><span class="cite">не-покупай-квартиру-в-бишкеке-пока-не-посмотришь</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> ~7 км до Ала-Тоо/центра, ~500 м до Аламединки; исторически социальное жильё (военные, врачи, преподаватели), сейчас частные ЖК на месте панелек (construction-company-ikhlas...). Качество воздуха (IQAir) на момент съёмки ~52, датчик почти в черте города<span class="cites"><span class="cite">жизнь-за-городом-в-бишкеке---реальность-или-кошмар-чистый-во-du9criFqkEc</span></span></p><p class="para"><strong>Особенности/риски:</strong> стоимость земли — одна из самых дорогих в городе и продолжает расти (13-лет-на-этапе-котлована...). ЖК «Кейдж групп» (Куккжар) — заселены с 2015–2018 гг., но спустя 5–6 лет не сданы в эксплуатацию; дом полностью зависит от электричества, нет центрального отопления и газа, хотя район газифицирован<span class="cites"><span class="cite">дом-есть-эксплуатации-нет-проблема-красной-и-зеленой-книги-d2Re9P5whZ8</span></span></p><p class="para"><strong>Для кого подходит:</strong> для тех, кто готов покупать в переходной локации от соцжилья к частной застройке; требует особой осторожности из-за истории недостроев.</p></div><div class="subsection"><h3 class="sub-title">Кок-джары (осторожно: отдельное упоминание, возможно тот же район, но источник использует другое написание)</h3><p class="para"><strong>Особенности/риски:</strong> у соседних домов техпаспорта не выдаются — земля в аренде («зелёная книга»), не в собственности; в доме «Мстрой Групп» на момент съёмки нет газа, несмотря на формальный ввод в эксплуатацию<span class="cites"><span class="cite">квартиры-продал-потратил-на-дубаи-62-квартиры-без-документов-VrPdmOo7wUI</span></span></p><p class="para"><strong>Для кого подходит:</strong> недостаточно данных для вывода.</p></div><div class="subsection"><h3 class="sub-title">12 микрорайон</h3><p class="para"><strong>Цена:</strong> ЖК «Береке» — ~650 $/м² (покупка ~8 месяцев назад) (another-long-term-construction-project-what-now-ZGdP_2u2J_M). Квартира куплена по 500 $/м² при средней цене по соседним объектам того же микрорайона 600–650 $/м² — оценена как выгодная за устоявшуюся локацию с инфраструктурой (можно-в-бишкеке-купить-квартиру-за-500). ЖК «Элит Хаус» — однокомнатная ~40 000 $<span class="cites"><span class="cite">одну-квартиру-продали-пятерым</span></span></p><p class="para"><strong>Особенности/риски:</strong> 44 здания на сейсмоизоляционных (скользящих) опорах из-за Сагатинского разлома и госограничений на расход арматуры — экономия арматуры/трудозатрат ~12–15% (землетрясение-в-кыргызстане-2025---выдержат-ли-новостройки-в-1kS8L4siCQM). Пожар в подземном паркинге дома 13/2 — система пожаротушения не сработала, высокая температура ослабила несущие конструкции (бгп-5-горят-многоэтажки...). Самовольная надстройка этажей застройщиком сверх проекта привела к нехватке электричества и слабому напору воды на верхних этажах (не-покупай-квартиру-в-2024-году). Здание «Самба» — технология сейсмоизоляции с «плавающим» фундаментом (когда-ждать-следующее-землетрясение-ответ-эксперта-сейсмолог-SJkZ7Eiau24). ЖК «Алан Сити» — пример объекта без системы пожаротушения<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца-LRetlHhsjFg</span></span></p><p class="para"><strong>Для кого подходит:</strong> относительно доступный и устоявшийся микрорайон с развитой инфраструктурой, но с реальными прецедентами пожарной и инженерной небезопасности отдельных ЖК — требует проверки конкретного дома.</p></div><div class="subsection"><h3 class="sub-title">11 микрорайон</h3><p class="para"><strong>Цена:</strong> квартира 44 м² — ~770 $/м² (34 000 $), кладовки отдельно по 1000 $ (обзор-на-жилой-комплекс-в-11-мкр). «Достан Сити» (бывший карьер 25+ м) — ГИК передаёт застройщику коммерческую площадь в обмен на ~500 квартир для госпрограммы<span class="cites"><span class="cite">гик-отвечает-на-вопросы-когда-сдадут-квартиры-можно-ли-им-до-DaKlPJ306O0</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> бесплатная парковка на большой территории, детские площадки, круглосуточный минимаркет, сад и школа в шаговой доступности<span class="cites"><span class="cite">обзор-на-жилой-комплекс-в-11-мкр</span></span></p><p class="para"><strong>Для кого подходит:</strong> комфортно для молодой семьи из двух человек, по оценке собственника.</p></div><div class="subsection"><h3 class="sub-title">5 микрорайон</h3><p class="para"><strong>Цена:</strong> ЖК Elite House — на котловане ~750 $/м², готовая «под ключ» ~1000 $/м² (visiting-elite-house-green-book). Вторичная 2-комн. 45 м² куплена в 2019 г. за 34 600 $ (~770 $/м²) (8bmmgpx7S1o).</p><p class="para"><strong>Экология/грунты:</strong> более чистый воздух и вид на Ботанический сад по сравнению с центром<span class="cites"><span class="cite">visiting-elite-house-green-book</span></span></p><p class="para"><strong>Особенности/риски:</strong> нет газа (многие квартиры пустуют, подключение откладывается), нет центрального отопления (котельная застройщика), нехватка парковки (visiting-elite-house-green-book). Расходы: 800 сом домком + ~3000 сом коммуналка зимой (8bmmgpx7S1o).</p></div><div class="subsection"><h3 class="sub-title">6 микрорайон</h3><p class="para"><strong>Особенности/риски:</strong> застройщик законно выкупил участок, но не смог начать строительство из-за протеста жителей (блогеры, журналисты, депутаты) (бгп-8-уникальная-юртапешеходный-переход-в-оше-обещания-мэрии-xrLMI9fuOA0; дастен-бекешев...). Есть положительное заключение госэкспертизы на 9-этажный дом (18 соток, ул. Карла), но стройка не ведётся — мэрия обещала альтернативный участок и не выделила (BqUNL7BUPdk).</p></div><div class="subsection"><h3 class="sub-title">7 микрорайон</h3><p class="para"><strong>Особенности/риски:</strong> застройщик БСК выкупил бывшее футбольное поле, которое жители считали общественным пустырём; после нескольких перепродаж компания «Сити Гайд» начала стройку, вызвав возмущение (ihlas---why-are-developers-defending-the-green-book-osk-rati-7ocqZqTxTkM; ikhlas-full-version-OqzAW43mAhY). Цена по одному договору дольщиков — 700 $/м², по другому — 787 $/м² (проблемное целевое назначение земли) (9oalpTZk3k0).</p></div><div class="subsection"><h3 class="sub-title">8 микрорайон</h3><p class="para"><strong>Особенности/риски:</strong> ЖК «Пегас Алато» — долгострой уже 11-й год (заявленная сдача 2015 г.); Госакт («Красная книга») отменён судом в 2017 г. уже после покупки квартир дольщиками; с 1 февраля 2024 г. продажа официально запрещена из-за ареста земли за долг застройщика перед мэрией (32 млн сом на пике) (y4JuLc9amBY).</p></div><div class="subsection"><h3 class="sub-title">13 район</h3><p class="para"><strong>Цена:</strong> объект «Имарат Строй», ул. Анкара 134 — 8-этажный дом с нежилыми помещениями и подземным паркингом, цена от застройщика ~50 000 сом/м²<span class="cites"><span class="cite">construction-company-rankings-in-kyrgyzstan-imarat-stroy-vlo-cMA8uKotHIY</span></span></p></div><div class="subsection"><h3 class="sub-title">Аламедин / аламединский район</h3><p class="para"><strong>Цена:</strong> окраина, жильё дешевле центра на 40–45% (госрегистр-раскрыл-данные-когда-ждать-падения-цен-на-недвижи-eeWeXLQ-Hqo). У части конкурентов цена от ~800 $/м² (construction-company-ikhlas-kok-zhar...). На объекте на окраине района (рядом ЖК Элит House, «Авангардский дом», NBK, «Альянс квартал», «Французский квартал») заявлено ~900 $/м² уже на стадии котлована<span class="cites"><span class="cite">шок-край-бишкека-а-цена-как-в-центре-европы-QHj-BYJGVrE</span></span></p><p class="para"><strong>Особенности/риски:</strong> ЖК «Элемент» (бывшая конюшня) строится на земле с формально сельхозназначением («Красная книга»/госакт под конюшню), проходит незавершённую трансформацию в городскую территорию<span class="cites"><span class="cite">честный-разговор-с-н-групп</span></span></p></div><div class="subsection"><h3 class="sub-title">Октябрьский район</h3><p class="para"><strong>Цена:</strong> ~49% всех продаж недвижимости города, средняя цена ~1035 $/м², средний срок продажи — 19 дней (kyk1iXvkqwA). Лидирует по числу сделок — ~14,65% продаж и 14% аренды (~10,64 $/м² аренда)<span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></p><p class="para"><strong>Особенности/риски:</strong> с июня 2023 г. право на вывоз мусора перешло к МП «Тазалык» по решению суда, но жители получают две квитанции одновременно от «Тазалык» и «Бишкек Фтор Ресурс» (bgp-4-who-sold-155-hectares-of-land-on-the-pivotary-highway-OHNk0atOtrw). Последние ~5 лет — самый активный рост рынка вместе с Ленинским районом<span class="cites"><span class="cite">упадут-цены-на-недвижимость-данные-госрегистра-2025</span></span></p></div><div class="subsection"><h3 class="sub-title">Ленинский район</h3><p class="para"><strong>Цена:</strong> средняя цена ~982 $/м² (kyk1iXvkqwA).</p></div><div class="subsection"><h3 class="sub-title">Первомайский район</h3><p class="para"><strong>Особенности/риски:</strong> средний срок продажи квартиры ~50 дней (kyk1iXvkqwA); цена в центре района слегка просела, в пределах инфляции<span class="cites"><span class="cite">упадут-цены-на-недвижимость-данные-госрегистра-2025</span></span></p></div><div class="subsection"><h3 class="sub-title">Свердловский район</h3><p class="para"><strong>Особенности/риски:</strong> цена в центре района слегка выросла, в пределах инфляции<span class="cites"><span class="cite">упадут-цены-на-недвижимость-данные-госрегистра-2025</span></span></p></div><div class="subsection"><h3 class="sub-title">Тунгуч</h3><p class="para"><strong>Цена:</strong> окраина, дешевле центра на 40–45% (госрегистр-раскрыл-данные...). Пример более дешёвой кадастровой стоимости земли (new-land-law-what-every-kyrgyz-citizen-needs-to-know-osk-gSKLs3iMjuc). Самый дешёвый район из топ-30 микрорайонов — ~40 800 $ за объект в среднем (цены-на-квартиры-больше-не-скрыть). Вместе с Джалом и Восток-5 — заметный рост цен на фоне нехватки площадок в центре<span class="cites"><span class="cite">упадут-цены-на-недвижимость-данные-госрегистра-2025</span></span></p></div><div class="subsection"><h3 class="sub-title">Учкун</h3><p class="para"><strong>Цена:</strong> ~$38 000 за однокомн. 104-й серии на первом/последнем этаже (2023–2024) (куда-выгоднее-вложить-деньги-в-20232024-nqjiuj_yuyo). Дома 105-й серии — в том же районе.</p></div><div class="subsection"><h3 class="sub-title">Район у ошского рынка (север бишкека)</h3><p class="para"><strong>Экология/грунты:</strong> грунты сильно водонасыщенные (глина и вода), галечниковых зон почти нет — по нормам можно строить только малоэтажные дома<span class="cites"><span class="cite">new-buildings-in-bishkek-whats-going-on-near-the-osh-bazaar-xVVmHdkIgWw</span></span></p><p class="para"><strong>Инфраструктура и транспорт:</strong> советские водоотводные каналы («орыки») во многом утрачены из-за хаотичной застройки, частично восстанавливаются; район «ещё не развит» — нет ТЦ, в основном рынки (там же).</p><p class="para"><strong>Для кого подходит:</strong> минус для одних покупателей, плюс для тех, кто уже привязан к этой части города.</p></div><div class="subsection"><h3 class="sub-title">9 микрорайон</h3><p class="para"><strong>Особенности/риски:</strong> коммерческое помещение у сформированной «точки тусовки» (супермаркет + базарчик) стоит втрое дороже аналогичного через дорогу<span class="cites"><span class="cite">денис-гайворонский-ceo-kulikov-миром-правят-маркетинг-и-рите-Dk8QkUhLF2E</span></span></p></div><div class="subsection"><h3 class="sub-title">10 микрорайон</h3><p class="para"><strong>Экология/грунты:</strong> южнее города проходит Иссык-Атинский тектонический разлом; после распада СССР зону пересмотрели и сократили, в зоне признанного активным разлома разрешения на строительство не выдаются<span class="cites"><span class="cite">когда-ждать-следующее-землетрясение-ответ-эксперта-сейсмолог-SJkZ7Eiau24</span></span></p><p class="para"><strong>Особенности/риски:</strong> южнее 10-го мкр снесён недостроенный (до 3 этажей) дом из-за отсутствия разрешения в запретной сейсмозоне (там же).</p></div><div class="subsection"><h3 class="sub-title">4 микрорайон</h3><p class="para"><strong>Особенности/риски:</strong> быстрее всего продаются квартиры (в среднем 11 дней) — много объектов 104-й серии, рядом Ортосайский рынок<span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></p></div><div class="subsection"><h3 class="sub-title">Ул. гагарина / ул. скрябина / пр. айтматова / маликова 91 (программа гик)</h3><p class="para"><strong>Цена:</strong> Гагарина — ГИК строит 5000 квартир (дешёвые-квартиры-от-гик-очередь-за-квартирой-от-государства-FGzcmGEwUo4). Скрябина — 550 квартир, для дольщиков ~850 $/м² (гик-отвечает-на-вопросы-когда-сдадут-квартиры...). Айтматова — для дольщиков ~950 $/м² (там же). Маликова 91 (ЖК «Мурас») — ранее по 750 $/м² (квота закончилась), первая очередь 980 квартир/11 блоков, в народе «муравейник» (там же).</p><p class="para"><strong>Для кого подходит:</strong> участники госпрограммы долевой ипотеки, ищущие цену ниже рынка.</p></div><div class="subsection"><h3 class="sub-title">Южная часть города (жк «тумак»)</h3><p class="para"><strong>Цена:</strong> ~19 га, ~8100 квартир; готовое жильё 1600–2100 $/м², на котловане 1100–2000 $/м²; новый проект ГИК предлагается на 20–30% дешевле рынка (1400 $/м² для дольщиков, ~700 $/м² для очередников)<span class="cites"><span class="cite">гик-отвечает-на-вопросы-когда-сдадут-квартиры-можно-ли-им-до-DaKlPJ306O0</span></span></p></div><div class="subsection"><h3 class="sub-title">Район киргизия-1 (жк «фламинго» и др.)</h3><p class="para"><strong>Цена:</strong> в 2021–2022 гг. квартиры продавались по 630–670 $/м², на 2024 г. рыночная цена выросла до 850–900 $/м²<span class="cites"><span class="cite">разборки-с-новым-белым-домом-и-жк-фламинго---такого-никогда-Hk_6jphDuBk</span></span></p><p class="para"><strong>Особенности/риски:</strong> мэрия начала отзывать разрешительные документы у застройщиков многоэтажек, возводимых вопреки решению градостроительного совета (bgp-4-who-sold-155-hectares-of-land-on-the-pivotary-highway-OHNk0atOtrw). Несмотря на запрет, разрешения получили ЖК «Кыргызстан» (Urbis Group), клубный дом «Манас», ЖК «Фламинго» (Dream House) (там же). После ажиотажа вокруг нового Белого дома участок стал «лакомым куском» для застройщиков вроде «Роял»<span class="cites"><span class="cite">разборки-с-новым-белым-домом...</span></span></p></div><div class="subsection"><h3 class="sub-title">Арча-бешик / интернационал (интимах)</h3><p class="para"><strong>Особенности/риски:</strong> несмотря на запрет градсовета, разрешения на многоэтажки получили клубный дом «Евразия» (Масла Строй) и клубный дом «Консул» (Royal Construction) (bgp-4-who-sold-155-hectares-of-land-on-the-pivotary-highway-OHNk0atOtrw). Жители жалуются на застройку без учёта «розы ветров» — запах, ограничение проезда (там же). Многоквартирный дом построен без согласования канализации — используется выгребная яма с откачкой насосом<span class="cites"><span class="cite">apartment-too-cheap-here-is-what-is-really-happening-with-th-jsvbpE5IOXw</span></span></p></div><div class="subsection"><h3 class="sub-title">Парк имени ататюрка (район)</h3><p class="para"><strong>Особенности/риски:</strong> мэрия постановлением №60 от 12.04.2024 отменила постановление №889 от 2003 г. о выделении земли под парком — угроза сноса домов (ЖК по ул. Малдыбаева 54а/54Б, ~250 квартир) и частного сектора (dismantling-on-may-20---will-the-owners-of-250-apartments-an-kdJ2ILWWZAo). Земля под этим ЖК у застройщика «Арек строй» на праве пользования по «зелёной книге» на 49 лет, до 2052 г. (там же). ЖК из 260 квартир (в основном трудовые мигранты, купившие 20+ лет назад) получили уведомления об освобождении территории (new-land-law-what-every-kyrgyz-citizen-needs-to-know-osk-gSKLs3iMjuc). Ататюрк также назван неожиданно дорогим районом по аренде — 866 $/м²<span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></p></div><div class="subsection"><h3 class="sub-title">Микрорайон солнечный</h3><p class="para"><strong>Особенности/риски:</strong> 9-этажный дом подключён к солнечным коллекторам и тепловым насосам, без центрального отопления; за 7 месяцев экономия 550 тонн угля (по-домам-с-оск-кандидат-в-президенты-показал-как-он-живет-w2XsmGKXk80). Для квартиры 82 м² счёт за отопление/ГВС ~3894 сом/мес (из них 800 сом — погашение долга за оборудование) — сопоставимо с субсидируемым тарифом ТЭЦ.</p></div><div class="subsection"><h3 class="sub-title">Колония-47</h3><p class="para"><strong>Особенности/риски:</strong> застраивается быстрыми темпами, заявлено ~5000 квартир, но по планам предусмотрена только одна школа на район (kyk1iXvkqwA).</p></div><div class="subsection"><h3 class="sub-title">Аларча</h3><p class="para"><strong>Особенности/риски:</strong> появление ТЦ и парка спровоцировало рост движения и цен в районе (kyk1iXvkqwA).</p></div><div class="subsection"><h3 class="sub-title">Кара-джал</h3><p class="para"><strong>Особенности/риски:</strong> рядом с частным участком героя видео в 2013–2014 гг. без разрешительной документации начали строить многоэтажный (по документам 5-этажный) дом на землях, не отведённых под многоэтажную застройку; длительные суды о сносе (2018–2019) (J05a7pTHIs4).</p></div><div class="subsection"><h3 class="sub-title">Джал-ала</h3><p class="para"><strong>Особенности/риски:</strong> ЖК со спорным земельным участком (судебный спор) легализован Госстроем — процесс занял ~5 месяцев, жильцы живут в доме уже ~10 лет<span class="cites"><span class="cite">будут-ли-сносить-дома-у-которых-нет-документов-откровенный-р-62cdveKKxKg</span></span></p></div><div class="subsection"><h3 class="sub-title">Ул. иманалиева (район школы «газпром», жк «элемент»)</h3><p class="para"><strong>Цена:</strong> рыночная цена жилья доходит до ~10 000 $/м²; целевое назначение земли под объектом — сельскохозяйственное, не изменено под жилую застройку<span class="cites"><span class="cite">для-кого-н-групп-строит-этот-дом-что-скрывают-в-документах-п-ii4c2qRbQhE</span></span></p></div><div class="subsection"><h3 class="sub-title">Советская / донецкая (жк «гравити» / «меридиан»)</h3><p class="para"><strong>Особенности/риски:</strong> расположен выше Южной магистрали, рядом три парка, участок 92 сотки, три блока по 25 и 15 этажей, отопление газовое от общей котельной<span class="cites"><span class="cite">для-кого-н-групп-строит-этот-дом...</span></span></p></div><div class="subsection"><h3 class="sub-title">Ул. советская (долгострой «мастер групп»)</h3><p class="para"><strong>Особенности/риски:</strong> стройка стоит уже 10 лет, в проекте 126 дольщиков, суммарно вложивших $26 млн<span class="cites"><span class="cite">дольщики-долгостроя-на-советской-выиграли-суд-как-такое-возм-fctYj0aWJCg</span></span></p></div><div class="subsection"><h3 class="sub-title">Проспект советская (жк «венеция», «вегас»)</h3><p class="para"><strong>Особенности/риски:</strong> канализация кластера объектов формально подключена общей трассой нескольких застройщиков, но не подключена к центральной городской магистрали — фактически септик, хотя при продаже заявляется о наличии центральных коммуникаций<span class="cites"><span class="cite">проверили-4-жилых-дома-от-мунара-строй-что-с-документами-кто-bw8qVEyHFeY</span></span></p></div><div class="subsection"><h3 class="sub-title">Ортосайский район</h3><p class="para"><strong>Особенности/риски:</strong> известен случай, когда объект по документам не был заявлен как жилой, а по факту оказался торговым центром — жильцов позже «выгнали с домов»<span class="cites"><span class="cite">где-купить-доступное-жилье-osk-NH3XswJ05D8</span></span></p></div><div class="subsection"><h3 class="sub-title">Джал (суеркулова) — торговый дом с апартаментами</h3><p class="para"><strong>Особенности/риски:</strong> около 80 семей купили жильё, оформленное как «участие в долевом строительстве торгового дома с апартаментами»; целевое назначение земли — «под бизнес и торговый центр», а не под жильё (9oalpTZk3k0).</p></div><div class="subsection"><h3 class="sub-title">Зелёновка (район рынка)</h3><p class="para"><strong>Особенности/риски:</strong> ЖК возле рынка «Зелёновка» оставил ~350 дольщиков без квартир — деньги ушли только на строительство до 2-го этажа, компания обанкротилась в локдаун COVID-19 на фоне роста цен на стройматериалы<span class="cites"><span class="cite">будут-ли-сносить-дома-у-которых-нет-документов-откровенный-р-62cdveKKxKg</span></span></p><p class="para">---</p></div>
+  </div>
+</section>
+<section class="doc-section" id="prochie-upominaniya-edinichnye-fakty">
+  <div class="section-head">
+    <span class="eyebrow">прочие упоминания</span>
+    <h2 class="section-title">Прочие упоминания (единичные факты)</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><ul class="list-plain"><li><strong>Спасовка</strong> (за чертой города) — часть объектов Elite House расположена за пределами городской черты Бишкека<span class="cites"><span class="cite">в-бишкеке-у-99-строительных-компаний-выше-магистрали-зеленая-hU_JMorVsTY</span></span></li><li><strong>Быткай</strong> (север Бишкека) — заболоченная местность, требует свайного фундамента, что резко удорожает строительство; поэтому город не застраивается в этом направлении<span class="cites"><span class="cite">где-купить-доступное-жилье-osk-NH3XswJ05D8</span></span></li><li><strong>Яблоневая роща</strong> — отдел продаж рядом обещает вид на сад без гарантий, что перед домом ничего не построят<span class="cites"><span class="cite">где-купить-доступное-жилье-osk-NH3XswJ05D8</span></span></li><li><strong>Бакай-Ата</strong> — упоминается как район с иными грунтовыми водами; требования к конструкции зависят от сейсмозоны и типа грунта<span class="cites"><span class="cite">денис-гайворонский-ceo-kulikov-миром-правят-маркетинг-и-рите-Dk8QkUhLF2E</span></span></li><li><strong>Ул. Пудовкина</strong> — узкие улицы, уже сейчас проблема с трафиком; не хватает крупного качественного торгового объекта<span class="cites"><span class="cite">земли-нет-как-надо-строить-бизнес-центры-cv1bA9UPHAA</span></span></li><li><strong>Карагачёвая</strong> — аренда частного дома 150 м² (ЛСТК) ~50 000 сом/мес (≈$1200); частный сектор отапливается преимущественно углём из-за моратория на новые подключения газа в верхней части города<span class="cites"><span class="cite">как-живет-дезертир-из-москвы-свой-дом-в-бишкеке-на-деньги-с-VRQOZtmqq0A</span></span></li><li><strong>Раззакова</strong> (район 79б, у Дворца спорта) — аренда квартиры на пике миграционного спроса (2022 г.) 60 000 сом/мес<span class="cites"><span class="cite">как-живет-дезертир-из-москвы...</span></span></li><li><strong>Кок-Джары</strong> (соседние дома) — техпаспорта не выдаются, земля в аренде («зелёная книга»), не в собственности<span class="cites"><span class="cite">квартиры-продал-потратил-на-дубаи-62-квартиры-без-документов-VrPdmOo7wUI</span></span></li><li><strong>Выше Ак-Ордо / между Достоевского и Ахунбаева</strong> — участки выкуплены строительными компаниями и ожидают перевода статуса земли из сельхозугодий под застройку (kyk1iXvkqwA).</li><li><strong>Район Магистраль</strong> (общий термин) — занимает ~14% запросов покупателей, назван растущим по спросу (kyk1iXvkqwA).</li><li><strong>Ак-Ордо / Асанбай</strong> — жители отметили более чистый воздух в этом направлении (how-to-buy-an-apartment-without-money-osk-X4xTU3VmkuA); также названо растущим направлением застройки<span class="cites"><span class="cite">землетрясение-в-кыргызстане-всех-шокировало-как-строит-строй-ebLk4i6sSkY</span></span></li><li><strong>Арча-Бешик / Ортосай</strong> — названы желаемыми районами для покупки квартиры опрошенными жителями<span class="cites"><span class="cite">how-to-buy-an-apartment-without-money-osk-X4xTU3VmkuA</span></span></li><li><strong>Южный микрорайон</strong> и <strong>район Дубового парка / бульвара Дзержинского</strong> — названы желаемыми районами опрошенными жителями<span class="cites"><span class="cite">how-to-buy-an-apartment-without-money-osk-X4xTU3VmkuA</span></span></li><li><strong>Район Киевская/Манас</strong> — старый микрорайон с очень зелёными дворами по сравнению с новыми элитными ЖК<span class="cites"><span class="cite">первый-кыргыз-в-google-вернулся-в-кыргызстан-покупает-кварти-jhcgrvTZW-w</span></span></li><li><strong>Фучика</strong> — цена элитного жилья (дом сдан) ~1000 $/м²<span class="cites"><span class="cite">не-покупай-квартиру-в-бишкеке-пока-не-посмотришь</span></span></li><li><strong>6/11/12 мкр (набережная)</strong> — рядом высоковольтная ЛЭП, расстояние до опоры 14 м при нормативе 20 м; более высокая цена объясняется застройщиком дополнительной инфраструктурой (мост, мини-набережная)<span class="cites"><span class="cite">об-этом-вам-не-расскажут-в-офисе-продаж</span></span></li><li><strong>Горького (район Алматинки)</strong> — объект Elite House, 880 $/м²<span class="cites"><span class="cite">elite-house-answers-will-the-affected-shareholders-get-their-6x6pjTtdi20</span></span></li></ul><p class="para">---</p><p class="para">*Примечание: цены и факты приведены на момент записи соответствующих видео и могли измениться. Названия районов сохранены так, как они звучали в источниках — где топонимика могла пересекаться (например, различные написания «Кокжар»/«Кок-Джары»), факты сгруппированы с осторожностью и не объединены без явных оснований.*</p></div>
+  </div>
+</section>
+
+      <footer class="doc-footer">
+        <p>Собрано по 312 видео канала Baha OSK — только упоминания конкретных названных районов/микрорайонов. Пометки в скобках — короткие идентификаторы исходных видео-заметок. Не покрывает районы, которые не упоминались в разобранных видео. Документ не является инвестиционной консультацией.</p>
+      </footer>
+    </main>
+  </div>
+</div>

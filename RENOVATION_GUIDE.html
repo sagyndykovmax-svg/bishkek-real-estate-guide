@@ -1,0 +1,398 @@
+<title>Гайд по ремонту и отделке в Бишкеке</title>
+<h1 class="sr-only">Гайд по ремонту и отделке в Бишкеке — ПСО против под ключ, расценки бригад, на чём не экономить, выбор подрядчика, чек-лист приёмки, собрано из видео канала Baha OSK</h1>
+<style>
+:root {
+  --bg: #EDEEE5;
+  --paper: #F7F7F0;
+  --paper-2: #F1F2E9;
+  --ink: #23261E;
+  --ink-2: #565A48;
+  --ink-3: #8B8F79;
+  --line: #D8D9CB;
+  --line-strong: #C2C4B0;
+  --accent: #2C4A6E;
+  --accent-ink: #16283C;
+  --accent-bg: #E1E8EE;
+  --danger: #9B3A2C;
+  --danger-ink: #5C2118;
+  --danger-bg: #F3E2DC;
+  --good: #3E6B47;
+  --good-ink: #223B28;
+  --good-bg: #E4EBE0;
+  --gold: #8C6A1E;
+  --gold-ink: #4E3B10;
+  --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', 'PT Serif', serif;
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1C17;
+    --paper: #212319;
+    --paper-2: #262819;
+    --ink: #E7E7D9;
+    --ink-2: #ABAE97;
+    --ink-3: #797D68;
+    --line: #34362A;
+    --line-strong: #454736;
+    --accent: #8FB2D6;
+    --accent-ink: #DCE8F2;
+    --accent-bg: #253747;
+    --danger: #D98F7C;
+    --danger-ink: #F4DDD5;
+    --danger-bg: #402720;
+    --good: #97C79E;
+    --good-ink: #DCEBDD;
+    --good-bg: #24371F;
+    --gold: #D6B463;
+    --gold-ink: #F1E2B8;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720; --good: #97C79E; --good-ink: #DCEBDD;
+  --good-bg: #24371F; --gold: #D6B463; --gold-ink: #F1E2B8;
+}
+:root[data-theme="light"] {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC; --good: #3E6B47; --good-ink: #223B28;
+  --good-bg: #E4EBE0; --gold: #8C6A1E; --gold-ink: #4E3B10;
+}
+* { box-sizing: border-box; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.doc-wrap {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-frame {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 232px minmax(0, 760px);
+  gap: 56px;
+  padding: 2.5rem 1.5rem 5rem;
+}
+@media (max-width: 880px) {
+  .doc-frame { grid-template-columns: 1fr; gap: 24px; padding: 1.5rem 1rem 3rem; }
+}
+.masthead {
+  border-bottom: 1px solid var(--line-strong);
+  padding: 0 0 1.75rem;
+  margin-bottom: .25rem;
+}
+.masthead .stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+.stamp {
+  width: 34px; height: 34px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-ink);
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+.doc-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.masthead h1.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.masthead .dek {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  max-width: 62ch;
+  margin: 0 0 1.1rem;
+}
+.masthead .meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.masthead .meta-row b { color: var(--ink-2); font-weight: 500; }
+.toc-rail {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  padding-top: .4rem;
+}
+@media (max-width: 880px) {
+  .toc-rail { position: static; padding: 1rem 0; border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+}
+.toc-rail .toc-heading {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--ink-3);
+  margin: 0 0 .9rem;
+}
+.toc-rail ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.toc-rail a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 8px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.toc-rail a:hover { background: var(--paper-2); color: var(--ink); }
+.toc-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+.doc-section {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 2.1rem;
+  margin-top: 2.1rem;
+}
+.doc-section:first-of-type { margin-top: 0; }
+.section-head { margin-bottom: 1.4rem; }
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 3px 9px;
+  border-radius: 3px;
+  margin-bottom: .8rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.28;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.subsection { margin-bottom: 1.9rem; }
+.subsection:last-child { margin-bottom: 0; }
+.sub-title {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--ink);
+  margin: 0 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--line);
+}
+.para {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 .9rem;
+}
+.list-plain, .list-steps, .list-flags {
+  margin: 0 0 .9rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list-plain li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 16px;
+  position: relative;
+}
+.list-plain li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 5px; height: 5px;
+  background: var(--ink-3);
+}
+.list-steps { counter-reset: step; }
+.list-steps li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 34px;
+  position: relative;
+  counter-increment: step;
+}
+.list-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 1px;
+  width: 22px; height: 22px;
+  border: 1px solid var(--good);
+  color: var(--good-ink);
+  background: var(--good-bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 3px;
+}
+.redflags-block {
+  border: 1px solid var(--danger);
+  background: var(--danger-bg);
+  border-radius: 4px;
+  padding: 1.1rem 1.3rem 1.2rem;
+}
+.redflags-block .sub-title {
+  color: var(--danger-ink);
+  border-bottom-color: color-mix(in srgb, var(--danger) 40%, transparent);
+}
+.list-flags li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 18px;
+  position: relative;
+  color: var(--danger-ink);
+}
+.list-flags li::before {
+  content: "\2715";
+  position: absolute;
+  left: 0; top: 1px;
+  font-size: 11px;
+  color: var(--danger);
+}
+strong { font-weight: 500; color: var(--ink); }
+.redflags-block strong { color: var(--danger-ink); }
+.cites {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+.cite {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 1px 5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.redflags-block .cite {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: var(--danger-ink);
+  opacity: .75;
+}
+.doc-footer {
+  border-top: 1px solid var(--line-strong);
+  margin-top: 3rem;
+  padding-top: 1.3rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  line-height: 1.8;
+}
+.doc-footer a { color: var(--accent); }
+</style>
+
+<div class="doc-wrap">
+  <div class="doc-frame">
+    <nav class="toc-rail" aria-label="Оглавление">
+      <p class="toc-heading">Оглавление</p>
+      <ul>
+        <li><a href="#pso-vs-pod-klyuch-chto-vhodit"><span class="toc-code">01</span><span class="toc-label">Псо vs под ключ: что входит</span></a></li><li><a href="#realnye-rascenki-brigad-i-materialov"><span class="toc-code">02</span><span class="toc-label">Реальные расценки бригад и материалов</span></a></li><li><a href="#na-chem-nelzya-ekonomit"><span class="toc-code">03</span><span class="toc-label">На чём нельзя экономить</span></a></li><li><a href="#kak-vybrat-podryadchika"><span class="toc-code">04</span><span class="toc-label">Как выбрать подрядчика</span></a></li><li><a href="#chek-list-priemki"><span class="toc-code">05</span><span class="toc-label">Чек-лист приёмки</span></a></li>
+      </ul>
+    </nav>
+    <main>
+      <header class="masthead">
+        <div class="stamp-row">
+          <div class="stamp" aria-hidden="true">РЕМ</div>
+          <span class="doc-id">досье № BSH-REN-2026 &middot; ремонт / бишкек</span>
+        </div>
+        <h1 class="title">Гайд по ремонту и отделке в Бишкеке</h1>
+        <p class="dek">ПСО vs под ключ, реальные расценки бригад и материалов, на чём нельзя экономить, как выбрать подрядчика и чек-лист приёмки. Собрано из тех же 312 видео Baha OSK.</p>
+        <div class="meta-row">
+          <span><b>Источник:</b> 257 фактов из 312 видео Baha OSK</span>
+          <span><b>География:</b> Бишкек и упомянутые сравнения</span>
+          <span><b>Разделов:</b> 5</span>
+        </div>
+      </header>
+
+      
+<section class="doc-section" id="pso-vs-pod-klyuch-chto-vhodit">
+  <div class="section-head">
+    <span class="eyebrow">раздел 01 / ПСО vs под ключ</span>
+    <h2 class="section-title">Псо vs под ключ: что входит</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Что такое псо (предчистовая отделка / самоотделка)</h3><ul class="list-plain"><li><strong>ПСО</strong> («под самоотделку») — квартира продаётся без ремонта, отделку покупатель делает полностью за свой счёт; в договоре застройщика срок сдачи «под ПСО» указывается отдельно от срока ввода дома в эксплуатацию<span class="cites"><span class="cite">куда-выгоднее-вложить-деньги-в-20232024</span><span class="cite">how-to-buy-an-apartment-in-bishkek-safely</span><span class="cite">5-ошибок---что-не-нужно-делать-при-покупке-квартиры-в-бишкек</span></span></li><li>Типовой набор ПСО: <strong>стяжка пола</strong>, оштукатуренные стены, разведённая электропроводка, коммуникационные трубы (слив, вытяжка на кухне, газ)<span class="cites"><span class="cite">elite-apartment-with-a-view-of-the-barracks-bishkek</span></span></li><li>Пример конкретного набора («Авангард Сити»): электропроводка, освещение, розетки, отопление с радиаторами, окна, стяжка пола, штукатурка, подводка всех коммуникаций (jQLGIio3k7c)</li><li>Что НЕ входит в ПСО: сантехника, кухонное оборудование, электроплита, межкомнатные двери — только оштукатуренные стены, входная дверь и стеклопакеты<span class="cites"><span class="cite">думал-будет-все-гладко-а-вышло-как-ош</span></span></li><li>В доме «Авангард»: проводка и стяжка сделаны, окна и обычные межкомнатные двери стояли, но <strong>входная дверь в комплект не входила</strong><span class="cites"><span class="cite">вот-как-на-самом-деле-живут-в-домах-от-авангард</span></span></li><li>Высота потолков под ПСО обычно <strong>~315–320 см</strong> (по несущей ~290 см); холодная/горячая вода и вентиляция уже подведены, чистовой отделки нет<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Пол в санузле под ПСО намеренно не заливается стяжкой — разводку сантехники и тёплый пол делает сам жилец<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span><span class="cite">проверка-квартиры-псо-от-sfb</span></span></li><li>Радиаторы отопления в ПСО иногда не монтируют заранее — оставляют пустой канал/штробу, чтобы владелец выбрал тип радиатора сам<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Газоснабжение в ПСО ограничено точками под котёл и варочную панель (стояк + отсекающий клапан); сам котёл устанавливает жилец<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb</span></span></li><li>Окна в ПСО (пример SFB) пятикамерные, но без подоконников и без «мультифункционального» открывания<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb</span></span></li><li>Гидроизоляция мокрых зон по действующим нормам не обязательна и в ПСО не закладывается, если не прописана в проектной документации<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb</span></span></li><li>В Узбекистане по закону запрещено сдавать новостройку «голой коробкой» — минимум черновая отделка (выровненный потолок, перегородки, нормы пожбезопасности) (LalIx3hZVHg)</li></ul></div><div class="subsection"><h3 class="sub-title">Что входит в «под ключ»</h3><ul class="list-plain"><li>Госпрограмма ГИК: сдаётся под ключ — сантехника, межкомнатные двери, полы, стены<span class="cites"><span class="cite">дешёвые-квартиры-от-гик-очередь-за-квартирой-от-государства</span></span></li><li>ЖК «Тумар» (стандарт-класс): готовая отделка, техпаспорт выдаётся сразу при покупке<span class="cites"><span class="cite">breaking-news-how-a-construction-bloggers-meeting-with-the-c</span></span></li><li>«Comfort Plus» (Ташкент): ремонт под ключ уже включён в цену <strong>1000–1100 $/м²</strong> (LalIx3hZVHg)</li><li>«Ассалом сохил» / Голден Хаус (Ташкент): ремонт + кухонная мебель (без мягкой мебели), <strong>800 $/м²</strong><span class="cites"><span class="cite">HMMI8wj0tUw</span><span class="cite">жилой-комплекс-greenwich-британский-квартал-в-ташкенте</span></span></li><li>Турция: жильё почти всегда сдаётся под ключ — чистовая отделка, ламинат/плитка, сантехника и кухня установлены; понятия «черновая отделка» в турецких новостройках нет<span class="cites"><span class="cite">покупка-недвижимости-в-турции-плюсы-минусы-и-документы</span></span></li><li>Северный Кипр: на выбор — чистовая «под ключ» (сантехника, унитаз, водонагреватель) либо полная меблировка и техника<span class="cites"><span class="cite">massive-real-estate-buying-spree-in-northern-cyprus-why</span></span></li><li>ЖК «Арт Сквер» (N-Group): без этапа ПСО — все 96 квартир сразу сданы с полным ремонтом<span class="cites"><span class="cite">честный-разговор-с-н-групп</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Разница в цене</h3><ul class="list-plain"><li>Черновая + чистовая отделка без мебели и техники — в среднем <strong>240 $/м²</strong>; ремонт «под ключ» с мебелью и техникой — в среднем <strong>400 $/м²</strong><span class="cites"><span class="cite">ремонт-за-20-минут-бишкек</span></span></li><li>ПСО по <strong>~700 $/м²</strong> → плюс <strong>150–200 $/м²</strong> до чистового состояния без мебели<span class="cites"><span class="cite">ремонт-за-20-минут-бишкек</span></span></li><li>Пример: <strong>$38 000</strong> за ПСО ~40 м² vs <strong>$60 000</strong> за аналог 45–50 м² с ремонтом<span class="cites"><span class="cite">куда-выгоднее-вложить-деньги-в-20232024</span></span></li><li>Пример: ПСО 55 м² по <strong>$1000/м²</strong> ($65 000) → после ремонта <strong>≈$70 000</strong> (+$5 000)<span class="cites"><span class="cite">куда-выгоднее-вложить-деньги-в-20232024</span></span></li><li>Пример: ПСО бизнес-класса ~50 м² за <strong>$52 000</strong> → после ремонта (с перепланировкой в студию) <strong>$65 000–70 000</strong> (+$13 000–18 000)<span class="cites"><span class="cite">куда-выгоднее-вложить-деньги-в-20232024</span></span></li><li>Elite House: ПСО <strong>~750 $/м²</strong> vs готовая «под ключ» квартира (с техникой, мебелью, посудой) <strong>~1000 $/м²</strong><span class="cites"><span class="cite">visiting-elite-house-green-book</span></span></li><li>Студия 51 м² за $55 000 (~1000 $/м²): ПСО <strong>~850 $/м²</strong>, чистовая отделка <strong>~150 $/м²</strong>, техника <strong>~100 $/м²</strong><span class="cites"><span class="cite">где-купил-квартиру-и-за-какую-цену</span></span></li><li>Готовая студия 34 м² с мебелью и техникой на Кипре — <strong>~2000 $/м²</strong><span class="cites"><span class="cite">где-купил-квартиру-и-за-какую-цену</span></span></li><li>ПСО на пересечении Панфилова/Льва Толстого — от <strong>750 $/м²</strong>, до 800–850 $/м² для малых квартир<span class="cites"><span class="cite">which-apartment-should-i-buy-in-bishkek</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Региональная практика</h3><ul class="list-plain"><li>BI Group показывает в шоуруме «White Box» (предчистовая отделка) как отдельный формат сдачи<span class="cites"><span class="cite">bi-group-received-a-public-audit</span></span></li><li>ЖК «Новый Сити» (Нур-Султан): улучшенная черновая — выровненные оштукатуренные белые стены, готовые под обои/ламинат, без капремонта стен<span class="cites"><span class="cite">how-to-buy-an-apartment-in-nur-sultan-astana-18-l</span></span></li><li>ЖК Green Park: версия «комфорт плюс» отличается алюминиевыми окнами, декоративной штукатуркой фасада и керамогранитом вместо пластиковых окон и обычной отделки<span class="cites"><span class="cite">ikhlas-full-version</span></span></li><li>Гринвич (Ташкент): бизнес-класс без отделки («свои коробки»), комфорт-класс — с готовым ремонтом<span class="cites"><span class="cite">жилой-комплекс-greenwich-британский-квартал-в-ташкенте</span></span></li><li>Алмазор Сити (2-я фаза): <strong>~7,5 млн сум/м²</strong> при 100% оплате, все квартиры с готовым ремонтом, не под ПСО (LalIx3hZVHg)</li><li>ЖК «Кокжар» (Ихлас): под самоотделку; старт ремонта разрешён через месяц после покупки<span class="cites"><span class="cite">construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm</span></span></li><li>«Французский квартал» и «Монако» (Авангард Стиль): сдаются под самоотделку, не под ключ<span class="cites"><span class="cite">как-работает-авангард-стиль</span></span></li><li>Таунхаус: стандартная отделка включала ламинат даже в прихожей и мокрых зонах — дизайнер счёл это ошибкой застройщика и заменил на керамогранит<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk</span></span></li><li>Стадия ПСО в графике рассрочки требует наибольшего первого взноса — <strong>$40 000–45 000+</strong>, больше чем на этапе котлована или середины стройки<span class="cites"><span class="cite">как-купить-квартиру-в-2025</span></span></li><li>Совет: покупать квартиру с готовым ремонтом, а не под самоотделку — иначе годами живёшь среди соседского ремонта (шум, пыль)<span class="cites"><span class="cite">что-будет-с-ценами-на-недвижимость-в-бишкеке</span></span></li><li>Дизайн-проект можно заказать заранее: застройщик за свой счёт возводит межкомнатные перегородки по проекту дизайнера ещё до сдачи под ПСО, экономя демонтаж/монтаж после получения ключей<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Джал (Суеркулова): в цену заложены цементно-песчаная стяжка, отделочные работы, наружные окна и двери, радиаторы, электропакет, подключение газа со счётчиком, хол./гор. водоснабжение, канализация, телекоммуникации, малярные и облицовочные работы, укладка ламината (9oalpTZk3k0)</li><li>Мастер Нургаза выкупает квартиры на этапе строительства, делает ремонт под ключ (материалы + работа) и перепродаёт с наценкой<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Документы и приёмка</h3><ul class="list-plain"><li>Акт приёма-передачи квартиры под ПСО должен сопровождаться исполнительной документацией — исполнительной съёмкой (например, актом раскладки труб на воду/отопление) по всей инженерии квартиры<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li></ul></div>
+  </div>
+</section>
+<section class="doc-section" id="realnye-rascenki-brigad-i-materialov">
+  <div class="section-head">
+    <span class="eyebrow">раздел 02 / расценки</span>
+    <h2 class="section-title">Реальные расценки бригад и материалов</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Ремонт «под ключ» — общий диапазон цен</h3><ul class="list-plain"><li>Средний ремонт «под ключ» под сдачу/продажу — <strong>100–150 $/м²</strong> в зависимости от материалов<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>На объекте 85 м² ремонт без кухни — <strong>80–90 до 130 $/м²</strong><span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>Работы бригады + черновые материалы (без чистовых) — <strong>120–130 $/м²</strong><span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>После сдачи в ПСО ремонт в среднем — <strong>100–200 $/м²</strong><span class="cites"><span class="cite">how-to-buy-an-apartment-in-bishkek-safely-the-most-complete-t_0NiQzPmpQ</span></span></li><li>Самостоятельная отделка от разных бригад: <strong>от 50 $/м²</strong> (непроверенные) до <strong>100 $/м²</strong> (качественная бригада) и до <strong>300 $/м²</strong> за дорогой сегмент<span class="cites"><span class="cite">visiting-elite-house-green-book</span></span></li><li>Полная стоимость сверх цены жилья под самоотделку (отделка + мебель + техника + посуда) — <strong>700–900 $/м²</strong><span class="cites"><span class="cite">visiting-elite-house-green-book</span></span></li><li>Флиппинг: «под черновую» (сантехника с нуля) — <strong>100–150 $/м²</strong>; «под чистовую» с мебелью — <strong>от 250 $/м²</strong><span class="cites"><span class="cite">бгп-5-горят-многоэтажки</span></span></li><li>Ориентир при покупке жилья без отделки — <strong>~250 $/м²</strong> для «среднего» ремонта<span class="cites"><span class="cite">как-купить-квартиру-в-2025-5HSpwicf0xY</span></span></li><li>Качественный ремонт «под ключ» с мебелью и техникой в стандарт-классе — <strong>от ~400 $/м²</strong><span class="cites"><span class="cite">какая-строительная-компания-бросает-вызов-5pi4JgKk-IA</span></span></li><li>Чистовой ремонт под ключ (без мебели) — <strong>350–450 $/м²</strong>; эконом-вариант — <strong>от 300 $/м²</strong><span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Полностью готовый ремонт с мебелью, шторами, коврами (у дизайн-студии) — <strong>500 $/м²</strong><span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Черновая+чистовая (материалы выше среднего) — <strong>240 $/м²</strong>; под ключ с мебелью и техникой — <strong>400 $/м²</strong><span class="cites"><span class="cite">ремонт-за-20-минут-бишкек</span></span></li><li>Отделка 120 м² в ЖК «Байтур Билдинг» — <strong>~650 $/м²</strong>, сделана за ~20 дней (i7FMpl7Y7yk)</li><li>Ремонт однушки 43 м² под самоотделку — <strong>~100 $/м²</strong> (~4 500 $ всего) (lKQdCLb7fuo)</li><li>Рыночная цена работ в Бишкеке: стандарт — <strong>2500–3500 сом/м²</strong>; премиум (сложные потолки, электрика) — <strong>4000–5000 сом/м² (~100 $/м²)</strong><span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li><li>Предложения от <strong>1000–1500 сом/м²</strong> — часто новички «набивающие руку», сигнал риска по качеству/срокам<span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li><li>Средний ремонт (работа+материалы) — <strong>~100 $/м²</strong>; на 68 м² — <strong>~6800 $</strong>; при экономии можно уложиться в <strong>3,5–5 тыс. $</strong><span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li><li>Расценки бригад Бишкека — <strong>от 50 до 100 $</strong><span class="cites"><span class="cite">перед-тем-как-купить-квартиру-в-бишкеке-знай-это-iUrej0XQ87g</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Кейсы с итоговым бюджетом</h3><ul class="list-plain"><li>ЖК «Французский квартал»: ремонт с мебелью и техникой обошёлся в <strong>~100 000 $</strong>, по текущим ценам вышел бы <strong>~150 000 $</strong> (50–60% от стоимости квартиры)<span class="cites"><span class="cite">заплатил-12000-сверху-и-потерял-вид-на-горы-вся-правда-о-жк</span></span></li><li>Телека (140 м², ДДУ 2013 г.): план <strong>25 000 $</strong>, факт <strong>43 000 $</strong> (с техникой и мебелью), итоговые вложения в квартиру с ремонтом — <strong>~125 000 $</strong> (8bmmgpx7S1o)</li><li>ЖК «Алтын Булак» (70 м²): квартира <strong>~50 000 $</strong> + ремонт под ключ <strong>12 000–14 000 $</strong> = итог <strong>~65 000 $</strong> (E87isTVUGwA)</li><li>Ремонт, стоивший <strong>~35 000 $</strong> в 2020 г., подорожал в <strong>2,5–3 раза</strong> к текущему моменту<span class="cites"><span class="cite">что-будет-с-ценами-на-недвижимость-в-бишкеке-ijtYaV9IYok</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Материалы — обои, плитка, краска, ламинат</h3><ul class="list-plain"><li>Обои: <strong>600–1000 сом</strong> (дешёвые) до <strong>5000–6000 сом</strong> (дорогие); использованы обои «по 2000» как средний вариант<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>Немецкие обои под покраску — <strong>3170–4500 сом/рулон</strong> (10 м); коллекционные 3D-обои — <strong>до 15 000 сом/рулон</strong><span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Кафель: испанский <strong>~200 000 сом/м²</strong>, индийский аналог — <strong>~85 000 сом/м²</strong><span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Испанская плитка: <strong>819 сом/м²</strong> (базовая) до <strong>6510 сом/м²</strong> (декоративная); крупноформатная плитка (120×260 см) — <strong>45 000–50 000 сом/плита</strong><span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Краска Flügger: банка <strong>~18 000 сом</strong> на 60 м² в 2 слоя; на 200–250 м² стен — <strong>4 банки, ~70 000 сом</strong><span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Фотообои: полотно 4×3 м — <strong>11 200–99 000 сом</strong>; цветопроба — <strong>250 сом</strong>, 2 дня<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Ламинат «с фаской» дороже, но презентабельнее; диагональ/«ёлочка» — запас <strong>~15%</strong>, прямая укладка — <strong>~10%</strong><span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Напольное покрытие: разброс <strong>700–5800 сом/м²</strong><span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Общий рост цен на стройматериалы за время растянутого ремонта — <strong>~30%</strong><span class="cites"><span class="cite">ремонт-за-20-минут-бишкек</span></span></li><li>Прогноз: работа останется прежней в цене, материалы подорожают на <strong>2–3%</strong>, не на 10–15%<span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li><li>Российские межкомнатные двери подорожали с <strong>~7 до ~8</strong> условных единиц<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Инженерные системы и прочие позиции</h3><ul class="list-plain"><li>Классическая система фильтрации воды (10 л) — <strong>20 000–42 000 сом</strong>; обслуживание — <strong>2 600 сом/год (~216 сом/мес)</strong><span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Базальтовая шумоизоляция между квартирами на однушку — <strong>~20–25 тыс. сом</strong><span class="cites"><span class="cite">ikhlas-full-version-OqzAW43mAhY</span></span></li><li>Электрощиток в неэконом-сегменте — <strong>до 7500–8000 сом</strong>, зависит от числа точек освещения/розеток<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Приточная вентиляция в кирпичную стену — <strong>4500 сом</strong>; полная системная на всю квартиру — <strong>~126 000 сом</strong> без фильтра<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Акриловая ванна Триton (гарантия 25 лет) + унитаз с крышкой из дюропласта — акция <strong>19 400 сом</strong><span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Доплата за поворотно-откидной механизм окна — <strong>~100 $/окно</strong><span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Доработка окна (подоконник + сложное открывание) при ПСО — <strong>~20 $/окно</strong><span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Шумоизоляция пола сверх застройщика — <strong>~40 сом/м²</strong><span class="cites"><span class="cite">почему-все-хотят-жить-тут-проверка-объекта-выше-магистрали-о-PhtEaerxv_0</span></span></li><li>Замена разбитого стеклопакета — <strong>~15 000 сом (200–250 $)</strong><span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Клинкерный кирпич (турецкий) для облицовки — <strong>~10 000 сом/м² (100+ $)</strong> сверх стоимости стены<span class="cites"><span class="cite">мы-нашли-место-где-строительные-компании-бишкека-тратят-наши-деньги</span></span></li><li>Потолочные молдинги: пенопластовые — <strong>~200 сом/пог. м</strong> (дешевле, но хрупкие); полиуретановые — дороже, прочнее и влагостойкие (OFNLM_K2xXY)</li></ul></div><div class="subsection"><h3 class="sub-title">Дизайн-проект и сроки</h3><ul class="list-plain"><li>Дизайн-проект ремонта — <strong>15 $/м²</strong>, скидка <strong>20%</strong> при площади свыше 100 м²<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Полный дизайн-проект «под ключ» — <strong>~2 месяца</strong>; при спешке можно начинать по рендерам, не дожидаясь чертежей<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Ремонт под ключ с полной сдачей — в среднем <strong>3 месяца</strong> без спешки<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Качественный ремонт 50 м² с соблюдением сроков высыхания — минимум <strong>2 месяца летом, ~3 месяца зимой</strong>; уложиться в 1 месяц нереально<span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Разное — снабжение, рабочая сила, мебель</h3><ul class="list-plain"><li>Себестоимость ремонта у бригады ниже самостоятельной закупки — опт у поставщиков + маржа бригады<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>Подъём стройматериалов на этаж оплачивается отдельной строкой сметы<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>Брусчатка в Алматы: у перекупщика <strong>3000 тенге/м²</strong>, реальная заводская — <strong>1700 тенге/м²</strong> (переплата почти в 2 раза)<span class="cites"><span class="cite">almaty-is-not-for-everyone-how-much-does-land-cost-in-kazakh</span></span></li><li>Заказ мебели у крупных компаний в Алматы — очередь <strong>2–3 месяца</strong>; заказ в Кургане (РФ) — разница в цене <strong>±10%</strong>, без потери качества<span class="cites"><span class="cite">almaty-is-not-for-everyone-how-much-does-land-cost-in-kazakh</span></span></li><li>Привоз рабочего из Узбекистана (перелёт + ПЦР) — <strong>~300 $</strong><span class="cites"><span class="cite">almaty-is-not-for-everyone-how-much-does-land-cost-in-kazakh</span></span></li><li>Заказ мягкой мебели заранее (за несколько месяцев) — экономия <strong>~40%</strong> бюджета на эту статью<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Обстановка мебелью «под ключ» через компанию (Кипр) — <strong>~6000 $</strong>, включая мебель, утварь, технику<span class="cites"><span class="cite">где-купил-квартиру-и-за-какую-цену</span></span></li><li>Бригаду для ремонта в Алматы нанимали узбекскую — ощутимо дешевле местных мастеров<span class="cites"><span class="cite">купил-квартиру-рядом-с-местом-где-крутятся-все-деньги-казахстана</span></span></li><li>Отделка кабинета в пентхаусе: покраска стен <strong>~60 000 сом</strong> (6 слоёв), бамбуковые панели <strong>~6 500 сом/панель</strong> (стена <strong>~20 000 сом</strong>), перегородки кухня/монтажная зона <strong>~3 000 $</strong>, барный диван на заказ <strong>100 000 сом</strong> (готовый аналог — 85 000 сом, не подошёл по размеру), барные стулья <strong>15 000–20 000 сом/шт</strong>, стол на заказ <strong>5 000 сом</strong> (GSU9e8Ljyxc)</li></ul></div>
+  </div>
+</section>
+<section class="doc-section" id="na-chem-nelzya-ekonomit">
+  <div class="section-head">
+    <span class="eyebrow">раздел 03 / не экономить</span>
+    <h2 class="section-title">На чём нельзя экономить</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Черновая подготовка: стены, полы, стяжка</h3><ul class="list-plain"><li>Неровные стены (зазор на выравнивание до <strong>5–6 см</strong>, штукатурный слой до <strong>2,5 см</strong>) требуют доп. рабочих и удорожают ремонт — расход смеси и подъём мешков на этаж<span class="cites"><span class="cite">as-they-say-in-the-people-syrty-zhiltyrak-ichi-kaltyrak-do-n</span></span></li><li>Ровность стен и пола стоит проверять ещё до покупки/приёмки — от этого напрямую зависят будущие затраты на штукатурку и выравнивание<span class="cites"><span class="cite">jQLGIio3k7c</span><span class="cite">что-думают-жители-бишкека...5XXR9hfHkrY</span><span class="cite">шок-край-бишкека-а-цена-как-в-центре-европы-QHj-BYJGVrE</span></span></li><li>Деформационная (демпферная) лента по периметру стяжки — её отсутствие даёт трещины по всей квартире, вплоть до сквозных при перепадах температуры<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Штукатурка должна класться с достаточным количеством цемента и без промерзания раствора (не зимой при открытых окнах) — иначе слой осыпается от нажатия рукой<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Не экономить на черновой подготовке в целом: шумоизоляция, электрика по схеме, выравнивание стен, наливной пол — переделка после чистовой отделки дороже<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Не принимать квартиру под самоотделку с неровными стенами — требовать исправления от застройщика до подписания акта, а не доплачивать за это самому (8bmmgpx7S1o)</li><li>Качество бетона и бригады напрямую влияет на будущие капремонты — некачественный бетон со временем «крошится»<span class="cites"><span class="cite">umXWdYrP_Zo</span><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Гидро- и шумоизоляция</h3><ul class="list-plain"><li>Гидроизоляция в санузле и на кухонном фартуке (<strong>60–70 см</strong>) — цементная, в два слоя (вертикально + горизонтально), тонкий/разбавленный слой не удержит влагу<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Балкон — частая точка протечки: нужна доп. гидроизоляция стыков и швов под стяжкой, которую часто не делают в базовой отделке<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Герметизация стыков гидроизоляции и плитки на балконах/козырьках силиконом/мастикой — без неё вода протекает к соседям снизу<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Дополнительная шумоизоляция между этажами/квартирами нужна независимо от типа дома (панель или монолит) — главный способ решить проблему шума и вибрации<span class="cites"><span class="cite">new-buildings-in-bishkek-whats-going-on-near-the-osh-bazaar-xVVmHdkIgWw</span></span></li><li>В большинстве домов застройщика между квартирами — только воздушная прослойка без базальтового слоя; стоит настаивать на базальтовой прослойке<span class="cites"><span class="cite">ikhlas-full-version-OqzAW43mAhY</span></span></li><li>При повышенной слышимости между квартирами шумоизоляцию стен и пола лучше делать самостоятельно во время ремонта, не полагаясь на застройщика<span class="cites"><span class="cite">купил-квартиру-рядом-с-местом-где-крутятся-все-деньги-казахстана</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Электрика, отопление, вентиляция</h3><ul class="list-plain"><li>Провод в щитке — медный, с маркировкой сечения, плюс УЗО; эконом-застройщики чаще всего экономят именно на оборудовании электрощитового хозяйства<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Все металлические конструкции должны быть загрунтованы — ржавчина от отсутствия грунтовки<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>При некачественной проводке застройщика (силовые кабели сращены из кусков) безопаснее полностью заменить проводку, водопровод и отопление<span class="cites"><span class="cite">заплатил-12000-сверху-и-потерял-вид-на-горы-вся-правда-о-жк</span></span></li><li>Электроплита без заземления опасна — реальный случай удара током владельца квартиры<span class="cites"><span class="cite">проблемы-после-переезда-в-квартиру-советы-от-хозяина-sSDE7m6BOR0</span></span></li><li>Под каждый мощный кухонный прибор — отдельная розетка; несколько приборов на одном проводе могут расплавить его или дать замыкание<span class="cites"><span class="cite">проблемы-после-переезда-в-квартиру-советы-от-хозяина-sSDE7m6BOR0</span></span></li><li>Термоголовки/термоклапаны на радиаторы — без них расход тепла заметно выше при простом включении-выключении котла<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Сечение трубы к радиатору нельзя занижать — через 3–4 года труба забивается технической водой и батарея перестаёт греть<span class="cites"><span class="cite">проблемы-после-переезда-в-квартиру-советы-от-хозяина-sSDE7m6BOR0</span></span></li><li>Штробу/канал под трубы отопления в стяжке (ширина около <strong>15 см</strong> вдоль стен) стоит закладывать заранее — застройщики часто её не оставляют<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Индивидуальные газовые котлы требуют ежегодного обслуживания (чистка, продувка, ревизия коаксиальной трубы) и обязательного первого запуска в присутствии специалиста поставщика — иначе снимается гарантия<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Притяжная вентиляция обязательна в новостройках с плотными пластиковыми окнами — без неё скапливается влага и появляется плесень<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Систему фильтрации воды на весь дом (перед стиральной машиной, посудомойкой, отоплением) лучше закладывать на этапе проектирования — переделка после отделки сложнее и дороже<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Проточные фильтры воды без накопительного бака зависят от электричества — при отключении света воды не будет, в отличие от систем с накопительным баком (<strong>10 л</strong>)<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Ниши с трубами (например, у лифтовой шахты) нужно утеплять/зашивать — иначе место в квартире остаётся холодным<span class="cites"><span class="cite">kg-групп-плюсы-и-минусы-2-выпуск-PN09Hn5Nb0U</span></span></li><li>Водосливные трубы с кровли из дешёвого пластика уже подтекают под гипсокартоном у заселённых жильцов — требует полной переделки стояка<span class="cites"><span class="cite">какая-строительная-компания-бросает-вызов-5pi4JgKk-IA</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Материалы и покрытия</h3><ul class="list-plain"><li>В прихожей и «мокрых зонах» (санузел, кухня) — керамогранит, а не ламинат<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Под тёплым полом керамогранит проводит тепло хорошо, ламинат — плохо («душит» тёплый пол из-за воздушной подушки)<span class="cites"><span class="cite">как-живет-дезертир-из-москвы-VRQOZtmqq0A</span></span></li><li>В кухне не стоит делать натяжной потолок по технике безопасности — лучше обычный/подшивной<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Только негорючие материалы (базальтовая минплита и аналоги) — упомянут запрет на «нову»/полипропилен, выделяющий смолы при нагреве<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Гипсокартонные короба на окнах с пустотами нельзя сразу шпаклевать «как есть» — нужно вскрыть и переделать утепление, иначе теплопотери и сквозняки<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Панорамные окна в пол — алюминиевый (не пластиковый) профиль и увеличенное число воздушных камер стеклопакета (не однокамерный) для климата Кыргызстана<span class="cites"><span class="cite">как-живет-дезертир-из-москвы-VRQOZtmqq0A</span></span></li><li>Осветлённое стекло (без зеленоватого оттенка) дороже, но качественнее массово используемого в Бишкеке обычного стекла<span class="cites"><span class="cite">купил-2-квартиры-в-бишкеке-поднял-на-стекле-и-фурнитуре</span></span></li><li>Прозрачные уплотнители для душевых кабин качественнее массовых синеватых — самого дешёвого варианта на рынке<span class="cites"><span class="cite">купил-2-квартиры-в-бишкеке-поднял-на-стекле-и-фурнитуре</span></span></li><li>Более новая обтекаемая дверная петля служит дольше устаревшей модели, массово используемой в Бишкеке<span class="cites"><span class="cite">купил-2-квартиры-в-бишкеке-поднял-на-стекле-и-фурнитуре</span></span></li><li>Дверная/мебельная фурнитура премиум-класса (фрезерованная цельная латунь на ЧПУ против ручки из трубы) может отличаться по себестоимости в разы<span class="cites"><span class="cite">купил-2-квартиры-в-бишкеке-поднял-на-стекле-и-фурнитуре</span></span></li><li>Ударопрочные полиуретановые молдинги долговечнее дешёвых пенопластовых, которые легко повреждаются (OFNLM_K2xXY)</li><li>Входные двери должны быть утеплёнными, не тонкими/«картонными» — недопустимая экономия даже для премиум-класса<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Проектирование, бюджет, подрядчики</h3><ul class="list-plain"><li>Дизайн-проект перед ремонтом (чертёж с расстановкой мебели и разводкой освещения) экономит деньги — переделка «по ходу» дороже; около <strong>80%</strong> людей ремонтируют без готового проекта<span class="cites"><span class="cite">вот-как-на-самом-деле-живут-в-домах-от-авангард</span></span></li><li>Точные стандартные размеры сантехники (унитаз, раковина, ванна <strong>~700 мм</strong>) нужно закладывать в план, а не прикидывать «на глаз рулеткой»<span class="cites"><span class="cite">вот-как-на-самом-деле-живут-в-домах-от-авангард</span></span></li><li>Даже при ограниченном бюджете лучше найти менее раскрученного дизайнера «с хорошим потенциалом», чем отказаться от проекта совсем<span class="cites"><span class="cite">купил-квартиру-рядом-с-местом-где-крутятся-все-деньги-казахстана</span></span></li><li>Знание реальных заводских (не перекупных) цен на материалы критично — экономия часто «прогорает» именно там, где реальная стоимость не была известна заранее<span class="cites"><span class="cite">almaty-is-not-for-everyone-how-much-does-land-cost-in-kazakh</span></span></li><li>Крупные декоративные покупки (люстры, мебель) — через магазин с гарантией, а не у частных продавцов/на маркетплейсах, иначе риск потерять деньги без возврата при поломке<span class="cites"><span class="cite">home-renovation-how-to-save-money-osk-Un2sFk6Y5G8</span></span></li><li>Осторожно с сильно заниженными ценами бригад (<strong>1000–1500 сом/м²</strong>) — риск низкого качества и затягивания сроков<span class="cites"><span class="cite">что-лучше-новостройка-или-вторичка-ответы-прораба-3OR9znDYSnc</span></span></li><li>В бюджет ремонта «для себя» стоит закладывать не только цену м² квартиры, но и отделку, технику, мебель, посуду, «мелочи» (шторы, бытовая химия) — новичок легко уходит в минус относительно расчётной экономии<span class="cites"><span class="cite">visiting-elite-house-green-book</span></span></li><li>При ремонте не под перепродажу закладывать <strong>50–60%</strong> от стоимости квартиры на мебель, технику и все инженерные доработки<span class="cites"><span class="cite">заплатил-12000-сверху-и-потерял-вид-на-горы-вся-правда-о-жк</span></span></li><li>Мелкие отделочные работы (ровность полок, надёжность крепежа) нельзя отдавать на откуп подрядчику без контроля — зафиксирован случай упавшей плохо закреплённой полки (LalIx3hZVHg)</li><li>После вскрытия некачественного первого ремонта (штукатурка/стяжка сыпались как песок до кирпича) пришлось полностью сносить отделку и переделывать заново — экономия на первом заходе обернулась двойными расходами (OFNLM_K2xXY)</li></ul></div>
+  </div>
+</section>
+<section class="doc-section" id="kak-vybrat-podryadchika">
+  <div class="section-head">
+    <span class="eyebrow">раздел 04 / подрядчик</span>
+    <h2 class="section-title">Как выбрать подрядчика</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Чек-лист приёмки</h3><ol class="list-steps"><li>Привлечь независимого специалиста-строителя для оценки качества штукатурки, стяжки и других работ при приёмке квартиры — не полагаться на слова застройщика или юриста общего профиля<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Привлечь независимого мастера-электрика для проверки проводки и щитка перед приёмкой<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Привлечь отдельного проверенного электрика для критичных работ, например заземления плиты, а не полагаться только на бригаду общего ремонта<span class="cites"><span class="cite">проблемы-после-переезда-в-квартиру-советы-от-хозяина-sSDE7m6BOR0</span></span></li><li>Без независимого специалиста-строителя человеку без опыта сложно самостоятельно выявить все дефекты при приёмке квартиры<span class="cites"><span class="cite">перед-тем-как-купить-квартиру-в-бишкеке-знай-это-iUrej0XQ87g</span></span></li><li>Требовать профессиональную приёмку выполненных работ и отказываться подписывать акт при обнаруженных дефектах<span class="cites"><span class="cite">8bmmgpx7S1o</span></span></li></ol></div>
+  </div>
+</section>
+<section class="doc-section" id="chek-list-priemki">
+  <div class="section-head">
+    <span class="eyebrow">раздел 05 / чек-лист приёмки</span>
+    <h2 class="section-title">Чек-лист приёмки</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Стены, полы, потолки</h3><ol class="list-steps"><li>Проверить ровность стен правилом/уровнем (в т.ч. лазерным) — угол должен быть ровным, посторонний предмет не должен проходить в щель между стеной и правилом; на практике встречаются неровности до <strong>2 см</strong><span class="cites"><span class="cite">as-they-say-in-the-people-syrty-zhiltyrak-ichi-kaltyrak-do-n; если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а; проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Проверить прочность штукатурки нажатием рукой, в т.ч. в углах — осыпание указывает на промерзание раствора или недостаток цемента<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken; не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Проверить высоту потолка в разных точках квартиры — зафиксированы колебания <strong>2.90–3.20 м</strong> в пределах одной квартиры; сверять лазерным уровнем<span class="cites"><span class="cite">ремонт-за-20-минут-бишкек</span></span></li><li>Проверить уровень пола между комнатами — перепады могут достигать <strong>~10 см</strong>, решается заливкой наливного пола<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Проверить качество стяжки: ровность, достаточное количество цемента, наличие демпферной/деформационной ленты по периметру комнат и на стыке со стеной — её отсутствие ведёт к трещинам<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken; не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск; проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Учитывать, что при усадке дома возможны трещины на больших заливках стяжки — поэтому застройщики разбивают площадь на секции, а не заливают монолитно<span class="cites"><span class="cite">how-to-buy-an-apartment-in-nur-sultan-astana-18-l_mFl4vU3-A</span></span></li><li>Для чернового объекта проверить состав «пирога» стены и утеплителя лично (в одном случае заявленный пенопласт на деле оказался базальтовой ватой)<span class="cites"><span class="cite">construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm-Sm5yxNPMmME</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Двери и окна</h3><ol class="list-steps"><li>Проверить работоспособность окон: они должны реально открываться — были случаи установки глухих окон, которые жильцы меняли за свой счёт<span class="cites"><span class="cite">ihlas-bishkek-residential-complex-complaints-threats-and-sei-AWnXd3AiI2U</span></span></li><li>Проверить прилегание оконных створок листом бумаги (зажать в закрытом окне и попробовать вынуть) и подёргать ручку, «побегать» по ней, чтобы выявить люфт/брак механизма<span class="cites"><span class="cite">этот-продукт-захватил-рынок-в-оше-на-что-нужно-обращать-вним-IClajZJA2Bw</span></span></li><li>При приёмке окон демонтировать обрамление и подоконник, проверить качество запенивания монтажного шва, состояние гидроизоляционной ленты и штукатурки откосов<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Замерить рулеткой ровность дверных проёмов — в одном случае разница между верхом и низом проёма достигала <strong>1,5 см</strong>; оценить толщину и утепление входной двери<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Проверить исправность входной двери — не болтается, не сломана, хорошо закрывается; учитывать, что входная дверь обычно не входит в комплект ПСО<span class="cites"><span class="cite">вот-как-на-самом-деле-живут-в-домах-от-авангард; ремонт-за-20-минут-бишкек</span></span></li><li>Проверить целостность стеклопакетов до подписания акта — в одном случае обнаружен разбитый стеклопакет, который дольщик сам не заметил<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Санузел и балкон</h3><ol class="list-steps"><li>Проверить толщину и качество нанесения гидроизоляции в санузле; убедиться, что пол санузла не залит стяжкой преждевременно — по нормам стяжка в санузле не делается до выбора владельцем разводки сантехники<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span></span></li><li>Проверить герметизацию стыков гидроизоляции и будущей плитки на балконе/козырьке — незагерметизированные стыки ведут к протечкам к соседям снизу<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск; проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Проверить уклоны на балконах, обеспечивающие отвод воды — их недоработка может привести к протечкам фасада и намоканию штукатурки после заселения<span class="cites"><span class="cite">mYP9vxB4UR0</span></span></li><li>Проверить надёжность ограждения балкона — визуальная «хлипкость» повод для отдельного вопроса застройщику<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Инженерные системы</h3><ol class="list-steps"><li>Проверить наличие подведённых коммуникаций: газ, холодная/горячая вода, канализация, электричество, вентиляция<span class="cites"><span class="cite">construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm-Sm5yxNPMmME; ремонт-за-20-минут-бишкек</span></span></li><li>При вторичном жилье в первую очередь проверять состояние труб/стояков — старый стояк потребует замены по всему подъезду с согласованием соседей<span class="cites"><span class="cite">bought-for-600-per-square-meter-and-sold-for-750-there-are-m</span></span></li><li>Проверить утепление труб отопления (стояков) гофрой/утеплителем в подъезде и в квартире — в части ЖК изоляция вообще не была сделана<span class="cites"><span class="cite">another-long-term-construction-project-what-now; проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Проверить качество пайки соединений металлопластиковых труб радиаторов отопления — дефект может проявиться только после заливки стяжкой<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken; проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Уточнять схему подключения радиаторов (одно-/двухтрубная) при автономном отоплении — без вскрытия стяжки тип разводки не определить, это влияет на гарантию сантехника<span class="cites"><span class="cite">если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Проверить акт опрессовки системы водоснабжения (падение давления = негерметичность)<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li><li>Проверить норматив крепления канализационного стояка — минимум <strong>3 точки</strong>; меньшее число — основание для претензии<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Проверить состояние канализационных труб на предмет грызунов (риск прогрызенной инсталляции унитаза)<span class="cites"><span class="cite">заплатил-12000-сверху-и-потерял-вид-на-горы-вся-правда-о-жк</span></span></li><li>Проверить материал труб (например, заявлены турецкие) и требовать исполнительную документацию (акт раскладки труб водоснабжения/отопления) по всей инженерии квартиры<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken; ремонт-за-20-минут-бишкек; если-вы-купили-квартиру-в-новостройке-в-бишкеке-ремонт-от-а</span></span></li><li>Проверить наличие газового счётчика и отсекающего клапана, если газоснабжение разведено по договору<span class="cites"><span class="cite">проверка-квартиры-псо-от-авангарда-полная-приемка-для-жильца</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Электрика</h3><ol class="list-steps"><li>Проверить материал и цвет провода — медь имеет красноватый цвет и цельную жилу; алюминиевая разводка в квартирах запрещена ГОСТом<span class="cites"><span class="cite">выбери-себе-безопасное-жилье; ремонт-за-20-минут-бишкек</span></span></li><li>Проверить маркировку сечения на изоляции провода и наличие трёх жил в кабеле для заземления розеток — сечение под освещение <strong>1,5 мм²</strong>, под розетки <strong>2,5 мм²</strong><span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Проверить наличие УЗО в электрощитке — защищает от утечки тока при контакте с водой<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Проверить, что силовые кабели цельные, а не сращены из кусков<span class="cites"><span class="cite">заплатил-12000-сверху-и-потерял-вид-на-горы-вся-правда-о-жк</span></span></li><li>Уточнять и при необходимости менять расположение розеток и выключателей на этапе стройки — переделка на этой стадии бесплатна и проще, чем после сдачи квартиры<span class="cites"><span class="cite">jQLGIio3k7c</span></span></li><li>Сверяться с картой прохождения электропроводки в стенах перед навешиванием картин/полок<span class="cites"><span class="cite">проблемы-после-переезда-в-квартиру-советы-от-хозяина-sSDE7m6BOR0</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Пожарная безопасность</h3><ol class="list-steps"><li>Проверить состояние пожарной сигнализации на этаже и комплектность противопожарного щита (наличие рукава и огнетушителя)<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li><li>Учитывать, что работоспособность систем дымоудаления и противопожарной автоматики визуально не проверяется — нужен отдельный визит специалиста в несколько помещений дома<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Метраж и планирование</h3><ol class="list-steps"><li>Учитывать, что обмер по факту может отличаться от документов (в примере <strong>46,05 м²</strong> по документу против <strong>~45,4 м²</strong> по факту) — расхождение до <strong>±1,5 м²</strong> считается типовым договорным допуском<span class="cites"><span class="cite">проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>На этапе черновой отделки при монтаже тёплых полов заранее продумать места будущих отверстий (например, под крепёж мебели), чтобы не повредить трубы<span class="cites"><span class="cite">какая-строительная-компания-бросает-вызов-5pi4JgKk-IA</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Документы и порядок приёмки</h3><ol class="list-steps"><li>Не принимать квартиру без независимого мастера-приёмщика/специалиста, который проверит стены, полы, стяжку, окна и коммуникации; выявленные дефекты фиксировать письменно и требовать устранения от застройщика<span class="cites"><span class="cite">as-they-say-in-the-people-syrty-zhiltyrak-ichi-kaltyrak-do-n; construction-company-ikhlas-kok-zhar-the-owner-of-the-apartm-Sm5yxNPMmME; как-с-котлована-понять-bcbvG_KTFvA; 8bmmgpx7S1o; OFNLM_K2xXY</span></span></li><li>Не подписывать акт приёма-передачи сразу «в эйфории от получения ключей» и без технической проверки — после подписания все дефекты становятся зоной ответственности покупателя<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken; не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск; проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>При обнаружении дефектов не принимать квартиру / оформлять письменную претензию-дефектный акт с требованием переделки и повторной проверкой, а не подписывать акт «как есть»<span class="cites"><span class="cite">bi-group-received-a-public-audit; выбери-себе-безопасное-жилье; не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск; перед-тем-как-купить-квартиру-в-бишкеке-знай-это-iUrej0XQ87g; jQLGIio3k7c</span></span></li><li>Требовать детализации каждой позиции акта (материал, марка, комплектация окон/дверей/сантехники) — общие расплывчатые формулировки договора затрудняют споры после подписания<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск; проверка-квартиры-псо-от-sfb-полная-приемка-для-жильца-какие-_qtVx4A0Q7w</span></span></li><li>Проверять формулировки договора: часто прописано, что недоделки «не являются основанием для отказа от приёма квартиры и госрегистрации права собственности» — это стоит вычитывать до подписания<span class="cites"><span class="cite">думал-будет-все-гладко-а-вышло-как-ош</span></span></li><li>Знать, что типовая гарантия на квартиру — всего <strong>1 год</strong> с момента подписания акта приёмки; фиксировать выявленные дефекты до истечения этого срока<span class="cites"><span class="cite">не-бери-ключи-от-квартиры-пока-не-посмотришь-это-видео-оск</span></span></li></ol></div>
+  </div>
+</section>
+
+      <footer class="doc-footer">
+        <p>Собрано по 312 видео канала Baha OSK. Пометки в скобках — короткие идентификаторы исходных видео-заметок. Документ не является профессиональной консультацией по ремонту.</p>
+      </footer>
+    </main>
+  </div>
+</div>

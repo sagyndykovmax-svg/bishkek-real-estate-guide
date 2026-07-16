@@ -1,0 +1,389 @@
+<title>Как проверить застройщика в Бишкеке — гайд по due diligence</title>
+<h1 class="sr-only">Как проверить застройщика в Бишкеке самому — алгоритм due diligence по итогам deep-research, реестр Минстроя, ценовые ориентиры рынка</h1>
+<style>
+:root {
+  --bg: #EDEEE5;
+  --paper: #F7F7F0;
+  --paper-2: #F1F2E9;
+  --ink: #23261E;
+  --ink-2: #565A48;
+  --ink-3: #8B8F79;
+  --line: #D8D9CB;
+  --line-strong: #C2C4B0;
+  --accent: #2C4A6E;
+  --accent-ink: #16283C;
+  --accent-bg: #E1E8EE;
+  --danger: #9B3A2C;
+  --danger-ink: #5C2118;
+  --danger-bg: #F3E2DC;
+  --good: #3E6B47;
+  --good-ink: #223B28;
+  --good-bg: #E4EBE0;
+  --gold: #8C6A1E;
+  --gold-ink: #4E3B10;
+  --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', 'PT Serif', serif;
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1C17;
+    --paper: #212319;
+    --paper-2: #262819;
+    --ink: #E7E7D9;
+    --ink-2: #ABAE97;
+    --ink-3: #797D68;
+    --line: #34362A;
+    --line-strong: #454736;
+    --accent: #8FB2D6;
+    --accent-ink: #DCE8F2;
+    --accent-bg: #253747;
+    --danger: #D98F7C;
+    --danger-ink: #F4DDD5;
+    --danger-bg: #402720;
+    --good: #97C79E;
+    --good-ink: #DCEBDD;
+    --good-bg: #24371F;
+    --gold: #D6B463;
+    --gold-ink: #F1E2B8;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720; --good: #97C79E; --good-ink: #DCEBDD;
+  --good-bg: #24371F; --gold: #D6B463; --gold-ink: #F1E2B8;
+}
+:root[data-theme="light"] {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC; --good: #3E6B47; --good-ink: #223B28;
+  --good-bg: #E4EBE0; --gold: #8C6A1E; --gold-ink: #4E3B10;
+}
+* { box-sizing: border-box; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.doc-wrap {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-frame {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 232px minmax(0, 760px);
+  gap: 56px;
+  padding: 2.5rem 1.5rem 5rem;
+}
+@media (max-width: 880px) {
+  .doc-frame { grid-template-columns: 1fr; gap: 24px; padding: 1.5rem 1rem 3rem; }
+}
+.masthead {
+  border-bottom: 1px solid var(--line-strong);
+  padding: 0 0 1.75rem;
+  margin-bottom: .25rem;
+}
+.masthead .stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+.stamp {
+  width: 34px; height: 34px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-ink);
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+.doc-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.masthead h1.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.masthead .dek {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  max-width: 62ch;
+  margin: 0 0 1.1rem;
+}
+.masthead .meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.masthead .meta-row b { color: var(--ink-2); font-weight: 500; }
+.toc-rail {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  padding-top: .4rem;
+}
+@media (max-width: 880px) {
+  .toc-rail { position: static; padding: 1rem 0; border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+}
+.toc-rail .toc-heading {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--ink-3);
+  margin: 0 0 .9rem;
+}
+.toc-rail ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.toc-rail a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 8px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.toc-rail a:hover { background: var(--paper-2); color: var(--ink); }
+.toc-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+.doc-section {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 2.1rem;
+  margin-top: 2.1rem;
+}
+.doc-section:first-of-type { margin-top: 0; }
+.section-head { margin-bottom: 1.4rem; }
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 3px 9px;
+  border-radius: 3px;
+  margin-bottom: .8rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.28;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.subsection { margin-bottom: 1.9rem; }
+.subsection:last-child { margin-bottom: 0; }
+.sub-title {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--ink);
+  margin: 0 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--line);
+}
+.para {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 .9rem;
+}
+.list-plain, .list-steps, .list-flags {
+  margin: 0 0 .9rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list-plain li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 16px;
+  position: relative;
+}
+.list-plain li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 5px; height: 5px;
+  background: var(--ink-3);
+}
+.list-steps { counter-reset: step; }
+.list-steps li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 34px;
+  position: relative;
+  counter-increment: step;
+}
+.list-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 1px;
+  width: 22px; height: 22px;
+  border: 1px solid var(--good);
+  color: var(--good-ink);
+  background: var(--good-bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 3px;
+}
+.redflags-block {
+  border: 1px solid var(--danger);
+  background: var(--danger-bg);
+  border-radius: 4px;
+  padding: 1.1rem 1.3rem 1.2rem;
+}
+.redflags-block .sub-title {
+  color: var(--danger-ink);
+  border-bottom-color: color-mix(in srgb, var(--danger) 40%, transparent);
+}
+.list-flags li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 18px;
+  position: relative;
+  color: var(--danger-ink);
+}
+.list-flags li::before {
+  content: "\2715";
+  position: absolute;
+  left: 0; top: 1px;
+  font-size: 11px;
+  color: var(--danger);
+}
+strong { font-weight: 500; color: var(--ink); }
+.redflags-block strong { color: var(--danger-ink); }
+.cites {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+.cite {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 1px 5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.redflags-block .cite {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: var(--danger-ink);
+  opacity: .75;
+}
+.doc-footer {
+  border-top: 1px solid var(--line-strong);
+  margin-top: 3rem;
+  padding-top: 1.3rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  line-height: 1.8;
+}
+.doc-footer a { color: var(--accent); }
+</style>
+
+<div class="doc-wrap">
+  <div class="doc-frame">
+    <nav class="toc-rail" aria-label="Оглавление">
+      <p class="toc-heading">Оглавление</p>
+      <ul>
+        <li><a href="#pochemu-ne-top-spisok-kompanii"><span class="toc-code">01</span><span class="toc-label">Почему не «топ-список компаний»</span></a></li><li><a href="#kak-proverit-zastroischika-samomu"><span class="toc-code">02</span><span class="toc-label">Как проверить застройщика самому</span></a></li><li><a href="#otkrytye-voprosy-chestno-ne-provereno-v-etom-issledovanii"><span class="toc-code">03</span><span class="toc-label">Открытые вопросы (честно, не проверено в этом исследовании)</span></a></li><li><a href="#itogovaya-rekomendaciya"><span class="toc-code">04</span><span class="toc-label">Итоговая рекомендация</span></a></li>
+      </ul>
+    </nav>
+    <main>
+      <header class="masthead">
+        <div class="stamp-row">
+          <div class="stamp" aria-hidden="true">DD</div>
+          <span class="doc-id">досье № BSH-DD-2026 &middot; due diligence / бишкек</span>
+        </div>
+        <h1 class="title">Как проверить застройщика в Бишкеке самому</h1>
+        <p class="dek">Deep-research по внешним источникам (elitka.kg, korter.kg, house.kg, реестр Минстроя, СМИ КР) не подтвердил надёжный топ-список компаний по сегментам — вместо него рабочий алгоритм проверки любой конкретной компании плюс подтверждённые ценовые ориентиры по рынку.</p>
+        <div class="meta-row">
+          <span><b>Метод:</b> deep-research, адверсариальная проверка</span>
+          <span><b>География:</b> Бишкек</span>
+          <span><b>Разделов:</b> 4</span>
+        </div>
+      </header>
+
+      
+<section class="doc-section" id="pochemu-ne-top-spisok-kompanii">
+  <div class="section-head">
+    <span class="eyebrow">раздел 01 / контекст</span>
+    <h2 class="section-title">Почему не «топ-список компаний»</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><p class="para">Изначальный запрос был на топ-список надёжных застройщиков по ценовым сегментам (эконом/комфорт/бизнес/премиум) с конкретными именами, ценами, годами на рынке и числом сданных объектов. После deep-research по внешним источникам (elitka.kg, korter.kg, house.kg, реестр Минстроя, СМИ КР) с адверсариальной проверкой каждого утверждения — такой список <strong>не прошёл проверку</strong>. Большинство точечных заявлений о конкретных компаниях (ROYAL, CAPSTROY KG, O2 Development, IHLAS и др. — с цифрами по годам основания, числу сданных объектов, ценам на конкретные ЖК) были отклонены при верификации (0-3, 1-2 голоса из 3) как неподтверждённые, устаревшие или противоречивые между источниками.</p><p class="para"><strong>Причины:</strong></p><ul class="list-plain"><li>Рынок вырос на <strong>44% за 2025 год</strong> — 404 объекта от 80 застройщиков</li></ul><p class="para">(143 ЖК), любой статичный список устареет за месяцы.</p><ul class="list-plain"><li>Данные с сайтов-агрегаторов (elitka.kg, house.kg) о годах на рынке и</li></ul><p class="para">числе сданных объектов у конкретных компаний не подтвердились при перепроверке или расходились с другими источниками.</p><ul class="list-plain"><li>Ни один claim о конкретной «надёжной» компании (положительный пример)</li></ul><p class="para">не прошёл верификацию за этот прогон — это не значит, что надёжных компаний нет, значит лишь, что утверждения о конкретных именах не были подтверждены достаточным числом независимых источников.</p><p class="para">Вместо неподтверждённого списка — рабочий алгоритм проверки <strong>любой</strong> конкретной компании, которую вы рассматриваете, плюс подтверждённые ценовые ориентиры по рынку в целом.</p><p class="para">---</p></div>
+  </div>
+</section>
+<section class="doc-section" id="kak-proverit-zastroischika-samomu">
+  <div class="section-head">
+    <span class="eyebrow">раздел 02 / алгоритм</span>
+    <h2 class="section-title">Как проверить застройщика самому</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Шаг 1 — реестр минстроя кр</h3><p class="para">Официальный реестр лицензий: <strong>[minstroy.gov.kg/ru/license/reestr](https://minstroy.gov.kg/ru/license/reestr)</strong></p><ul class="list-plain"><li>Реестр организован по уровням лицензий (1-4 уровень по этажности/сложности объектов)</li><li>Есть отдельный <strong>«Чёрный список»</strong> аннулированных/приостановленных лицензий</li><li>В карточке компании — серия/номер лицензии, дата выдачи, контактное лицо, адрес, ИНН</li><li>Проверяйте: (а) есть ли компания в реестре вообще, (б) не находится ли в чёрном списке, (в) совпадает ли название в реестре с тем, что на вывеске/в рекламе — застройщики иногда рекламируются под брендом, а строят через другое юрлицо</li></ul><p class="para">*(Источник: [minstroy.gov.kg/ru/license/reestr](https://minstroy.gov.kg/ru/license/reestr) — подтверждено, high confidence)*</p></div><div class="subsection"><h3 class="sub-title">Шаг 2 — поиск по новостным архивам</h3><p class="para">Гуглите (или ищите напрямую на сайтах) название компании + слова: <strong>«дольщики»</strong>, <strong>«суд»</strong>, <strong>«долгострой»</strong>, <strong>«банкротство»</strong>, <strong>«приостановлен»</strong></p><p class="para">Основные источники СМИ КР по стройтематике:</p><ul class="list-plain"><li>[24.kg](https://24.kg) — самое подробное освещение споров дольщиков</li><li>[Kaktus.media](https://kaktus.media)</li><li>[Economist.kg](https://economist.kg)</li><li>[Tazabek](https://www.tazabek.kg)</li></ul><p class="para">Что искать: судебные разбирательства, коллективные жалобы дольщиков, уголовные дела на руководство, приостановки/отзывы лицензии, публичные скандалы с двойными продажами.</p></div><div class="subsection"><h3 class="sub-title">Шаг 3 — сверка с нашим чёрным списком</h3><p class="para">Смотрите <strong>[_black_list.md](_black_list.md)</strong> в этом же проекте — там уже собраны подтверждённые проблемные застройщики и ЖК из двух источников: разбора видео канала Baha OSK и независимого deep-research по СМИ/реестру Минстроя. На июль 2026 в списке (среди прочих):</p><ul class="list-plain"><li><strong>Визион Групп</strong> (Ош/Джалал-Абад) — уголовное дело, ~1680 пострадавших семей</li><li><strong>Доолот Курулуш</strong> — внешнее управление государством, 2 ЖК на 3700 квартир</li><li><strong>Elite House / Софит Строй</strong> (ЖК «Nova City») — двойные перепродажи квартир</li><li><strong>NGRUPP, Мастергруп, Ихлас, Алтын ырыскы</strong> и другие — см. полный список</li></ul><p class="para">Если название компании совпадает (или похоже) с чем-то из списка — углублённая проверка обязательна.</p></div><div class="subsection"><h3 class="sub-title">Шаг 4 — ценовые ориентиры по рынку (без привязки к компании)</h3><p class="para">Эти цифры подтверждены (агрегатор korter.kg, high confidence), но НЕ являются рекомендацией конкретных застройщиков — только ориентир, что считается рыночной ценой на момент исследования (июль 2026):</p><ul class="list-plain"><li><strong>Сданные новостройки Бишкека</strong> (54 ЖК в каталоге): <strong>48 099–124 095 сом/м²</strong><span class="cites"><span class="cite">~1</span><span class="cite">5–20</span><span class="cite">1 млн сом за юнит</span></span></li><li><strong>Элит-класс</strong> (44 ЖК в каталоге): <strong>61 216–124 095 сом/м²</strong> (часть объявлений — «цена по запросу»)</li></ul><p class="para">Каталоги-агрегаторы (korter.kg, elitka.kg, house.kg, lalafo.kg) дают только цену/локацию/фото — <strong>не дают данных о репутации, судебных историях или надёжности застройщика</strong>. Не путайте наличие карточки на таком сайте с проверкой надёжности — это разные вещи.</p><p class="para">*(Источник: [korter.kg/сданные-новостройки-бишкека](https://korter.kg/сданные-новостройки-бишкека), [korter.kg/новостройки-бишкек-элит-класса](https://korter.kg/новостройки-бишкек-элит-класса) — подтверждено, high confidence)*</p><p class="para">---</p></div>
+  </div>
+</section>
+<section class="doc-section" id="otkrytye-voprosy-chestno-ne-provereno-v-etom-issledovanii">
+  <div class="section-head">
+    <span class="eyebrow">раздел 03 / открытые вопросы</span>
+    <h2 class="section-title">Открытые вопросы (честно, не проверено в этом исследовании)</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><ul class="list-plain"><li>Присутствуют ли Vizion Group, Доолот Курулуш и Sofit Stroy в самом</li></ul><p class="para">«Чёрном списке» реестра Минстроя — прямая сверка не проводилась.</p><ul class="list-plain"><li>Какие конкретно компании имеют долгую (7+ лет) историю без судов/</li></ul><p class="para">долгостроев/отзыва лицензий — ни один такой позитивный кейс не прошёл верификацию в этом прогоне; нужен отдельный целевой поиск.</p><ul class="list-plain"><li>Текущая (июль 2026) стадия судебных разбирательств по Elite House/</li></ul><p class="para">Sofit Stroy и Vizion Group — последние подтверждённые данные датированы маем 2024 и более ранним периодом.</p></div>
+  </div>
+</section>
+<section class="doc-section" id="itogovaya-rekomendaciya">
+  <div class="section-head">
+    <span class="eyebrow">раздел 04 / вывод</span>
+    <h2 class="section-title">Итоговая рекомендация</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><p class="para">Для новичка без готового «топ-списка» самый надёжный путь — не искать готовый рейтинг на агрегаторах (они его не дают достоверно), а <strong>прогонять каждую конкретную компанию</strong>, которую вы рассматриваете, через шаги 1-3 выше перед тем, как вносить деньги. Это займёт 15-20 минут на компанию и закрывает основной риск, описанный в [SUMMARY.md](SUMMARY.md) (раздел «Юридическая безопасность и риски»).</p></div>
+  </div>
+</section>
+
+      <footer class="doc-footer">
+        <p>Составлено по итогам deep-research (июль 2026) — 106 вызовов агентов, 23 источника, 84 извлечённых утверждения, из которых верифицировано 25 (17 подтверждено, 8 отклонено). Полный реестр проблемных застройщиков и ЖК — в отдельном документе _black_list.md. Документ не является юридической консультацией.</p>
+      </footer>
+    </main>
+  </div>
+</div>

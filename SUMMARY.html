@@ -1,0 +1,389 @@
+<title>Недвижимость в Бишкеке — сводное досье</title>
+<h1 class="sr-only">Своднaя выжимка по недвижимости в Бишкеке — юридические риски, цены, техника и гайд для новичка, собрано из 312 видео канала Baha OSK</h1>
+<style>
+:root {
+  --bg: #EDEEE5;
+  --paper: #F7F7F0;
+  --paper-2: #F1F2E9;
+  --ink: #23261E;
+  --ink-2: #565A48;
+  --ink-3: #8B8F79;
+  --line: #D8D9CB;
+  --line-strong: #C2C4B0;
+  --accent: #2C4A6E;
+  --accent-ink: #16283C;
+  --accent-bg: #E1E8EE;
+  --danger: #9B3A2C;
+  --danger-ink: #5C2118;
+  --danger-bg: #F3E2DC;
+  --good: #3E6B47;
+  --good-ink: #223B28;
+  --good-bg: #E4EBE0;
+  --gold: #8C6A1E;
+  --gold-ink: #4E3B10;
+  --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', 'PT Serif', serif;
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1C17;
+    --paper: #212319;
+    --paper-2: #262819;
+    --ink: #E7E7D9;
+    --ink-2: #ABAE97;
+    --ink-3: #797D68;
+    --line: #34362A;
+    --line-strong: #454736;
+    --accent: #8FB2D6;
+    --accent-ink: #DCE8F2;
+    --accent-bg: #253747;
+    --danger: #D98F7C;
+    --danger-ink: #F4DDD5;
+    --danger-bg: #402720;
+    --good: #97C79E;
+    --good-ink: #DCEBDD;
+    --good-bg: #24371F;
+    --gold: #D6B463;
+    --gold-ink: #F1E2B8;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720; --good: #97C79E; --good-ink: #DCEBDD;
+  --good-bg: #24371F; --gold: #D6B463; --gold-ink: #F1E2B8;
+}
+:root[data-theme="light"] {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC; --good: #3E6B47; --good-ink: #223B28;
+  --good-bg: #E4EBE0; --gold: #8C6A1E; --gold-ink: #4E3B10;
+}
+* { box-sizing: border-box; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.doc-wrap {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.doc-frame {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 232px minmax(0, 760px);
+  gap: 56px;
+  padding: 2.5rem 1.5rem 5rem;
+}
+@media (max-width: 880px) {
+  .doc-frame { grid-template-columns: 1fr; gap: 24px; padding: 1.5rem 1rem 3rem; }
+}
+.masthead {
+  border-bottom: 1px solid var(--line-strong);
+  padding: 0 0 1.75rem;
+  margin-bottom: .25rem;
+}
+.masthead .stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+.stamp {
+  width: 34px; height: 34px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--accent-ink);
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+.doc-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.masthead h1.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.masthead .dek {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  max-width: 62ch;
+  margin: 0 0 1.1rem;
+}
+.masthead .meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.masthead .meta-row b { color: var(--ink-2); font-weight: 500; }
+.toc-rail {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+  padding-top: .4rem;
+}
+@media (max-width: 880px) {
+  .toc-rail { position: static; padding: 1rem 0; border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+}
+.toc-rail .toc-heading {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--ink-3);
+  margin: 0 0 .9rem;
+}
+.toc-rail ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.toc-rail a {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 8px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.toc-rail a:hover { background: var(--paper-2); color: var(--ink); }
+.toc-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+.doc-section {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 2.1rem;
+  margin-top: 2.1rem;
+}
+.doc-section:first-of-type { margin-top: 0; }
+.section-head { margin-bottom: 1.4rem; }
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 3px 9px;
+  border-radius: 3px;
+  margin-bottom: .8rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.28;
+  margin: 0;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.subsection { margin-bottom: 1.9rem; }
+.subsection:last-child { margin-bottom: 0; }
+.sub-title {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--ink);
+  margin: 0 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid var(--line);
+}
+.para {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink);
+  margin: 0 0 .9rem;
+}
+.list-plain, .list-steps, .list-flags {
+  margin: 0 0 .9rem;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.list-plain li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 16px;
+  position: relative;
+}
+.list-plain li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 9px;
+  width: 5px; height: 5px;
+  background: var(--ink-3);
+}
+.list-steps { counter-reset: step; }
+.list-steps li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 34px;
+  position: relative;
+  counter-increment: step;
+}
+.list-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0; top: 1px;
+  width: 22px; height: 22px;
+  border: 1px solid var(--good);
+  color: var(--good-ink);
+  background: var(--good-bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 3px;
+}
+.redflags-block {
+  border: 1px solid var(--danger);
+  background: var(--danger-bg);
+  border-radius: 4px;
+  padding: 1.1rem 1.3rem 1.2rem;
+}
+.redflags-block .sub-title {
+  color: var(--danger-ink);
+  border-bottom-color: color-mix(in srgb, var(--danger) 40%, transparent);
+}
+.list-flags li {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: 18px;
+  position: relative;
+  color: var(--danger-ink);
+}
+.list-flags li::before {
+  content: "\2715";
+  position: absolute;
+  left: 0; top: 1px;
+  font-size: 11px;
+  color: var(--danger);
+}
+strong { font-weight: 500; color: var(--ink); }
+.redflags-block strong { color: var(--danger-ink); }
+.cites {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+.cite {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-3);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 1px 5px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.redflags-block .cite {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: var(--danger-ink);
+  opacity: .75;
+}
+.doc-footer {
+  border-top: 1px solid var(--line-strong);
+  margin-top: 3rem;
+  padding-top: 1.3rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+  line-height: 1.8;
+}
+.doc-footer a { color: var(--accent); }
+</style>
+
+<div class="doc-wrap">
+  <div class="doc-frame">
+    <nav class="toc-rail" aria-label="Оглавление">
+      <p class="toc-heading">Оглавление</p>
+      <ul>
+        <li><a href="#yuridicheskaya-bezopasnost-i-riski"><span class="toc-code">01</span><span class="toc-label">Юридическая безопасность и риски</span></a></li><li><a href="#rynochnaya-analitika-i-cenoobrazovanie"><span class="toc-code">02</span><span class="toc-label">Рыночная аналитика и ценообразование</span></a></li><li><a href="#tehnicheskie-i-infrastrukturnye-nyuansy"><span class="toc-code">03</span><span class="toc-label">Технические и инфраструктурные нюансы</span></a></li><li><a href="#poshagovyi-gaid-dlya-novichka"><span class="toc-code">04</span><span class="toc-label">Пошаговый гайд для новичка</span></a></li>
+      </ul>
+    </nav>
+    <main>
+      <header class="masthead">
+        <div class="stamp-row">
+          <div class="stamp" aria-hidden="true">ОСК</div>
+          <span class="doc-id">досье № BSH-2026 &middot; недвижимость / бишкек</span>
+        </div>
+        <h1 class="title">Покупка квартиры в Бишкеке: что важно знать</h1>
+        <p class="dek">Сводная выжимка фактов о рынке недвижимости Бишкека — юридические риски, реальные цены, техническая экспертиза объектов и пошаговый гайд для покупателя. Собрано и структурировано по 312 видео YouTube-канала Baha OSK.</p>
+        <div class="meta-row">
+          <span><b>Источников:</b> 312 видео</span>
+          <span><b>География:</b> только Бишкек</span>
+          <span><b>Разделов:</b> 4</span>
+        </div>
+      </header>
+
+      
+<section class="doc-section" id="yuridicheskaya-bezopasnost-i-riski">
+  <div class="section-head">
+    <span class="eyebrow">раздел 01 / юридический</span>
+    <h2 class="section-title">Юридическая безопасность и риски</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Какие документы проверять у застройщика / вторичного продавца</h3><p class="para"><strong>У застройщика (новостройка):</strong></p><ul class="list-plain"><li>Госакт на землю — <strong>«красная книга»</strong> (собственность) vs <strong>«зелёная книга»</strong> (аренда у мэрии, обычно 49 лет) vs <strong>«синяя книга»</strong> (трёхсторонний договор под соцжильё / участок на балансе мэрии)<span class="cites"><span class="cite">что-такое-красная-и-зеленая-книга</span><span class="cite">ihlas-full</span><span class="cite">не-покупай-P5l0NZ_50fU</span></span></li><li>Градостроительное заключение (ГЗ/АГЗ), архитектурно-планировочное условие (АПУ)</li><li>Инженерно-технические условия (ИТУ) на коммуникации — без них обещанное центральное отопление может так и не появиться<span class="cites"><span class="cite">как-обманывают-строительные-компании-шок</span></span></li><li><strong>Госэкспертиза в 2 этапа</strong> (с 2021): конструктив отдельно от инженерных сетей — часть застройщиков показывают только первый этап и сдают дом без подключённых коммуникаций<span class="cites"><span class="cite">будут-ли-сносить-дома</span><span class="cite">условий-для-жизни-нет</span></span></li><li>Лицензия застройщика/подрядчика — 3 уровня по этажности (3-й — до 5 этажей, 2-й — до 9, 1-й — до 14+тендеры); проверять, на кого именно оформлена (компанию или подрядчика) через сайт Минстроя КР<span class="cites"><span class="cite">why-are-comfort-class-houses-sold-economy-price-550</span><span class="cite">как-обстоят-дела-с-документами-и-пожаробезопасностью</span></span></li><li>Разрешение на строительство, заключение МЧС, отчёт сейсмостойкости</li><li><strong>ДДУ</strong> (обязательно нотариально удостоверен + зарегистрирован в Госреестре, с 1 января 2024 — законодательно обязательно); подписывать должен лично директор или доверенное лицо с нотариальной доверенностью именно на право подписания ДДУ<span class="cites"><span class="cite">i-was-deceived</span><span class="cite">не-покупай-квартиру-в-2024-году</span></span></li><li>Требовать <strong>оригиналы, не копии</strong> — копию красной книги показывают, пока оригинал в залоге под кредит<span class="cites"><span class="cite">позвали-на-проверку-ош-удивляет</span></span></li></ul><p class="para"><strong>У вторичного продавца:</strong> договор купли-продажи, нотариальное согласие супруга на продажу, свежая выписка из Госреестра на аресты/обременения (~<strong>170-173 сом</strong>, 10 минут)<span class="cites"><span class="cite">не-покупай-P5l0NZ_50fU</span><span class="cite">как-обстоят-дела-с-документами-и-пожаробезопасностью</span></span></p><p class="para"><strong>Не являются правоустанавливающими документами:</strong> технический паспорт (фиксирует только метраж/параметры) и предварительный договор купли-продажи (ПДКП) — последний не даёт статуса «потребителя» и почти не защищает в суде<span class="cites"><span class="cite">bi-group-audit</span><span class="cite">ikhlas-full</span><span class="cite">не-покупай-P5l0NZ_50fU</span></span></p></div><div class="subsection redflags-block"><h3 class="sub-title">Red flags</h3><ul class="list-flags"><li><strong>Отсутствие ДДУ</strong>, продажа только по ПДКП/«предварительному договору» — прямой путь к двойным и тройным продажам одной квартиры<span class="cites"><span class="cite">apartment-too-cheap</span><span class="cite">13-лет-на-этапе-котлована</span></span></li><li>Кейсы реальных множественных продаж: «Nova Сити»/Элитхаус — квартира продана <strong>5 раз</strong>, до 70 пострадавших; в доме на 100 квартир заключено <strong>110 договоров</strong> из-за отсутствия единого реестра; ЖК «Кут» — из ~1300-1400 дольщиков в Госреестре зарегистрировано лишь 35-40<span class="cites"><span class="cite">apartment-too-cheap</span><span class="cite">строительные-компании-хорош-уже-врать</span><span class="cite">рассрочка-на-6-лет</span></span></li><li>Несоответствие целевого назначения земли фактической застройке (участок под бизнес-центр/торговый дом продан как квартиры — жильцов затем законно выселяли); признак — скрытая смена назначения в допсоглашении к договору аренды земли, которое не показывают покупателям<span class="cites"><span class="cite">apartment-too-cheap</span><span class="cite">суеркуловдагы-80-квартир</span></span></li><li>Параллельное/самовольное строительство без полного пакета разрешений — системная практика («закон о параллельном строительстве» легализован, штраф застройщику всего ~<strong>100 000-200 000 сом</strong> при цене м² уже $1500)<span class="cites"><span class="cite">380-млн-тенге-астана</span><span class="cite">дастен-бекешев</span></span></li><li>Занижение официальной цены в договоре для ухода от налогов (пример: факт $600-1800/м² при $300-800/м² по документам) — риск для покупателя при споре<span class="cites"><span class="cite">13-years-of-waiting</span><span class="cite">everything-about-property-taxes-in-kyrgyzstan</span></span></li><li>Смена подставных директоров/юрлиц («усушки» под одним брендом), активы переписываются на родственников без банкротства — с директора формально нечего взыскать<span class="cites"><span class="cite">13-лет-на-этапе-котлована</span><span class="cite">позвали-на-проверку-ош-удивляет</span></span></li><li>Земля оформлена не на застройщика, а на стороннего партнёра по договору совместной деятельности — риск требования доплаты или ареста участка при разногласиях ($600-1000/м² в одном кейсе)<span class="cites"><span class="cite">13-years-of-waiting</span><span class="cite">большой-лоотрон-126-дольщиков</span></span></li><li>Аномально низкая цена или готовность принимать бартер (авто) по завышенной оценке — признак кассового разрыва у застройщика; длинная рассрочка без первого взноса математически создаёт растущий кассовый разрыв<span class="cites"><span class="cite">apartment-too-cheap</span><span class="cite">bgp-4-15-гектаров</span></span></li><li>Отсутствие в договоре пункта о неустойке застройщика за просрочку сдачи (при жёсткой пене для дольщика) — типовая асимметрия договоров; «ориентировочные» сроки без штрафа — юридическая уловка<span class="cites"><span class="cite">review-of-a-200-sqm-premises-sk-khan</span><span class="cite">постановлению-год-документов-нет</span></span></li><li>Устные обещания менеджеров (отопление, лифты, инфраструктура) не имеют юридической силы без фиксации в договоре<span class="cites"><span class="cite">as-they-say-in-the-people</span><span class="cite">4-years-of-hell-kg-group</span></span></li><li>Заезд под ПСО (предчистовая отделка) до ввода в эксплуатацию — формально незаконен с обеих сторон, уловка застройщика оттянуть реальный срок сдачи<span class="cites"><span class="cite">they-gave-me-the-keys-ngrupp</span></span></li><li>Долг застройщика по коммунальным платежам ложится на жильцов: дом переводят на коммерческий тариф ЖКХ (в разы дороже) — кейс KG Group (Масалиева 81): долг вырос до <strong>2+ млн сом за 4 месяца</strong> после ареста директора<span class="cites"><span class="cite">4-years-of-hell-kg-group</span><span class="cite">theres-no-money-no-apartments</span></span></li><li>Отсутствие/неработающие системы пожаротушения — системная проблема (пустые пожарные шкафы, порошковое тушение в паркинге при запрете для авто, отсутствие тамбур-шлюзов, спринклеров); лицензирования систем пожаротушения в КР нет с 2009-2010 гг.<span class="cites"><span class="cite">for-this-the-construction-company-takes-money-from-the-shareholders</span><span class="cite">какая-строительная-компания-бросает-вызов</span></span></li><li>Мораторий на перевод земли из «зелёной» в «красную книгу» в Бишкеке <strong>не снят</strong> — застройщики нередко утверждают обратное<span class="cites"><span class="cite">депутаты-земля-стройка</span></span></li><li>По статистике риэлторов, <strong>~80%</strong> строительных компаний Бишкека не укладываются в заявленные сроки сдачи (задержки от 1 месяца до 1-3 лет)<span class="cites"><span class="cite">a-promise-must-be-kept</span></span></li><li>Телефонное мошенничество («сотрудник ГКНБ/Нацбанка») вынуждает пожилых владельцев срочно продавать недвижимость — красный флаг: спешка на 2-4 дня + цена ниже рынка на 10-15% (~20 случаев в Бишкеке за ноябрь 2025)<span class="cites"><span class="cite">youve-been-charged-with-criminal-offense</span></span></li><li>Приём наличных в кассу офиса — нарушение: с 1 января 2024 застройщики из реестра обязаны принимать деньги только на расчётный счёт<span class="cites"><span class="cite">ажиотаж-вокруг-кут</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Алгоритм проверки надёжности застройщика</h3><ol class="list-steps"><li><strong>Проверить лицензию</strong> на сайте Минстроя КР (вкладка «выданные лицензии») — на компанию или на подрядчика, и её уровень (этажность)<span class="cites"><span class="cite">как-обстоят-дела-с-документами-и-пожаробезопасностью</span></span></li><li><strong>Проверить землю</strong> в Госреестре на аресты/залоги/обременения (~170 сом) — включая ВСЕ допсоглашения к договору аренды земли, не только основной договор<span class="cites"><span class="cite">суеркуловдагы-80-квартир</span><span class="cite">проверили-4-жилых-дома-мунара-строй</span></span></li><li><strong>Сверить директора/учредителя</strong> в базе юрлиц на сайте Минюста КР — расхождение с ФИО в договоре — красный флаг; проверить прошлые судебные споры компании и её ИНН на budjet.kg на предмет штрафов/госпошлин в пользу ГКНБ или суда<span class="cites"><span class="cite">не-покупай-квартиру-в-2024-году</span><span class="cite">проверили-4-жилых-дома-мунара-строй</span></span></li><li><strong>Затребовать полный пакет документов оригиналами</strong>: красная/зелёная книга, госэкспертиза (обе стадии, смотреть последнюю страницу на «замечания»), АГЗ, ИТУ, лицензия, разрешение на строительство — готовность предоставить их сразу по телефону без принуждения ехать в офис — признак доверия<span class="cites"><span class="cite">где-купить-доступное-жилье-osk</span><span class="cite">тайный-покупатель-имарат-строй</span></span></li><li><strong>Проверить объект в реестре Госстроя</strong> (обязателен с 1 января 2024, постановление №614) — объект должен быть внесён до начала рекламы/продаж; проверить наличие уставного капитала (~20 млн сом / $200 000 на 2000 м²) и публикуемой финотчётности<span class="cites"><span class="cite">будут-ли-сносить-дома</span><span class="cite">не-покупай-квартиру-в-2024-году</span></span></li><li><strong>На площадке</strong> — сверить номер блока/квартиры в ДДУ с заключением госэкспертизы и актом ввода (встречаются «блоки-призраки»); проверить график производства работ, журнал производства работ, акты скрытых работ, лабораторные заключения по бетону и сварке<span class="cites"><span class="cite">проверили-4-жилых-дома-мунара-строй</span><span class="cite">как-с-котлована-понять-будет-ли-долгострой</span></span></li><li><strong>Регистрация ДДУ</strong> обязательно в Госреестре в <strong>4 экземплярах</strong> (нотариус, госрегистр, покупатель, застройщик) — без регистрации право не защищено; приоритет при споре у того, кто зарегистрировался первым<span class="cites"><span class="cite">не-покупай-P5l0NZ_50fU</span><span class="cite">дольщики-долгостроя-на-советской</span></span></li><li><strong>Перед подписанием акта приёма-передачи</strong> лично проверить окна, двери, ровность стен/потолков, стяжку и зафиксировать дефекты письменно — после подписания застройщик не обязан их устранять<span class="cites"><span class="cite">как-обманывают-строительные-компании-шок</span><span class="cite">обзор-квартиры-OFNLM_K2xXY</span></span></li></ol><p class="para"><strong>Системные ограничения КР:</strong> отсутствует аналог российского 214-ФЗ / эскроу-защиты дольщиков — деньги дольщика не защищены при банкротстве застройщика (эскроу-счёт существует, но комиссия банка от 0,02%, мин. 500 сом, и пользуется им малая доля покупателей); срок исковой давности по оспариванию сделки — <strong>3 года</strong>; гарантийный срок на объект по ГК — <strong>10 лет</strong>, хотя типовые договоры часто дают только 1 год<span class="cites"><span class="cite">депутаты-земля-стройка</span><span class="cite">how-to-safely-buy-apartment-2025</span><span class="cite">не-покупай-квартиру-в-2024-году</span></span></p></div>
+  </div>
+</section>
+<section class="doc-section" id="rynochnaya-analitika-i-cenoobrazovanie">
+  <div class="section-head">
+    <span class="eyebrow">раздел 02 / рыночный</span>
+    <h2 class="section-title">Рыночная аналитика и ценообразование</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">Реальная стоимость м² в бишкеке и факторы цены</h3><p class="para"><strong>Официальная динамика (Госрегистр):</strong> январь 2020 — <strong>$772/м²</strong>, январь 2024 — <strong>$1550/м²</strong>, сентябрь 2025 — <strong>~$1348/м²</strong> (+19% за 9 мес. 2025 к 2024) (источник: statistics-real-price-per-square-meter-2025). Цена предложения на Lalafo систематически выше реальной цены сделки: <strong>$1682 против $1348</strong> (~15-20% разница = реальный размер торга)<span class="cites"><span class="cite">statistics-real-price-per-square-meter-2025</span><span class="cite">госрегистр-раскрыл-данные</span><span class="cite">что-будет-с-ценами-бишкеке-ijtYaV9IYok</span></span></p><p class="para"><strong>Ориентиры по классам (2025-2026):</strong></p><ul class="list-plain"><li>Эконом — <strong>$850-1100/м²</strong></li><li>Комфорт — <strong>$1000-1250/м²</strong></li><li>Бизнес/премиум — <strong>$1300-1700+/м²</strong><span class="cites"><span class="cite">apartment-too-cheap</span><span class="cite">как-купить-квартиру-в-2025-году</span></span></li></ul><p class="para"><strong>По районам:</strong> Асанбай — самый дорогой (<strong>~$1124/м²</strong>); Золотой квадрат (центр) — продажа <strong>~$1206/м²</strong>, старый советский дом с ремонтом <strong>~$1600/м²</strong> против новостроек <strong>$2400-2600/м²</strong>; район выше Южной магистрали — <strong>$1300-1700/м²</strong>; Южная магистраль выросла с <strong>$550/м²</strong> (2017) до <strong>$1300-2000/м²</strong>; окраины дешевле центра на <strong>40-45%</strong>; Октябрьский район — <strong>49% всех продаж</strong> города, средняя <strong>~$1035/м²</strong>, срок продажи 19 дней<span class="cites"><span class="cite">госрегистр-раскрыл-данные</span><span class="cite">цены-на-квартиры-больше-не-скрыть</span><span class="cite">хайп-районы-южная-магистраль</span><span class="cite">строительный-бум-бишкек</span></span></p><p class="para"><strong>Себестоимость строительства</strong> — ключевой драйвер цены: официально по Нацстаткому <strong>$460-500/м²</strong>, по независимым оценкам <strong>$500-700/м²</strong> без земли, с землёй <strong>~$900/м²</strong>; ниже <strong>$650/м²</strong> для эконом/комфорт «очень сложно» удержать (источники: new-land-law, проблемы-строительных-компаний-о-которых-молчат, гик-отвечает-на-вопросы). Себестоимость монолитных работ выросла с <strong>~$80/м²</strong> 10 лет назад до <strong>$140-200/м²</strong> сейчас — рост цены арматуры (с 36-48 до 85-105 сом/кг) назван основным драйвером удорожания<span class="cites"><span class="cite">что-хотели-скрыть-от-покупателей-иссык-куль</span><span class="cite">статистика</span></span></p><p class="para"><strong>Что влияет на цену:</strong> урбанизация, инфляция, спекуляция (покупка не для жизни), локация/престиж, внешние шоки (COVID, миграция после 2022) (источник: housing-crisis-are-apartments-really-cheaper); нерегулируемый земельный рынок — собственник участка может поднять цену в разы без обоснования (пример: со 100 тыс. до 300-400 тыс. $) (источник: housing-crisis-are-apartments-really-cheaper); импорт всех стройматериалов за доллары при зарплатах в сомах (источник: housing-crisis-are-apartments-really-cheaper); слово «премиум» добавляет <strong>$200-300/м²</strong> без реального соответствия классу — термин юридически не регулируется<span class="cites"><span class="cite">депутаты-земля-стройка</span><span class="cite">проверка-baytik-brk-group</span></span></p></div><div class="subsection"><h3 class="sub-title">Скрытые факторы рынка</h3><p class="para"><strong>Реальные сроки сдачи:</strong> <strong>95% строительных компаний срывают сроки</strong>; типичная просрочка выросла с ~полугода до <strong>1-2 лет</strong> (источник: что-будет-с-ценами-бишкеке-ijtYaV9IYok). Получение ключей ≠ право собственности: юридическое оформление и ввод в эксплуатацию может занять <strong>6-15 месяцев</strong> после стройки, полный пакет документов — от полугода до полутора лет<span class="cites"><span class="cite">why-are-comfort-class-houses-sold-economy-price-550</span></span></p><p class="para"><strong>Аномально низкая цена — красный флаг, не удача:</strong> зафиксированы кейсы продажи ниже себестоимости, приводящие к остановке стройки (<strong>$470-500/м²</strong> при себестоимости <strong>~$550/м²</strong>); мошенники используют цену <strong>~$900/м²</strong> как приманку в районах, где рынок доходит до <strong>$10 000/м²</strong> (источники: для-кого-н-групп-строит-этот-дом, статистика). Скидки от застройщика (напр. $50/м²) часто заранее заложены в цену как инструмент против жалоб покупателя в будущем<span class="cites"><span class="cite">as-they-say-in-the-people</span></span></p><p class="para"><strong>Скрытые издержки инженерии:</strong> цена <strong>$550/м²</strong> «комфорт по цене эконом» объясняется скрытыми расходами на подключение центральных коммуникаций и бюрократию (источник: why-are-comfort-class-houses-sold-economy-price-550). Дома без центрального отопления (собственная газовая котельная) — жители платят <strong>в 2-4 раза дороже</strong> по тарифу; риск для первых жильцов малозаселённого дома — при заполнении 20-30% квартир платёж за отопление может быть <strong>в 10 раз выше</strong> обычного тарифа (источники: газовая-котельная, позвали-на-проверку-ош-удивляет). Дом, не введённый в эксплуатацию, платит коммуналку по повышенному тарифу «юрлицо»<span class="cites"><span class="cite">строительные-компании-хорош-уже-врать</span></span></p><p class="para"><strong>Прочие скрытые риски:</strong> заявленная площадь участка ЖК может быть впоследствии урезана без отражения в договоре (кейс: заявлено 43 сотки, по факту ~40) (источник: this-is-how-they-build-houses-above-highway); переуступка без проверки истории объекта несёт риск получить квартиру спустя годы после срока (источник: ihlas-complaints); обязательный сервисный взнос в премиум-комплексах (охрана, бассейн) — <strong>$100-150/мес</strong> сверх цены жилья, отказаться нельзя (источник: проверка-baytik-brk-group); официальная цена в договоре может расходиться с устной ценой продавца (кейс ЖК «Алтай»: 79000 сом/м² по договору vs «900 $» устно) (источник: ажиотаж-вокруг-кут); справедливая цена м² без коррупционных издержек (взятки за землю/подключение) могла бы быть <strong>~$300-350</strong> вместо рыночных <strong>$650-700</strong><span class="cites"><span class="cite">депутаты-земля-стройка</span></span></p></div><div class="subsection"><h3 class="sub-title">Различия между типами жилья</h3><p class="para"><strong>Котлован/ПСО/рассрочка vs готовое:</strong> цена на этапе котлована фиксируется на момент сделки и обычно ниже цены на сдаче — компенсация за риск долгостроя. Примеры роста: <strong>$1000/м² → $1200/м²</strong> за 10 мес.; <strong>$1350 → $1600/м²</strong> за полгода; <strong>$650/м² (2014) → фактическая сдача через 3 года</strong> после переноса на 2 года (источники: another-long-term-construction, 4-mortgages-a-business, как-купить-квартиру-в-2025-году, kg-групп-2). Пороги первого взноса растут по стадии готовности: котлован — от <strong>$15 000</strong>, середина стройки — от <strong>$20 000</strong>, ПСО — от <strong>$40 000-45 000</strong> (источник: как-купить-квартиру-в-2025-году). Непроданные к моменту сдачи квартиры (обычно 2-3 на объект) уходят «в три раза дешевле» стартовой цены — застройщику важно закрыть остаток<span class="cites"><span class="cite">как-обманывают-строительные-компании-шок</span></span></p><p class="para"><strong>ПСО (под самоотделку) vs готовое с ремонтом:</strong> ПСО требует отдельного бюджета на отделку — черновая+чистовая <strong>~240 $/м²</strong>, «под ключ» с мебелью — <strong>~400 $/м²</strong>; итоговая стоимость (покупка + ремонт) часто оказывается выше исходной цены на <strong>$5000-15000</strong> (источники: ремонт-за-20-минут-бишкек, куда-выгоднее-вложить-деньги). Класс отделки определяет цену в рамках ЖК: комфорт <strong>~770-850$/м²</strong> против комфорт-плюс с керамогранитом дороже<span class="cites"><span class="cite">ikhlas-full</span></span></p><p class="para"><strong>Вторичное жильё:</strong> дома 104-й серии на вторичке ценятся высоко («как золото») за готовую инфраструктуру, отлаженные документы и центральное отопление, несмотря на возраст (источник: куда-выгоднее-вложить-деньги). 104 серия — самая дорогая по цене за м² (<strong>~$1090-1100</strong>) и самая быстрая по продаже (14 дней); 106 серия дороже 104/105-й из-за больших лоджий (двухкомнатная <strong>~$45000</strong> против <strong>~$35000</strong>) (источники: цены-на-квартиры-больше-не-скрыть, what-is-better-resale-property-than-new-construction). Разница цен по этажам в Бишкеке практически отсутствует, в отличие от некоторых зарубежных рынков<span class="cites"><span class="cite">не-покупай-P5l0NZ_50fU</span></span></p><p class="para"><strong>Класс жилья по факту, не по названию:</strong> число квартир на лестничной площадке — практический маркер класса: бизнес-класс — минимум 4, комфорт — 5, 6+ указывает на класс ниже комфорта независимо от заявленного позиционирования застройщиком<span class="cites"><span class="cite">проверка-псо-sfb</span></span></p></div><div class="subsection"><h3 class="sub-title">Ипотека, рассрочка и доходность</h3><p class="para">Рассрочка от застройщика: <strong>4% годовых</strong> для граждан КР, <strong>8%</strong> для неграждан, либо 50% первый взнос + рассрочка на ~10 лет; банковская ипотека для граждан КР — <strong>18-22% годовых</strong> на срок до 20 лет, первый взнос 20-30% (источники: 4-mortgages-a-business, как-купить-квартиру-в-2025-году). Минимальная ставка на рынке — от <strong>14%</strong> (взнос 50%+); 5 лет назад средняя рыночная ставка была <strong>~18-19%</strong> (источник: банки-раскрывают-ипотека). <strong>80-85%</strong> долгосрочных ипотечных кредитов закрываются досрочно за 4-5 лет; без досрочного погашения переплата по кредиту $100 000 на 10 лет примерно равна телу кредита (источник: банки-раскрывают-ипотека). Господдержка (ГИК/ДИК) — <strong>6-8% годовых</strong>, доступна только госслужащим без своего жилья, с очередью<span class="cites"><span class="cite">ипотека-Wel_ZMbjcuQ</span></span></p><p class="para">Доходность инвестиций: «в долгую» — <strong>5-10% годовых</strong> на 5-10 лет; котлован в рассрочку может давать <strong>10-15% годовых</strong>; активные флипперы — <strong>25-50% за сделку</strong>; готовая жилая недвижимость в целом даёт низкую доходность <strong>4-10% годовых</strong> (окупаемость 10-15 лет)<span class="cites"><span class="cite">what-do-you-need-to-know-buying-apartment-2025</span><span class="cite">можно-ли-заработать-на-недвижимости-в-бишкеке</span></span></p></div><div class="subsection"><h3 class="sub-title">Прочее ценообразующее</h3><p class="para">Рассрочки на <strong>6-7 лет без роста цены</strong> финансово нелогичны для застройщика и часто сигнал риска (источник: рассрочка-на-6-лет). Количество сделок в Бишкеке снижается: купля-продажа готового жилья упала с <strong>~27000 (2023)</strong> до <strong>~21000 (2025)</strong>, рынок в фазе «охлаждения» после перегретого 2024 (источник: statistics-real-price-per-square-meter-2025). Доля сделок по ДДУ выросла с <strong>~10% (2014)</strong> до <strong>~24-30% (2024)</strong> — рост юридической грамотности покупателей на стадии стройки (источники: госрегистр-раскрыл-данные, упадут-цены-2025-оск). Кризис 2014-2015 (скачок курса доллара) вызвал падение цен на <strong>15-30%</strong> в зависимости от сегмента; в карантин 2020 — разовые скидки 20-30%, но без массового обвала (источник: что-будет-с-ценами-бишкеке-после-карантина). За всю историю наблюдений цены на новостройки в Бишкеке практически никогда не падали, только росли<span class="cites"><span class="cite">что-будет-с-ценами-бишкеке-ijtYaV9IYok</span></span></p></div>
+  </div>
+</section>
+<section class="doc-section" id="tehnicheskie-i-infrastrukturnye-nyuansy">
+  <div class="section-head">
+    <span class="eyebrow">раздел 03 / технический</span>
+    <h2 class="section-title">Технические и инфраструктурные нюансы</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">На что смотреть в стройке и материалах</h3><p class="para"><strong>Конструктив и сейсмика</strong></p><ul class="list-plain"><li>Весь Кыргызстан — сейсмоопасная зона; ни одна современная серия зданий (строящихся с конца 1990-х) не проходила натурных вибрационных испытаний, в отличие от советских типовых серий<span class="cites"><span class="cite">землетрясение-южная-магистраль-3N8tt_B4MfY</span></span></li><li>Институт сейсмологии прогнозирует фазу активизации сейсмопроцессов в районе Тянь-Шаня в <strong>2024–2027 гг.</strong> интенсивностью до <strong>8-9 баллов</strong><span class="cites"><span class="cite">бгп-10-южная-магистраль</span></span></li><li>Выше 10-го этажа несущие стены должны быть монолитным ж/б, кирпич/газоблок — только заполнение; кладка кирпичом выше 10 этажа — «грубая ошибка» норм сейсмостойкости<span class="cites"><span class="cite">как-с-котлована-понять-будет-ли-долгострой</span></span></li><li>Для высоток в 9-балльной зоне обязательна монолитная фундаментная плита ~<strong>2 м</strong>; для зданий до 5 этажей допустимы ленточные фундаменты<span class="cites"><span class="cite">землетрясение-южная-магистраль-3N8tt_B4MfY</span></span></li><li>Диафрагмы жёсткости должны воспринимать 60-100% сейсмонагрузки; частая ошибка — короткие пилоны (1-1.5 м) вместо полноценных диафрагм.</li><li>Коррозия арматуры от протечек (в т.ч. в подвалах) снижает несущую способность ниже расчётной сейсмостойкости — проверять состояние подвалов.</li><li>Норматив выдержки монолитного бетона перед распалубкой колонны — <strong>24 дня</strong> (70% прочности); часть застройщиков распалубливает уже через 15 дней<span class="cites"><span class="cite">вот-к-чему-приводит-прораб-советского-союза</span></span></li><li>Марка бетона: <strong>М350 (B20)</strong> для несущих конструкций, М250 — для ненесущих (лестничные марши); китайская арматура в силовых конструкциях не рекомендуется, предпочтительна российская А500<span class="cites"><span class="cite">как-работает-авангард-стиль</span></span></li><li>Общегородская проблема бетона в Бишкеке: изменился состав заполнителя (песок с каменистой пылью), ухудшились пластификаторы — на ~90% объектов поверхностные дефекты бетона<span class="cites"><span class="cite">землетрясение-BRK-ebLk4i6sSkY</span></span></li><li>Проверка бетона «на глаз»: равномерный серый цвет — норма, слишком тёмный/белый — повод насторожиться; разный цвет партий в одной заливке — сигнал о разных инертных материалах.</li><li>Зимняя заливка ниже −<strong>10°C</strong> требует электропрогрева/противоморозных добавок — без ухода это брак.</li></ul><p class="para"><strong>Стены, фасад, отделка</strong></p><ul class="list-plain"><li>Материал стен зависит от класса: премиум — кирпич/клинкер/HPL-панели, комфорт — газоблок и фиброцементные панели<span class="cites"><span class="cite">bi-group-audit</span></span></li><li>В КР нет качественного местного кирпича (страдает солями «солончак»); казахстанский (шымкентский/алматинский) газоблок считается более качественным по геометрии паз-гребень<span class="cites"><span class="cite">what-to-check-before-buying-premium-class-apartment</span></span></li><li>Автоклавный газоблок обжигается при ~500°C ~12 часов — безопаснее неавтоклавного.</li><li>Штукатурить газоблок цементно-песчаным раствором напрямую нельзя (нет адгезии) — нужна насечка/контактный слой.</li><li>Проверка ровности кладки уровнем/«правилом»: зазор на выравнивание до <strong>5-6 см</strong> — признак низкой кладки, удорожает ремонт; на площадках встречается волнистая кладка с отклонением до 1,5 см, выдаваемая за «декоративный дефект».</li><li>Между кирпичной кладкой и монолитным каркасом обязателен компенсирующий зазор <strong>2-4 см</strong>.</li><li>Толщина несущей стены по норме — <strong>20 см</strong>; экономия до 13 см напрямую снижает шумоизоляцию.</li><li>Межквартирные стены часто в 1-3 слоя кирпича без заявленной воздушной прослойки — слабая шумоизоляция даже в премиум-сегменте.</li><li>Вентфасад: обязателен термомост в кронштейне и тарельчатый дюбель с термоголовкой; дюбель с обычным гвоздём — признак непрофессионального монтажа<span class="cites"><span class="cite">фасад-на-голову-бишкек</span></span></li><li>«Мокрый» фасад служит без ремонта ~5 лет, вентилируемый (клинкер, композит) — дольше, но дороже.</li><li>Разнородные материалы фасада (алюминий и бетон) должны разделяться демферной вставкой — застройщики её пропускают.</li></ul><p class="para"><strong>Инженерка и коммуникации</strong></p><ul class="list-plain"><li>Ключевой чек перед покупкой — АПУ (облицовка, толщина стен, шумоизоляция) и ИТУ (какие коммуникации реально подведены: газ, электричество, канализация, горячая вода) — отсутствие пункта в ИТУ означает отсутствие коммуникации после сдачи<span class="cites"><span class="cite">перед-тем-как-купить-квартиру-в-бишкеке</span></span></li><li>Наличие ТУ на электричество не гарантирует право на электрообогрев/водонагрев — встречаются ТУ без этого права из-за лимита сети.</li><li>Газовые трубы в квартирах иногда проложены «для вида», без счётчиков и фактического подключения — проверять факт поставки, а не только наличие труб<span class="cites"><span class="cite">4-years-of-hell-kg-group</span></span></li><li>С 2024 года дом должен пройти госэкспертизу в <strong>два этапа</strong> (1-й — конструктив, 2-й — инженерные коммуникации); единицы компаний в Бишкеке доходят до 2-го этапа, «сдан» формально не значит с подключёнными сетями.</li><li>Электропроводка: обязателен монолитный медный кабель (не алюминий), маркировка НГ LS, заземление розеток, УЗО в щитке; завышенный номинал автомата — частая причина пожаров от проводки<span class="cites"><span class="cite">выбери-себе-безопасное-жилье</span></span></li><li>Норматив крепления канализационного стояка — минимум <strong>3 точки</strong> (встречается нарушение — 2 точки).</li><li>Отсутствие демпферной ленты между стяжкой и стенами → трещины на стыках, риск затопления соседей снизу.</li><li>Обмер по факту может отличаться от метража в договоре в пределах типового допуска (обычно ±1,5-4 м²) — техпаспорт считает площадь без лоджий/балконов.</li></ul></div><div class="subsection"><h3 class="sub-title">Отопление, газ, электричество</h3><ul class="list-plain"><li>Новостройки Бишкека в основном на газовом отоплении (не центральном) — теплосетям не хватает мощности для новых домов, угольной котельной не выделить санзону от 50 м<span class="cites"><span class="cite">газовая-котельная</span></span></li><li>Три схемы: общедомовая газовая котельная, котельная на несколько подъездов, индивидуальный газовый котёл в каждой квартире; индивидуальный котёл в многоэтажке — повышенный риск возгорания/отравления, приемлем в основном для малоэтажных «клубных домов» до 3 этажей (ск-borsan).</li><li>Электрокотлы — самые безопасные, но фактический мораторий на новые электрокотельные из-за дефицита электроэнергии (ЧС в энергосекторе объявлена до 2026 г.).</li><li>Многие новостройки не подключают газ и горячую воду до заселения ~<strong>90%</strong> квартир — риск остаться без коммуникаций годами.</li><li>Подключение газа по подъезду обычно происходит при заселении <strong>70-80%</strong> жильцов.</li><li>Газ по коммерческому тарифу может обходиться почти в <strong>3 раза</strong> дороже ожидаемого (пример: ~2734 сом вместо ~1000 сом).</li><li>Дом полностью на электроотоплении: переход с тарифа «для населения» (0,77 сом/кВт·ч) на коммерческий (2,52 сом/кВт·ч) → зимние счета в 2-комнатной до <strong>10-15 тыс. сом/мес</strong><span class="cites"><span class="cite">дом-есть-эксплуатации-нет</span></span></li><li>Открытая система отопления (без изоляции от теплосети) требует чугунных, а не биметаллических радиаторов — биметалл боится каустической соды теплосети; мощные дома ставят собственные теплообменники.</li><li>13-этажные дома полностью зависят от электричества: при отключении не работают лифты и водяной насос, напор воды пропадает с 3-го этажа и выше.</li></ul></div><div class="subsection"><h3 class="sub-title">Канализация, вода, паркинг, пожарная безопасность</h3><ul class="list-plain"><li>Единственные канализационные очистные сооружения Бишкека работают на <strong>90%</strong> мощности при норме 50-60%<span class="cites"><span class="cite">top-3-construction-companies-in-bishkek</span></span></li><li>Отсутствие ИТУ на канализацию до продажи квартир — распространённая практика; ввод в эксплуатацию юридически невозможен без подключённой канализации, но по факту жильцы пользуются выгребной ямой/септиком, несмотря на статус МКД<span class="cites"><span class="cite">theres-no-money-no-apartments</span><span class="cite">apartment-too-cheap</span></span></li><li>Дефицит воды в Бишкеке и Чуйской области, счётчиков почти нет (~1% жителей); новостройки выше главной магистрали мощными насосами «перетягивают» воду у старых домов района — с мая 2022 водоканал почти перестал выдавать новые разрешения на такое подключение<span class="cites"><span class="cite">дастен-бекешев</span></span></li><li>Магистральный госводопровод может залегать глубже (1,2 м), чем подключённые к нему старые дома (70 см) — ремонт коммуникаций при подключении новостройки не гарантирован.</li><li>Подземные паркинги системно недостаточны: типично ~<strong>70 машиномест на 400 квартир</strong> или 100 на 682; встречаются и худшие соотношения<span class="cites"><span class="cite">253 квартиры на 107 мест</span><span class="cite">42 квартиры вовсе без покрытия парковкой</span></span></li><li>С 2024 года для домов выше 5 этажей — обязательная подземная парковка из расчёта 1 машиноместо на квартиру<span class="cites"><span class="cite">хайп-районы-южная-магистраль</span></span></li><li>В паркингах часто ставят порошковую систему пожаротушения (для складов) вместо нормативной спринклерной (водяной) для мест массового пребывания людей — подтверждено ответом Госстроя.</li><li>Отсутствие тамбур-шлюза между паркингом/лестницей и жилой частью — частый дефект даже в «премиум» объектах: при пожаре дым распространяется по всему подъезду.</li><li>Неконтролируемое горение в паркинге дольше ~120 минут повреждает несущие конструкции секции, снижая сейсмостойкость; из паркинга нормативно нужно минимум 2 эвакуационных выхода.</li><li>Городская пожарная техника на высотках дотягивается максимум до <strong>18-го этажа</strong>; выше — эвакуация через ОПС (лифт в эвакуационном режиме), крышная котельная вместо индивидуальных газовых котлов (запрещены Газпромом без техусловий). <strong>70-80%</strong> смертей при пожарах — от дыма/удушения, а не огня.</li><li>Пожарные гидранты/рукава по нормативу не устанавливаются ниже 9-го этажа, выше 9 — обязательны; в домах выше 12 этажей на каждом этаже подъезда должен быть гидрант — на практике встречаются дома без них (ЖК на Джале), а струя техники не доставала до верхних этажей<span class="cites"><span class="cite">ЖК «Даймонд Сити»</span><span class="cite">«Континенталь»</span></span></li><li>Разворотная площадка для техники обязательна при длине улицы более 60 м; пожарный проезд с двух сторон здания — при ширине более 18 м и/или высоте 20-28 м. Прецедент — пожар в «Борсан» (11-12 этаж), техника не смогла подъехать.</li><li>В домах выше 9 этажей по нормам должно быть 2 лифта (грузовой + пассажирский) — встречаются дома с одним лифтом в нарушение нормы.</li></ul></div><div class="subsection"><h3 class="sub-title">Специфика районов бишкека</h3><p class="para"><strong>Экология и грунты</strong></p><ul class="list-plain"><li>Северная часть Бишкека (у Дэн Сяопина, сторона Быткая) — водонасыщенные глинистые/заболоченные грунты, по нормам разрешена только малоэтажная застройка; советские дренажные каналы («орыки») частично утрачены из-за хаотичной застройки. Из-за дорогого свайного фундамента город растёт в восточном и западном направлениях, а не на север<span class="cites"><span class="cite">new-buildings-bishkek-osh-bazaar</span><span class="cite">где-купить-доступное-жилье-osk</span></span></li><li>Иссык-Атинский разлом проходит южнее Бишкека (район 10 мкр / Южные ворота); южная часть города (ближе к горам) — твёрдые грунты, зона <strong>8 баллов</strong>, северная (ближе к реке) — мягкие водонасыщенные грунты, зона <strong>9+ баллов</strong><span class="cites"><span class="cite">когда-ждать-следующее-землетрясение</span></span></li><li>Верхняя (южная возвышенная) часть Бишкека считается сейсмически более рискованной (известный с советских времён разлом), но экологически чище центра, особенно зимой<span class="cites"><span class="cite">top-3-construction-companies-in-bishkek</span></span></li><li>Застройка вдоль Южной магистрали в советское время была запрещена именно из-за сейсморазлома.</li></ul><p class="para"><strong>Инфраструктура районов</strong></p><ul class="list-plain"><li>Готовая инфраструктура (локальные очистные сооружения, подземные дренажные колодцы, водонапорные башни на 6+ часов автономии, подземная проводка) системно недоразвита в новых районах вроде Кокджара и Ак-Орго<span class="cites"><span class="cite">in-this-area-everything-thought-out</span></span></li><li>Район выше Южной магистрали (Асанбай, 7, 8, 10, 12 мкр, Арчашик): на момент съёмки — ни одного пункта милиции и пожарной станции, узкие подъездные пути могут блокировать проезд пожарной техники, централизованное отопление отсутствует (газовое, зимой мощности не хватает), только частные школы (18 500–30 000 сом/мес)<span class="cites"><span class="cite">хайп-районы-южная-магистраль</span></span></li><li>В районах «выше магистрали» ЖК строятся быстрее прокладки инфраструктуры: канализацию тянут постфактум, государственных школ нет при наличии частных<span class="cites"><span class="cite">бгп-1-26-га-земли</span></span></li><li>Единственный подъезд к плотно застроенному району — частая причина постоянных пробок; средняя скорость общественного транспорта в Бишкеке — <strong>10 км/ч</strong>, одна из самых низких среди постсоветских городов.</li><li>Норматив плотности застройки — не более <strong>250 чел./га</strong>; проверяется через карту ТУГИС (площадь территории × количество квартир).</li><li>Государство не примет ЖК в эксплуатацию без здания школы и детсада на территории.</li></ul><p class="para"><strong>Конкретные кейсы проблемных объектов</strong></p><ul class="list-plain"><li>Стройкомпания в районе Арчабешик построила МКД, но не согласовала центральную канализацию — используется выгребная яма с откачкой<span class="cites"><span class="cite">apartment-too-cheap</span></span></li><li>ЖК «Актан» («Раян Билдинг»): нет разрешительных документов на канализацию и воду, временный септик, вода регулярно отключается Горводоканалом; уже заселено 40% квартир без техпаспорта<span class="cites"><span class="cite">условий-для-жизни-нет</span></span></li><li>ЖК «Ихлас»: крыша частично собрана без монолитной плиты (гипсокартон+базальт), лифты не оплачены застройщиком, отопление не подключено 9+ месяцев, глухие неоткрывающиеся окна в ПСО, паркинг без пожаротушения, дом второй год не принят на баланс Водоканала<span class="cites"><span class="cite">ihlas-complaints</span></span></li><li>Случай самовольной надстройки этажей сверх проекта (7 по проекту + 3 надстроенных) — нехватка электричества и слабый напор воды на верхних этажах, сети рассчитаны на меньшую этажность<span class="cites"><span class="cite">не-покупай-квартиру-в-2024-году</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Практические чек-листы при осмотре</h3><ul class="list-plain"><li>Осматривать подвал и крышу, а не только фасад — там видно реальное качество: открытые трубы, сырость, некачественное утепление минватой, металлические мостики холода.</li><li>Уточнять, монолитное ли перекрытие крыши последнего этажа — практика скрытой замены монолита на гипсокартон встречается у отдельных застройщиков; известен кейс протечек талой воды через 8-10 этажи из-за такой крыши.</li><li>При приёмке под ПСО: ровность стен/потолка лазерным уровнем, материал и сечение труб/проводки (медный одножильный провод), работа входной двери — до подписания акта.</li><li>Технический паспорт — не гарантия юридической чистоты объекта; у части готовых объектов он может отсутствовать даже при формальной сдаче.</li><li>Дистанционная подача на техпаспорт доступна через приложение «Түндүк» (раздел «Моя недвижимость» → «Технические характеристики»).</li></ul></div>
+  </div>
+</section>
+<section class="doc-section" id="poshagovyi-gaid-dlya-novichka">
+  <div class="section-head">
+    <span class="eyebrow">раздел 04 / практический</span>
+    <h2 class="section-title">Пошаговый гайд для новичка</h2>
+  </div>
+  <div class="section-body">
+    <div class="subsection"><h3 class="sub-title">С чего начинать поиск и покупку</h3><ol class="list-steps"><li><strong>Определить стратегию до просмотра объектов</strong>: для себя / под сдачу / инвестиция — покупка «под эффектом толпы» без расчёта окупаемости и без диверсификации (всё в один объект) — типичная ошибка новичков<span class="cites"><span class="cite">можно-ли-заработать-на-недвижимости-в-бишкеке</span><span class="cite">топ-ошибок-покупателей-2025</span></span></li><li><strong>Порядок проверки, а не цена и фото</strong> — правоустанавливающие документы идут первым шагом, сравнение цены — последним: локация → ликвидность (можно ли перепродать без потери денег) → полный пакет разрешительных документов конкретного объекта → репутация застройщика<span class="cites"><span class="cite">a-promise-must-be-kept</span><span class="cite">не-покупай-P5l0NZ_50fU</span></span></li><li><strong>Обязательный пакет документов на этапе стройки</strong>: акт на землю (<strong>красная/зелёная книга</strong>, целевое назначение «жилое»), <strong>ИТУ</strong> (инженерно-технические условия — теплоснабжение и др.), <strong>АПУ</strong> (архитектурно-планировочные условия), заключение <strong>госэкспертизы</strong> (проверить последнюю страницу на замечания), <strong>лицензия</strong> застройщика на этажность, разрешение на строительство — требовать оригиналы, не копии<span class="cites"><span class="cite">how-to-buy-an-apartment-in-bishkek-safely</span><span class="cite">i-was-deceived</span><span class="cite">ош-опережает-бишкек</span><span class="cite">разборки-с-новым-белым-домом</span></span></li><li><strong>Проверять объект в реестре строящихся объектов Госстроя</strong> (обязателен с 2024 года) — только зарегистрированные объекты застройщик вправе легально рекламировать и продавать<span class="cites"><span class="cite">не-покупай-квартиру-в-2024-году</span><span class="cite">будут-ли-сносить-дома</span></span></li><li><strong>Репутация застройщика</strong> — сколько лет на рынке, сколько объектов сдано, сколько «висит» в долгострое; лично съездить на уже сданные объекты и поговорить с жильцами напрямую (источники: 5-ошибок-покупка-квартиры-бишкек, трагедия-дольщиков, перед-тем-как-купить-квартиру-в-бишкеке). Важно: каждый объект одной компании может строить другой подрядчик с другим юридическим статусом — прошлый успех не гарантия для нового<span class="cites"><span class="cite">13-years-of-waiting</span><span class="cite">kg-групп-2</span></span></li><li><strong>Проверить землю лично в Госреестре</strong> на арест/обременение (~170 сом по ИНН объекта), не доверяя словам застройщика (источники: 5-ошибок-покупка-квартиры-бишкек, сколько-нужно-потратить-2-этажный-дом). Директора/учредителя компании можно бесплатно проверить на сайте Минюста КР<span class="cites"><span class="cite">строительные-компании-хорош-уже-врать</span></span></li><li><strong>11-шаговая методичка</strong>: бюджет → приоритеты → самостоятельно/с юристом → список объектов и личный объезд → точечные вопросы менеджерам → репутация + отзывы жильцов → проверка АПУ/ИТУ → изучение договора (сроки, штрафы) → приёмка с фиксацией дефектов → дождаться сдачи и техпаспорта → оформить право собственности<span class="cites"><span class="cite">перед-тем-как-купить-квартиру-в-бишкеке</span></span></li><li><strong>ДДУ vs предварительный договор</strong>: только ДДУ с регистрацией в Госреестре даёт официальную долю и юридическую защиту; предварительный договор купли-продажи — лишь «намерение» (источники: how-to-buy-an-apartment-in-bishkek-safely, будут-ли-сносить-дома). С июня 2025 Госреестр не регистрирует ДДУ, если у застройщика нет зарегистрированного права на незавершённый объект<span class="cites"><span class="cite">everyone-is-waiting-for-the-fall-but-it-doesnt-come</span></span></li><li><strong>Готовое жильё vs котлован</strong>: если есть возможность — предпочтительнее готовое (риск ниже, цена выше); при покупке с котлована закладывать просрочку <strong>X2 от заявленного срока</strong> — 95% компаний срывают сроки, а договор обычно разрешает официальную просрочку до 6 месяцев без последствий<span class="cites"><span class="cite">another-long-term-construction</span><span class="cite">не-покупай-D_-xaxuEDu4</span><span class="cite">что-будет-с-ценами-бишкеке-ijtYaV9IYok</span></span></li></ol></div><div class="subsection"><h3 class="sub-title">Переговоры и на чём можно/нельзя экономить</h3><ul class="list-plain"><li><strong>Чек-лист звонка в отдел продаж</strong>: тип оплаты, стадия стройки на факте (не по рекламе), тип документа на землю и на кого оформлен, номер лицензии (не путать с разрешением на строительство), материалы, шумоизоляция, коммуникации (центральные или нет), парковка, тип договора (ДДУ или купли-продажи) — отказ показать документы или пустить с камерой сам по себе тревожный сигнал<span class="cites"><span class="cite">the-main-thing-is-to-promise</span><span class="cite">поставил-в-неудобное-положение-менеджеров</span><span class="cite">как-строительные-компании-продают-воздух</span></span></li><li><strong>Все устные обещания менеджера</strong> (инфраструктура, отопление, бренды оборудования, сроки) фиксировать письменно в договоре — устные заверения ни к чему не обязывают<span class="cites"><span class="cite">4-years-of-hell-kg-group</span><span class="cite">as-they-say-in-the-people</span><span class="cite">bi-group-audit</span><span class="cite">отзыв-жителей</span></span></li><li><strong>Торг реален</strong>: можно «выбить» персональные условия по размеру первого взноса и графику платежей при личном обращении; наличная оплата даёт основания для скидки (в кейсах — <strong>$100–200 за м²</strong>), но слишком большая наличная скидка сигнал непрозрачного ценообразования (источники: как-обманывают-строительные-компании-шок, the-situation-in-osh). Типичный торг между ценой в объявлении и сделкой на вторичке — <strong>$2000–2500</strong><span class="cites"><span class="cite">цены-на-квартиры-больше-не-скрыть</span></span></li><li><strong>Экономить нельзя на</strong>: юридической проверке до внесения денег (типовая ошибка — заказывать проверку постфактум), регистрации ДДУ в Госреестре (пошлина <strong>3500–4000 сом</strong>, экономия на ней лишает права подтвердить сделку), независимом мастере-приёмщике перед подписанием акта<span class="cites"><span class="cite">theres-no-money-no-apartments</span><span class="cite">круглый-стол-жильцов-выселяют</span><span class="cite">как-90-покупателей</span></span></li><li><strong>Подозрительно выгодные условия</strong> (без первого взноса, рассрочка 6+ лет без объяснения, кто покрывает инфляцию, слишком низкая цена) — повод для усиленной проверки документов, а не радости; спешка «чтобы квартира не ушла» — инструмент давления застройщика<span class="cites"><span class="cite">bgp-4-15-гектаров</span><span class="cite">рассрочка-на-6-лет</span><span class="cite">shocking-battle-for-apartment-7-b</span></span></li><li><strong>Приёмка квартиры</strong>: не подписывать акт «на радостях» без независимого специалиста — проверять стены, стяжку, электрику, гидроизоляцию санузла; для окон — лист бумаги в притвор при закрытой створке проверяет щель, подёргать ручку на люфт; при дефектах — письменная претензия, устранение до подписания<span class="cites"><span class="cite">what-is-pso-and-how-should-it-be-taken</span><span class="cite">французский-квартал-авангард-сити</span><span class="cite">этот-продукт-захватил-рынок-в-оше</span></span></li></ul></div><div class="subsection"><h3 class="sub-title">Финансовые аспекты: рассрочка, бартер, риски потери денег</h3><ul class="list-plain"><li><strong>4 схемы покупки «для себя» в Бишкеке</strong>: с котлована (взнос <strong>~$25 000</strong> + <strong>~$1700/мес</strong> на 24 мес), ипотека на вторичку (взнос 30%, ~10 лет, переплата <strong>$38–44 тыс</strong>), полная оплата наличными, госпрограмма <strong>ГИК</strong> — 4% для госслужащих / 8% для остальных с оплатой 50%<span class="cites"><span class="cite">what-do-you-need-to-know-buying-apartment-2025</span></span></li><li><strong>ГИК подробнее</strong>: социальная ипотека 4% (до 25 лет, льготные категории), доступная ипотека 8% (до 25 лет), долевая ипотека 8% (до 15 лет, взнос 50%, без проверки дохода); регистрация только онлайн на gik.kg<span class="cites"><span class="cite">гик-отвечает-на-вопросы</span><span class="cite">дешёвые-квартиры-от-гик</span></span></li><li><strong>Типичная рассрочка от застройщика</strong>: первый взнос <strong>~30%</strong> (в кейсах — 30–50%), срок <strong>12–36 месяцев</strong> без процентов; при просрочке платежа застройщик обычно не вправе выселить покупателя<span class="cites"><span class="cite">новостройка</span><span class="cite">поставил-в-неудобное-положение-менеджеров</span></span></li><li><strong>Ипотека</strong>: банк выдаёт только на готовый объект (договор купли-продажи + техпаспорт), строящиеся дома «с котлована» под ипотеку не берут; первоначальный взнос от 30% (можно заменить залогом другой недвижимости), ставка от <strong>19%</strong> годовых, срок 6–96 месяцев; ежемесячный платёж банк ограничивает <strong>~70%</strong> от подтверждённого дохода (источники: scared-of-mortgage-radik-aikosha, строительный-бум-бишкек, банки-раскрывают-ипотека). Досрочное погашение резко снижает переплату — многие ошибочно считают её фиксированной<span class="cites"><span class="cite">scared-of-mortgage-radik-aikosha</span></span></li><li><strong>Housing-кооператив</strong> как альтернатива ипотеке (актуально для ~70% населения без официального дохода): перед вступлением уточнять состав совета, лимит единовременного снятия средств председателем, наличие и размер резервного фонда, что будет с платежом при форс-мажоре<span class="cites"><span class="cite">before-you-go-to-the-housing-cooperative</span></span></li><li><strong>100%-я предоплата на этапе стройки — главный риск потери денег</strong>: при долгострое или банкротстве шанс вернуть средства минимален; дешёвые застройщики банкротятся чаще, доказательств наличия денег на достройку на практике никто не показывает<span class="cites"><span class="cite">трагедия-дольщиков</span><span class="cite">how-to-buy-an-apartment-without-money</span></span></li><li><strong>Финансовая экспертиза застройщика перед вложением</strong>: резерв компании на форс-мажор (пример — <strong>~30% кэша</strong> на проект), наличие активов на балансе, отсутствие ареста на счетах, реальные (не нулевые) отчисления в налоговую, наличие постоянного офиса; требование оплаты наличными вместо перевода на счёт компании — красный флаг<span class="cites"><span class="cite">сколько-на-самом-деле-зарабатывает-строительная-компания-бск</span><span class="cite">the-main-thing-is-to-promise</span></span></li><li><strong>Деньги вносить только после регистрации ДДУ</strong> в Госреестре, а не до неё; всегда сохранять квитанции об оплате как единственное доказательство передачи денег при споре<span class="cites"><span class="cite">деньги-взяли-а-коттеджа-нет</span><span class="cite">shocking-battle-for-apartment-7-b</span></span></li><li><strong>Деньги, данные в долг «на доверии»</strong> (другу, родственнику, в чужой проект) без юридического оформления — риск полной потери суммы без возможности взыскания<span class="cites"><span class="cite">i-was-deceived</span><span class="cite">купил-2-квартиры-в-бишкеке</span></span></li><li><strong>Ремонт закладывать отдельным бюджетом</strong>: под самоотделку в среднем <strong>$100–200/м²</strong>, ремонт под ключ с мебелью — от <strong>$250–400/м²</strong>; расценки бригад в Бишкеке от <strong>$50–100</strong> (со слов бригад); подозрительно низкие расценки (<strong>1000–1500 сом/м²</strong>) — риск низкого качества и срыва сроков<span class="cites"><span class="cite">how-to-buy-an-apartment-in-bishkek-safely</span><span class="cite">перед-тем-как-купить-квартиру-в-бишкеке</span><span class="cite">что-лучше-новостройка-или-вторичка</span></span></li><li><strong>Если стройка встала</strong>: искать других пострадавших дольщиков и объединяться для коллективного иска — одиночные обращения слабее; юридически можно требовать возврат только исходной суммы либо (при 100% согласии дольщиков, подтверждённом Госреестром) достраивать самостоятельно, доплачивая по рыночной цене (источники: review-of-a-200-sqm-premises-sk-khan, купил-квартиру-по-400-за-квм). Юрист помогает вернуть деньги лишь в <strong>40–50%</strong> случаев после подписания и потери денег — момент до подписания критичнее<span class="cites"><span class="cite">почему-я-уехал-в-америку</span></span></li></ul></div>
+  </div>
+</section>
+
+      <footer class="doc-footer">
+        <p>Составлено на основе разбора публичных видео канала Baha OSK (Бахтияр Касымалиев, сообщество ОСК). Пометки в скобках после утверждений — короткие идентификаторы исходных видео-заметок. Полный реестр проблемных застройщиков и ЖК — в отдельном документе _black_list.md. Документ не является юридической консультацией.</p>
+      </footer>
+    </main>
+  </div>
+</div>

@@ -1,0 +1,145 @@
+<title>Чек-лист покупателя недвижимости — печатный одностраничник</title>
+<h1 class="sr-only">Печатный чек-лист покупателя недвижимости в Бишкеке — что взять на встречу, вопросы застройщику, документы, осмотр объекта, красные флаги</h1>
+<style>
+:root {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC;
+  --good: #3E6B47; --good-ink: #223B28; --good-bg: #E4EBE0;
+  --font-display: Palatino, 'Palatino Linotype', Georgia, 'Noto Serif', serif;
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+    --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+    --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720;
+    --good: #97C79E; --good-ink: #DCEBDD; --good-bg: #24371F;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1B1C17; --paper: #212319; --paper-2: #262819; --ink: #E7E7D9; --ink-2: #ABAE97; --ink-3: #797D68;
+  --line: #34362A; --line-strong: #454736; --accent: #8FB2D6; --accent-ink: #DCE8F2; --accent-bg: #253747;
+  --danger: #D98F7C; --danger-ink: #F4DDD5; --danger-bg: #402720; --good: #97C79E; --good-ink: #DCEBDD; --good-bg: #24371F;
+}
+:root[data-theme="light"] {
+  --bg: #EDEEE5; --paper: #F7F7F0; --paper-2: #F1F2E9; --ink: #23261E; --ink-2: #565A48; --ink-3: #8B8F79;
+  --line: #D8D9CB; --line-strong: #C2C4B0; --accent: #2C4A6E; --accent-ink: #16283C; --accent-bg: #E1E8EE;
+  --danger: #9B3A2C; --danger-ink: #5C2118; --danger-bg: #F3E2DC; --good: #3E6B47; --good-ink: #223B28; --good-bg: #E4EBE0;
+}
+* { box-sizing: border-box; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.sheet { font-family: var(--font-body); color: var(--ink); background: var(--paper); max-width: 900px; margin: 0 auto; padding: 1.75rem 2rem 2rem; border: 1px solid var(--line-strong); border-radius: 4px; }
+@media print {
+  .sheet { border: none; padding: 0.5cm; max-width: 100%; }
+  @page { size: A4; margin: 10mm; }
+}
+.head { border-bottom: 2px solid var(--accent); padding-bottom: 0.7rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.head h1 { font-family: var(--font-display); font-weight: 400; font-size: 22px; margin: 0; }
+.head .sub { font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-3); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.75rem; }
+@media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+.col { display: flex; flex-direction: column; }
+.block { break-inside: avoid; margin-bottom: 0.9rem; }
+.block h2 { font-family: var(--font-body); font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; color: var(--accent-ink); background: var(--accent-bg); padding: 3px 8px; margin: 0 0 0.4rem; border-radius: 3px; }
+.block.danger h2 { color: var(--danger-ink); background: var(--danger-bg); }
+.items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.items li { font-size: 12px; line-height: 1.45; display: flex; gap: 6px; align-items: flex-start; }
+.box { flex-shrink: 0; width: 11px; height: 11px; border: 1.3px solid var(--ink-3); border-radius: 2px; margin-top: 2px; }
+.danger .box { border-color: var(--danger); }
+strong { font-weight: 600; }
+.foot { margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: 9.5px; color: var(--ink-3); }
+</style>
+
+<div class="sheet">
+  <div class="head">
+    <h1>Чек-лист покупателя недвижимости</h1>
+    <span class="sub">bishkek &middot; печать на 1 лист A4</span>
+  </div>
+
+  <div class="grid">
+    <div class="col">
+      <div class="block">
+        <h2>Перед встречей — взять с собой</h2>
+        <ul class="items">
+          <li><span class="box"></span>Этот чек-лист + ручка</li>
+          <li><span class="box"></span>Телефон с калькулятором и камерой</li>
+          <li><span class="box"></span>Уровень/рулетка или лист бумаги (щели окон)</li>
+          <li><span class="box"></span>Компания заранее проверена в реестре Минстроя</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Вопросы по телефону / на встрече</h2>
+        <ul class="items">
+          <li><span class="box"></span>Тип оплаты — ДДУ или договор купли-продажи?</li>
+          <li><span class="box"></span>Стадия стройки <strong>на факте</strong>, не по рекламе</li>
+          <li><span class="box"></span>Тип документа на землю, на кого оформлена</li>
+          <li><span class="box"></span>Номер лицензии (не путать с разрешением на стройку)</li>
+          <li><span class="box"></span>Материалы стен, шумоизоляция</li>
+          <li><span class="box"></span>Коммуникации — центральные или нет</li>
+          <li><span class="box"></span>Парковка — сколько мест на сколько квартир</li>
+          <li><span class="box"></span>Отказ показать документы/камеру = тревожный сигнал</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Документы — требовать оригиналы</h2>
+        <ul class="items">
+          <li><span class="box"></span>Госакт на землю (красная/зелёная книга)</li>
+          <li><span class="box"></span>АПУ (архитектурно-планировочные условия)</li>
+          <li><span class="box"></span>ИТУ (что реально подведено)</li>
+          <li><span class="box"></span>Госэкспертиза — <strong>последняя страница на замечания</strong></li>
+          <li><span class="box"></span>Лицензия застройщика на этажность</li>
+          <li><span class="box"></span>Разрешение на строительство</li>
+          <li><span class="box"></span>Объект в реестре Госстроя (обязателен с 2024)</li>
+          <li><span class="box"></span>Земля без ареста (Госреестр, ~170 сом по ИНН)</li>
+          <li><span class="box"></span>Директор проверен на сайте Минюста КР</li>
+          <li><span class="box"></span>Компания не в чёрном списке Минстроя</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="block">
+        <h2>На объекте — осмотреть физически</h2>
+        <ul class="items">
+          <li><span class="box"></span>Подвал и крыша, не только фасад</li>
+          <li><span class="box"></span>Ровность стен — уровень / лист в притворе окна</li>
+          <li><span class="box"></span>Проводка медная, не алюминиевая</li>
+          <li><span class="box"></span>Стяжка, гидроизоляция санузла</li>
+          <li><span class="box"></span>Работа входной двери, окон</li>
+          <li><span class="box"></span>Номер блока/квартиры совпадает с документами</li>
+          <li><span class="box"></span>Поговорить с жильцами уже сданных объектов</li>
+        </ul>
+      </div>
+
+      <div class="block danger">
+        <h2>Красные флаги — усиленная проверка</h2>
+        <ul class="items">
+          <li><span class="box"></span>Продажа без ДДУ, только предварительный договор</li>
+          <li><span class="box"></span>Рассрочка 6+ лет без первого взноса</li>
+          <li><span class="box"></span>Цена заметно ниже рынка без причины</li>
+          <li><span class="box"></span>Требуют наличные вместо перевода на счёт</li>
+          <li><span class="box"></span>Спешка «чтобы квартира не ушла»</li>
+          <li><span class="box"></span>Устные обещания без фиксации в договоре</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h2>Перед подписанием</h2>
+        <ul class="items">
+          <li><span class="box"></span>Юрпроверка — <strong>до</strong> денег, не постфактум</li>
+          <li><span class="box"></span>Устные обещания зафиксированы в договоре</li>
+          <li><span class="box"></span>Деньги — только после регистрации ДДУ</li>
+          <li><span class="box"></span>Пошлина ДДУ (3500–4000 сом) — не экономить</li>
+          <li><span class="box"></span>Независимый мастер-приёмщик перед актом</li>
+          <li><span class="box"></span>Квитанции об оплате сохранены</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">Полные версии с источниками — SUMMARY.md, DUE_DILIGENCE_GUIDE.md, _black_list.md (312 видео Baha OSK). Не является юридической консультацией.</div>
+</div>
